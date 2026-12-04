@@ -1,5 +1,5 @@
 ---
-title: "O que é gestão de ativos de capital — e o que acontece depois que a obra termina?"
+title: "O que é a gestão de ativos públicos — e o que acontece depois que a obra termina?"
 subtitle: "Por que inventário, condição, manutenção, renovação e reposição importam muito depois da construção."
 slug: gestao-de-ativos-de-capital-governo-local
 language: pt-BR
@@ -10,13 +10,13 @@ targetPublicationDate: 2026-11-03
 author: Eliana Faria Lima
 category: Serviços Públicos e Infraestrutura
 tags:
-  - ativos de capital
+  - ativos públicos de longa duração
   - gestão de ativos
   - infraestrutura
   - manutenção
   - reposição
 topicAngleSignature: capital-asset-management|manage-after-construction|inventory-condition-maintenance-renewal-replacement
-primaryKeyword: gestão de ativos de capital governo local
+primaryKeyword: gestão de ativos públicos em governos locais
 secondaryKeywords:
   - gestão de ativos públicos
   - manutenção de infraestrutura
@@ -24,7 +24,10 @@ secondaryKeywords:
   - ciclo de vida
 searchIntent: informational
 readingTime: 8 min de leitura
-excerpt: Construir um ativo público é apenas o começo. Governos também precisam de inventário, condição, manutenção, renovação, reposição e financiamento de longo prazo.
+excerpt: Construir um ativo público é apenas o começo. Governos também precisam manter um inventário, avaliar sua condição e planejar manutenção, renovação, reposição e financiamento de longo prazo.
+featuredImage: /assets/article-capital-asset-management-hero.png
+featuredImageStatus: ready
+featuredImageAlt: Um bairro em corte revela ativos públicos conectados acima e abaixo do solo ao longo de uma rota de manutenção.
 status: review
 lifecycleStatus: drafted
 publicLanguage: pt-BR
@@ -35,26 +38,26 @@ draftAllowed: true
 publishAllowed: false
 canonicalDecision: approved
 slugDecision: approved
-humanDraftApproval: pending
+humanDraftApproval: approved
 publicationApproval: pending
 translationValidationStatus: validated
 requestedChanges: []
 p1Blockers: []
 p2Blockers: []
 securityWarnings: []
-seoTitle: O que é gestão de ativos de capital no governo local?
-metaDescription: Entenda como governos locais administram ativos públicos após a obra por meio de inventário, condição, manutenção, renovação, reposição e financiamento.
+seoTitle: O que é gestão de ativos públicos em governos locais?
+metaDescription: Entenda como governos locais acompanham ativos públicos com inventário, avaliação de condição, manutenção, renovação, reposição e financiamento de longo prazo.
 ---
 
-# O que é gestão de ativos de capital — e o que acontece depois que a obra termina?
+# O que é a gestão de ativos públicos — e o que acontece depois que a obra termina?
 
 Uma inauguração pode fazer um projeto de capital parecer concluído.
 
 Financeira e operacionalmente, muitas vezes é apenas o começo de uma história muito mais longa.
 
-Uma rua se desgasta. Um telhado envelhece. Veículos acumulam quilometragem. Bombas, parques, prédios públicos, sistemas de utility e outros ativos precisam de inspeção, manutenção, renovação e, em algum momento, reposição.
+Uma rua se desgasta. Um telhado envelhece. Veículos acumulam quilometragem. Bombas, parques, prédios públicos, redes de água e esgoto e outros ativos precisam de inspeção, manutenção, renovação e, em algum momento, reposição.
 
-**Gestão de ativos de capital** é a disciplina de acompanhar esses ativos ao longo do ciclo de vida e conectar sua condição às necessidades de serviço e ao planejamento financeiro.
+**Gestão de ativos públicos** acompanha os bens de longa duração do governo — chamados de *capital assets* na contabilidade pública dos Estados Unidos — ao longo de seu ciclo de vida e relaciona sua condição às necessidades dos serviços e ao planejamento financeiro.
 
 ## O ativo não desaparece quando a construção termina
 
@@ -62,9 +65,9 @@ O planejamento de capital costuma concentrar atenção no que será construído 
 
 A gestão de ativos pergunta o que acontece depois.
 
-A GFOA destaca que governos cuidam de ativos públicos de longa duração que inevitavelmente se deterioram e precisam de manutenção e eventual reposição. Sua orientação recomenda sistemas para avaliar ativos e planejar e orçar manutenção e replacement.
+A GFOA destaca que governos cuidam de ativos públicos de longa duração que se deterioram com o tempo e precisam de manutenção e eventual reposição. Sua orientação recomenda sistemas para avaliar esses bens e planejar e orçar sua manutenção e reposição.
 
-Isso cria uma ligação importante entre o capital budget e os operating budgets futuros.
+Isso cria uma ligação importante entre o orçamento de investimentos e os orçamentos operacionais dos anos seguintes.
 
 Um novo ativo pode resolver um problema e, ao mesmo tempo, criar novas obrigações de manutenção, pessoal, energia, inspeção, seguro, tecnologia ou reposição.
 
@@ -74,7 +77,7 @@ A história financeira continua depois da aquisição.
 
 Um governo não consegue administrar bem o que não conhece.
 
-O inventário pode incluir ruas, bridges, instalações, veículos, infraestrutura de água e esgoto, parques, tecnologia, equipamentos e outros recursos de longa duração.
+O inventário pode incluir ruas, pontes, instalações, veículos, infraestrutura de água e esgoto, parques, tecnologia, equipamentos e outros bens de longa duração.
 
 O nível de detalhe varia por governo e tipo de ativo.
 
@@ -90,9 +93,9 @@ Saber que um ativo existe não basta.
 
 Os responsáveis também precisam entender, de alguma forma, seu estado e desempenho.
 
-Métodos de condition assessment variam. Pavimento pode usar uma escala, prédios outra, e sistemas de utility podem combinar inspeção, histórico de falhas, análise técnica e modelos de risco.
+Os métodos de avaliação de condição variam. Pavimentos podem usar uma escala, prédios outra, e sistemas de água e esgoto podem combinar inspeções, histórico de falhas, análise técnica e modelos de risco.
 
-Não existe um score universal para todos os ativos públicos.
+Não existe uma pontuação universal de condição para todos os ativos públicos.
 
 O importante é ter um método consistente que ajude a identificar deterioração, risco ao serviço e necessidades futuras.
 
@@ -106,9 +109,9 @@ A gestão de ativos mostra por que as duas coisas estão conectadas.
 
 Manutenção regular pode preservar a utilidade do ativo e reduzir o risco de que problemas pequenos exijam intervenções maiores.
 
-Parte do trabalho pode estar no operating budget. Grandes reabilitações ou replacement podem aparecer no plano de capital.
+Parte desse trabalho pode aparecer no orçamento operacional. Grandes reabilitações ou reposições podem entrar no plano de investimentos de capital.
 
-As definições e políticas locais importam.
+As definições e políticas contábeis locais importam.
 
 O ponto principal não é o rótulo contábil.
 
@@ -118,11 +121,11 @@ O ponto principal não é o rótulo contábil.
 
 Com o tempo, muitos ativos precisam de mais do que manutenção rotineira.
 
-Um sistema predial pode exigir renovação. Uma frota precisa de reposição. Uma rua pode precisar de grande reabilitação. Um componente de utility pode atingir o fim da vida útil.
+Um sistema predial pode exigir renovação. Uma frota precisa de reposição. Uma rua pode precisar de grande reabilitação. Um componente de uma rede pública de água ou esgoto pode atingir o fim da vida útil.
 
 Essas necessidades ficam especialmente difíceis quando muitos ativos envelhecem ao mesmo tempo.
 
-Um plano de vários anos ajuda o governo a enxergar o pipeline antes que falhas individuais se tornem decisões emergenciais.
+Um plano de vários anos ajuda o governo a antecipar as necessidades antes que falhas individuais se tornem decisões emergenciais.
 
 A orientação da GFOA conecta condição, manutenção, reposição e planejamento financeiro de longo prazo.
 
@@ -134,7 +137,7 @@ As perguntas práticas são sobre serviço público.
 
 Que ativo sustenta o serviço? Em que condição está? O que acontece se falhar? Que trabalho precisa ser feito? Quando? Quanto pode custar? Que outros ativos disputam o mesmo recurso?
 
-Finanças, operações, engenharia, departamentos e governing body podem trazer informações diferentes.
+As equipes financeiras, operacionais e de engenharia, os departamentos e o órgão deliberativo do governo podem contribuir com informações diferentes.
 
 Boas decisões conectam essas perspectivas.
 
@@ -152,12 +155,12 @@ Significa que os tradeoffs ficam mais claros.
 
 ## Perguntas que o cidadão pode fazer
 
-Ao ler um capital plan ou orçamento, procure saber:
+Ao ler um plano de investimentos ou um orçamento, procure saber:
 
 1. O governo mantém inventário dos principais ativos?
 2. Como a condição é avaliada?
 3. Quais ativos são críticos para o serviço?
-4. Como manutenção se conecta ao operating budget?
+4. Como as necessidades de manutenção se conectam ao orçamento operacional?
 5. Como renovação e reposição entram no plano de capital?
 6. O plano mostra necessidades de vários anos?
 7. As fontes de financiamento estão identificadas?

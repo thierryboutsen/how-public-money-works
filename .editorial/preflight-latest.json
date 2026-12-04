@@ -1,0 +1,81 @@
+{
+  "generatedAt": "2026-12-04T20:59:09.252Z",
+  "timezone": "America/Sao_Paulo",
+  "nextSlot": {
+    "date": "2026-12-08",
+    "weekday": "Tuesday"
+  },
+  "nextSlotReady": false,
+  "nextSlotPair": [],
+  "minimumPreparedBufferPairs": 8,
+  "preparedPairs": 0,
+  "bufferGap": 8,
+  "counts": {
+    "READY": 0,
+    "HUMAN_REVIEW": 0,
+    "FALLBACK_ELIGIBLE": 0,
+    "BLOCKED": 6
+  },
+  "blocked": [
+    {
+      "targetPublicationDate": "2026-10-20",
+      "slugs": [
+        "local-government-revenue-forecasting",
+        "previsao-de-receitas-governo-local"
+      ],
+      "failedGates": [
+        "externalSourceLinksValid"
+      ]
+    },
+    {
+      "targetPublicationDate": "2026-10-22",
+      "slugs": [
+        "politica-de-taxas-por-servicos-publicos",
+        "user-fee-policy-explained"
+      ],
+      "failedGates": [
+        "externalSourceLinksValid"
+      ]
+    },
+    {
+      "targetPublicationDate": "2026-10-27",
+      "slugs": [
+        "capacidade-de-endividamento-governo-local",
+        "local-government-debt-affordability"
+      ],
+      "failedGates": [
+        "externalSourceLinksValid"
+      ]
+    },
+    {
+      "targetPublicationDate": "2026-10-29",
+      "slugs": [
+        "debt-service-in-local-budget",
+        "servico-da-divida-no-orcamento-local"
+      ],
+      "failedGates": [
+        "externalSourceLinksValid"
+      ]
+    },
+    {
+      "targetPublicationDate": "2026-11-03",
+      "slugs": [
+        "capital-asset-management-explained",
+        "gestao-de-ativos-de-capital-governo-local"
+      ],
+      "failedGates": [
+        "externalSourceLinksValid"
+      ]
+    },
+    {
+      "targetPublicationDate": "2026-11-05",
+      "slugs": [
+        "deferred-maintenance-public-infrastructure",
+        "manutencao-adiada-infraestrutura-publica"
+      ],
+      "failedGates": [
+        "externalSourceLinksValid"
+      ]
+    }
+  ]
+}

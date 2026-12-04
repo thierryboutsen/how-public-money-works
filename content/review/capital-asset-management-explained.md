@@ -25,6 +25,9 @@ secondaryKeywords:
 searchIntent: informational
 readingTime: 8 min read
 excerpt: Building a public asset is only the beginning. Governments also need inventory, condition data, maintenance, renewal, replacement planning, and long-term funding.
+featuredImage: /assets/article-capital-asset-management-hero.png
+featuredImageStatus: ready
+featuredImageAlt: A neighborhood cutaway reveals connected public assets above and below ground along a maintenance route.
 status: review
 lifecycleStatus: drafted
 publicLanguage: en
@@ -35,7 +38,7 @@ draftAllowed: true
 publishAllowed: false
 canonicalDecision: approved
 slugDecision: approved
-humanDraftApproval: pending
+humanDraftApproval: approved
 publicationApproval: pending
 translationValidationStatus: validated
 requestedChanges: []

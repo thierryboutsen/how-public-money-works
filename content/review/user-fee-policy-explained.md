@@ -25,6 +25,9 @@ secondaryKeywords:
 searchIntent: informational
 readingTime: 8 min read
 excerpt: A user fee is a charge linked to a service, but the amount may reflect cost recovery, affordability, program goals, legal rules, and other policy choices.
+featuredImage: /assets/article-user-fee-policy-explained-hero.png
+featuredImageStatus: ready
+featuredImageAlt: A public service building connects a service-cost path with a broader route through the surrounding community.
 status: review
 lifecycleStatus: drafted
 publicLanguage: en
@@ -35,7 +38,7 @@ draftAllowed: true
 publishAllowed: false
 canonicalDecision: approved
 slugDecision: approved
-humanDraftApproval: pending
+humanDraftApproval: approved
 publicationApproval: pending
 translationValidationStatus: validated
 requestedChanges: []

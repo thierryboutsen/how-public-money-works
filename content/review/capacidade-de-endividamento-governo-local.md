@@ -1,6 +1,6 @@
 ---
-title: "Como governos locais decidem se uma dívida é financeiramente sustentável?"
-subtitle: "Por que a autorização legal para tomar dívida é apenas uma parte da análise sobre quanto um governo pode sustentar."
+title: "Como governos locais avaliam se podem assumir mais dívida?"
+subtitle: "Por que a autorização legal para tomar empréstimos é apenas uma parte da análise sobre o que os orçamentos futuros conseguem suportar."
 slug: capacidade-de-endividamento-governo-local
 language: pt-BR
 translationKey: local-government-debt-affordability
@@ -15,7 +15,7 @@ tags:
   - política de dívida
   - planejamento de capital
 topicAngleSignature: debt-affordability|evaluate-capacity|legal-limits-repayment-revenues-capital-needs-and-risk
-primaryKeyword: capacidade de endividamento governo local
+primaryKeyword: capacidade de endividamento de governos locais
 secondaryKeywords:
   - dívida municipal
   - política de dívida
@@ -23,7 +23,10 @@ secondaryKeywords:
   - financiamento público
 searchIntent: informational
 readingTime: 8 min de leitura
-excerpt: A capacidade de endividamento não depende de uma única razão. Ela conecta regras legais, pagamentos futuros, receitas, obrigações existentes e planejamento de capital.
+excerpt: "Avaliar se uma dívida cabe nos orçamentos futuros exige mais do que olhar um único indicador: entram na análise as regras legais, receitas, pagamentos, obrigações existentes e investimentos previstos."
+featuredImage: /assets/article-local-government-debt-affordability-hero.png
+featuredImageStatus: ready
+featuredImageAlt: Um edifício cívico se apoia em fundações em camadas diante de um horizonte aberto que representa necessidades públicas futuras.
 status: review
 lifecycleStatus: drafted
 publicLanguage: pt-BR
@@ -34,15 +37,15 @@ draftAllowed: true
 publishAllowed: false
 canonicalDecision: approved
 slugDecision: approved
-humanDraftApproval: pending
+humanDraftApproval: approved
 publicationApproval: pending
 translationValidationStatus: validated
 requestedChanges: []
 p1Blockers: []
 p2Blockers: []
 securityWarnings: []
-seoTitle: Como governos locais medem capacidade de endividamento
-metaDescription: Entenda como governos locais avaliam dívida usando capacidade de pagamento, receitas, obrigações, projetos de capital, limites legais e política de dívida.
+seoTitle: Como governos locais avaliam sua capacidade de endividamento
+metaDescription: Entenda como governos locais avaliam novos empréstimos considerando receitas, pagamentos futuros, obrigações existentes, investimentos previstos e limites legais.
 ---
 
 # Como governos locais decidem se uma dívida é financeiramente sustentável?
@@ -53,7 +56,7 @@ Essa diferença é essencial porque **capacidade legal e capacidade financeira n
 
 Um limite legal ajuda a responder o que o governo pode fazer segundo as regras aplicáveis. A análise financeira pergunta se os pagamentos futuros cabem nas receitas, nas obrigações já existentes, no plano de capital, nas necessidades de serviço e no nível de risco que a comunidade consegue administrar.
 
-Não existe uma única razão de dívida que responda isso para toda cidade, county, distrito ou autoridade.
+Não existe um único índice de endividamento que responda a essa pergunta para todas as cidades, condados, distritos ou entidades públicas locais.
 
 ## Comece pelo pagamento futuro, não apenas pelo valor tomado
 
@@ -69,23 +72,23 @@ A pergunta útil não é apenas “quanto podemos tomar emprestado?”.
 
 É “que compromisso futuro estamos criando e como ele se encaixa no restante do plano financeiro?”.
 
-## Limites legais são um dos guardrails
+## Limites legais são uma das salvaguardas
 
-Constituições estaduais, leis, charters locais, ordenanças, documentos da dívida e aprovações de eleitores podem afetar a autoridade para endividamento.
+Constituições e leis estaduais, cartas municipais (*charters*), leis locais, documentos da dívida e aprovações dos eleitores podem afetar a autorização para tomar empréstimos.
 
 Essas regras variam muito.
 
-Um limite legal pode ser expresso em relação ao valor dos imóveis avaliados ou a outra medida. Certos tipos de obrigação podem receber tratamento diferente. Algumas emissões podem exigir votação; outras, não.
+Um limite legal pode ser calculado em relação ao valor tributável dos imóveis ou com base em outra medida. Certos tipos de obrigação podem receber tratamento diferente. Algumas emissões podem exigir aprovação em votação; outras, não.
 
 Por isso, estar abaixo do limite legal não significa automaticamente que uma nova dívida seja financeiramente confortável.
 
 O governo pode cumprir a regra jurídica e, mesmo assim, criar serviço da dívida que reduza espaço para outras prioridades.
 
-## A política de dívida cria guardrails financeiros locais
+## A política de dívida define salvaguardas financeiras locais
 
 A orientação da GFOA recomenda critérios para decidir quando a dívida é apropriada e limites ou faixas que considerem fatores legais, de política pública, financeiros e de planejamento.
 
-Uma política pode observar serviço da dívida em relação às receitas, dívida em relação à base tributável, dívida por habitante ou índices de cobertura para revenue debt.
+Uma política pode acompanhar o serviço da dívida em relação às receitas, a dívida em relação à base tributável, a dívida por habitante ou índices de cobertura para títulos pagos com receitas específicas.
 
 Esses exemplos não são limites universais de segurança.
 
@@ -97,7 +100,7 @@ O valor de uma política escrita está na consistência: as regras do próprio g
 
 Uma nova dívida não começa do zero.
 
-O governo pode já ter bonds, leases e outros compromissos de longo prazo.
+O governo pode já ter títulos de dívida, contratos de arrendamento e outros compromissos de longo prazo.
 
 O calendário desses pagamentos importa.
 
@@ -105,7 +108,7 @@ Se uma dívida antiga estiver perto de terminar, o quadro futuro pode ser difere
 
 Por isso, o leitor deve procurar o cronograma de serviço da dívida, e não apenas o total da dívida em aberto.
 
-A MSRB também destaca que a fonte de pagamento varia conforme a estrutura do título. General obligation debt e revenue debt podem depender de recursos diferentes.
+A MSRB também destaca que a fonte de pagamento varia conforme a estrutura do título. Títulos de obrigação geral (*general obligation bonds*) e títulos lastreados em receitas específicas podem depender de recursos diferentes.
 
 Isso ajuda a explicar por que uma única razão financeira não conta toda a história.
 
@@ -113,21 +116,21 @@ Isso ajuda a explicar por que uma única razão financeira não conta toda a his
 
 A dívida pode permitir que governos distribuam ao longo do tempo o custo de infraestrutura de longa duração.
 
-Mas um plano de capital normalmente contém vários projetos competindo pela mesma capacidade financeira futura.
+Mas um plano de investimentos de capital normalmente contém vários projetos que disputam a mesma capacidade financeira futura.
 
 Ao avaliar uma emissão, portanto, o governo precisa olhar além daquele projeto: ruas, prédios, utilities, veículos, tecnologia, parques e outros ativos podem exigir investimento depois.
 
 Usar grande parte da capacidade hoje pode reduzir flexibilidade amanhã.
 
-A GFOA liga explicitamente política de dívida ao planejamento financeiro e de capital de longo prazo.
+A GFOA relaciona explicitamente a política de dívida ao planejamento financeiro e de investimentos de longo prazo.
 
 ## O risco das receitas muda a resposta
 
 Um governo com receitas recorrentes relativamente estáveis e diversificadas pode sustentar compromissos de maneira diferente de outro dependente de fontes concentradas ou voláteis.
 
-O mesmo vale para revenue bonds. Quando o pagamento depende de uma receita específica, é preciso entender a força dessa fonte e os termos jurídicos que determinam seu uso.
+O mesmo vale para títulos lastreados em receitas específicas. Quando o pagamento depende de uma fonte determinada, é preciso entender sua estabilidade e os termos jurídicos que regulam seu uso.
 
-Condições econômicas, concentração da base tributária, autoridade para definir tarifas e demanda pelo serviço podem alterar a capacidade prática.
+Condições econômicas, concentração da base tributária, autoridade para definir tarifas e demanda pelo serviço podem alterar a capacidade financeira na prática.
 
 Por isso, a análise envolve cenários, não apenas uma razão.
 
@@ -139,7 +142,7 @@ A lógica é evitar, quando possível, continuar pagando por um ativo depois que
 
 Isso não cria uma regra nacional única de maturidade. Ativos, restrições legais e estruturas de financiamento variam.
 
-O importante é tornar o timing do financiamento visível.
+O importante é deixar claro o cronograma do financiamento.
 
 ## Perguntas que o cidadão pode fazer
 
