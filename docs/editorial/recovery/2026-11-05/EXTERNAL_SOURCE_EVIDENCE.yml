@@ -1,0 +1,108 @@
+checkedAt: "2026-11-10T00:00:00-03:00"
+timezone: America/Sao_Paulo
+scope: six-recovery-pairs
+policy: "403 is evidence of restricted automated access, never automatic approval; 404 and timeout remain failures."
+methods:
+  automated:
+    method: "Node fetch HEAD with redirected GET fallback, 12s timeout, 2 retries"
+    result: "All 16 unique URLs returned HTTP 403; no timeout or HTTP 404 was observed."
+  independent:
+    method: "Web search/open against the exact official URL, checking page title and subject"
+    result: "All 16 URLs were located on the official GFOA or MSRB domains and matched the source labels/topics used by the articles."
+urls:
+  - url: https://www.gfoa.org/materials/financial-forecasting-in-the-budget-preparation-process
+    owner: GFOA
+    articleTopics: [revenue-forecasting]
+    automatedHttp: 403
+    classification: SOURCE_ACCESS_RESTRICTED
+    independentCheck: confirmed-official-page-and-topic
+  - url: https://www.gfoa.org/long-form/the-steps-of-the-budget-process
+    owner: GFOA
+    articleTopics: [revenue-forecasting]
+    automatedHttp: 403
+    classification: SOURCE_ACCESS_RESTRICTED
+    independentCheck: confirmed-official-page-and-topic
+  - url: https://www.gfoa.org/materials/informed-decision-making-forecasting
+    owner: GFOA
+    articleTopics: [revenue-forecasting]
+    automatedHttp: 403
+    classification: SOURCE_ACCESS_RESTRICTED
+    independentCheck: confirmed-official-page-and-topic
+  - url: https://www.gfoa.org/forecastbook
+    owner: GFOA
+    articleTopics: [revenue-forecasting]
+    automatedHttp: 403
+    classification: SOURCE_ACCESS_RESTRICTED
+    independentCheck: confirmed-official-page-and-topic
+  - url: https://www.gfoa.org/bp-user-fee-policy
+    owner: GFOA
+    articleTopics: [user-fees]
+    automatedHttp: 403
+    classification: SOURCE_ACCESS_RESTRICTED
+    independentCheck: confirmed-official-page-and-topic
+  - url: https://www.gfoa.org/fpc-user-fees
+    owner: GFOA
+    articleTopics: [user-fees]
+    automatedHttp: 403
+    classification: SOURCE_ACCESS_RESTRICTED
+    independentCheck: confirmed-official-page-and-topic
+  - url: https://www.gfoa.org/materials/imposed-fee-and-fine-use-by-local-governments
+    owner: GFOA
+    articleTopics: [user-fees]
+    automatedHttp: 403
+    classification: SOURCE_ACCESS_RESTRICTED
+    independentCheck: confirmed-official-template-page-and-topic
+  - url: https://www.gfoa.org/fees-fine-policies
+    owner: GFOA
+    articleTopics: [user-fees]
+    automatedHttp: 403
+    classification: SOURCE_ACCESS_RESTRICTED
+    independentCheck: confirmed-official-page-and-topic
+  - url: https://www.gfoa.org/materials/debt-management-policy
+    owner: GFOA
+    articleTopics: [debt-affordability, debt-service]
+    automatedHttp: 403
+    classification: SOURCE_ACCESS_RESTRICTED
+    independentCheck: confirmed-official-page-and-topic
+  - url: https://www.gfoa.org/best-practices/debt-best-practices
+    owner: GFOA
+    articleTopics: [debt-affordability]
+    automatedHttp: 403
+    classification: SOURCE_ACCESS_RESTRICTED
+    independentCheck: confirmed-official-page-and-topic
+  - url: https://www.msrb.org/Sources-Repayment
+    owner: MSRB
+    articleTopics: [debt-affordability, debt-service]
+    automatedHttp: 403
+    classification: SOURCE_ACCESS_RESTRICTED
+    independentCheck: confirmed-official-page-and-topic
+  - url: https://www.msrb.org/Official-Statements
+    owner: MSRB
+    articleTopics: [debt-affordability, debt-service]
+    automatedHttp: 403
+    classification: SOURCE_ACCESS_RESTRICTED
+    independentCheck: confirmed-official-page-and-topic
+  - url: https://www.msrb.org/Principal-Repayment
+    owner: MSRB
+    articleTopics: [debt-service]
+    automatedHttp: 403
+    classification: SOURCE_ACCESS_RESTRICTED
+    independentCheck: confirmed-official-page-and-topic
+  - url: https://www.msrb.org/sites/default/files/2022-08/MSRB-Glossary-of-Municipal-Securities-Terms-Third_Edition-August-2013.pdf
+    owner: MSRB
+    articleTopics: [debt-service]
+    automatedHttp: 403
+    classification: SOURCE_ACCESS_RESTRICTED
+    independentCheck: confirmed-official-pdf-and-topic
+  - url: https://www.gfoa.org/asset-management
+    owner: GFOA
+    articleTopics: [capital-assets, deferred-maintenance]
+    automatedHttp: 403
+    classification: SOURCE_ACCESS_RESTRICTED
+    independentCheck: confirmed-official-page-and-topic
+  - url: https://www.gfoa.org/materials/capital-asset-management
+    owner: GFOA
+    articleTopics: [capital-assets, deferred-maintenance]
+    automatedHttp: 403
+    classification: SOURCE_ACCESS_RESTRICTED
+    independentCheck: confirmed-official-page-and-topic

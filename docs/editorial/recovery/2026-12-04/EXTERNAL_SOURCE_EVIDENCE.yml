@@ -1,0 +1,269 @@
+schemaVersion: external-source-evidence-v2
+preparedAt: "2026-12-04T00:00:00-03:00"
+timezone: America/Sao_Paulo
+reviewDecision: pending
+reviewer: null
+reviewedAt: null
+policy: "403 is preserved as SOURCE_ACCESS_RESTRICTED; only a real human review may change release eligibility."
+integrity:
+  algorithm: SHA-256
+  scope: evidenceText-only
+  packageIntegrity: pending-human-review
+summary:
+  conceptualClaims: 21
+  articleClaimLinks: 42
+  uniqueSources: 16
+  sourceRecordsWithEvidence: 8
+  sourceRecordsNotVerified: 8
+  claimsWithProvisionalSupport: 20
+  claimsWithoutSupportingPassage: 1
+  readyForHumanReview: true
+urls:
+  - url: https://www.gfoa.org/materials/financial-forecasting-in-the-budget-preparation-process
+    sourceId: gfoa-financial-forecasting
+    owner: GFOA
+    articleTopics: [revenue-forecasting]
+    automatedHttp: 403
+    classification: SOURCE_ACCESS_RESTRICTED
+    verificationStatus: EVIDENCE_CAPTURED_PROVISIONALLY
+    locator: "Official page, lines 38-40, 48, 55, 74; accessed 2026-12-04"
+    evidenceText: "The forecast should be regularly monitored and periodically updated."
+    evidenceSha256: 0428ff0a812aa288e35845d2295a7c2e0b88d5839060cb159301cbded4edc36e
+    reviewer: null
+    reviewedAt: null
+    claims:
+      - { id: rf-1, text: "GFOA recommends forecasting major revenues and expenditures and integrating forecasts into the budget process.", evidence: "The GFOA recommends that governments at all levels forecast major revenues and expenditures.", finding: "SUPPORTED_PROVISIONALLY", locator: "lines 38-40" }
+      - { id: rf-2, text: "GFOA recommends documenting forecast assumptions and methodology.", evidence: "The forecast, along with its underlying assumptions and methodology, should be clearly stated.", finding: "SUPPORTED_PROVISIONALLY", locator: "lines 40-41, 48, 74" }
+      - { id: rf-3, text: "GFOA recommends regular monitoring and periodic updating of forecasts.", evidence: "The forecast should be regularly monitored and periodically updated.", finding: "SUPPORTED_PROVISIONALLY", locator: "line 40" }
+      - { id: rf-4, text: "Forecasting methods and drivers vary by revenue source and government.", evidence: "the chosen method for one program may differ for another.", finding: "SUPPORTED_PROVISIONALLY", locator: "lines 47-58, especially line 55" }
+  - url: https://www.gfoa.org/long-form/the-steps-of-the-budget-process
+    sourceId: gfoa-budget-process
+    owner: GFOA
+    articleTopics: [revenue-forecasting]
+    automatedHttp: 403
+    classification: SOURCE_ACCESS_RESTRICTED
+    verificationStatus: EVIDENCE_CAPTURED_PROVISIONALLY
+    locator: "Official page, lines 80-82 and 274-285; accessed 2026-12-04"
+    evidenceText: "An effective revenue forecast provides insight into available resources for public services and guiding decision-making."
+    evidenceSha256: 9399d42edb34421279578cd95b928538049e39fc20eeb78b236e1fd3005c8800
+    reviewer: null
+    reviewedAt: null
+    claims:
+      - { id: rf-1, text: "GFOA recommends forecasting major revenues and expenditures and integrating forecasts into the budget process.", evidence: "A strong budget process also integrates tools like revenue forecasting, using relevant data to guide decisions.", finding: "SUPPORTED_PROVISIONALLY", locator: "lines 77-82" }
+  - url: https://www.gfoa.org/materials/informed-decision-making-forecasting
+    sourceId: gfoa-informed-forecasting
+    owner: GFOA
+    articleTopics: [revenue-forecasting]
+    automatedHttp: 403
+    classification: SOURCE_ACCESS_RESTRICTED
+    verificationStatus: EVIDENCE_NOT_VERIFIED
+    locator: "Page title was retrieved, but a claim-bearing passage was not directly retrievable in this review session."
+    evidenceText: "EVIDENCE_NOT_VERIFIED: the page was not directly retrievable with a claim-bearing passage in this review session."
+    evidenceSha256: b30386b0c9cb2946d9e10a418354d1d110c96a4937950a042dd35a6dc8d3984e
+    reviewer: null
+    reviewedAt: null
+    pending: "Reopen the official page and capture a claim-bearing passage, locator, and human finding."
+    proposedAction: "OPTIONAL_REDUNDANT_FOR_FIRST_PAIR: Financial Forecasting already supplies direct support for rf-2; retain only if a reviewer wants corroboration."
+    claims:
+      - { id: rf-2, text: "GFOA recommends documenting forecast assumptions and methodology.", finding: "EVIDENCE_NOT_VERIFIED", locator: "No claim-bearing passage retrieved" }
+      - { id: rf-4, text: "Forecasting methods and drivers vary by revenue source and government.", finding: "EVIDENCE_NOT_VERIFIED", locator: "No claim-bearing passage retrieved" }
+  - url: https://www.gfoa.org/forecastbook
+    sourceId: gfoa-forecastbook
+    owner: GFOA
+    articleTopics: [revenue-forecasting]
+    automatedHttp: 403
+    classification: SOURCE_ACCESS_RESTRICTED
+    verificationStatus: EVIDENCE_NOT_VERIFIED
+    locator: "Page title and resource heading were retrieved, but no claim-bearing passage was directly retrieved."
+    evidenceText: "EVIDENCE_NOT_VERIFIED: the page was not directly retrievable with a claim-bearing passage in this review session."
+    evidenceSha256: b30386b0c9cb2946d9e10a418354d1d110c96a4937950a042dd35a6dc8d3984e
+    reviewer: null
+    reviewedAt: null
+    pending: "Reopen the official resource page and capture the exact supporting passage or mark the claims unsupported."
+    proposedAction: "OPTIONAL_REDUNDANT_FOR_FIRST_PAIR: Financial Forecasting line 55 already supplies direct support for rf-4; retain only if a reviewer wants corroboration."
+    claims:
+      - { id: rf-4, text: "Forecasting methods and drivers vary by revenue source and government.", finding: "EVIDENCE_NOT_VERIFIED", locator: "No claim-bearing passage retrieved" }
+  - url: https://www.gfoa.org/bp-user-fee-policy
+    sourceId: gfoa-user-fee-policy
+    owner: GFOA
+    articleTopics: [user-fees]
+    automatedHttp: 403
+    classification: SOURCE_ACCESS_RESTRICTED
+    verificationStatus: EVIDENCE_NOT_VERIFIED
+    locator: "Official URL could not be directly retrieved in this review session."
+    evidenceText: "EVIDENCE_NOT_VERIFIED: the page was not directly retrievable with a claim-bearing passage in this review session."
+    evidenceSha256: b30386b0c9cb2946d9e10a418354d1d110c96a4937950a042dd35a6dc8d3984e
+    reviewer: null
+    reviewedAt: null
+    pending: "Retrieve the best-practice text and map its definition and recommendations to uf-1, uf-2, and uf-3."
+    claims:
+      - { id: uf-1, text: "GFOA defines user fees as charges in exchange for providing a service for purposes of its best practice.", finding: "EVIDENCE_NOT_VERIFIED", locator: "No passage retrieved" }
+      - { id: uf-2, text: "GFOA recommends documenting legal restrictions, fee purpose or strategy, cost recovery where relevant, and review frequency.", finding: "EVIDENCE_NOT_VERIFIED", locator: "No passage retrieved" }
+      - { id: uf-3, text: "GFOA recognizes affordability, market comparison, and behavior incentives as possible fee-policy considerations.", finding: "EVIDENCE_NOT_VERIFIED", locator: "No passage retrieved" }
+  - url: https://www.gfoa.org/fpc-user-fees
+    sourceId: gfoa-user-fees-challenge
+    owner: GFOA
+    articleTopics: [user-fees]
+    automatedHttp: 403
+    classification: SOURCE_ACCESS_RESTRICTED
+    verificationStatus: EVIDENCE_NOT_VERIFIED
+    locator: "Official page title was retrieved, but the page states examples were not reviewed by GFOA staff; no claim-bearing passage was used."
+    evidenceText: "EVIDENCE_NOT_VERIFIED: the page was not directly retrievable with a claim-bearing passage in this review session."
+    evidenceSha256: b30386b0c9cb2946d9e10a418354d1d110c96a4937950a042dd35a6dc8d3984e
+    reviewer: null
+    reviewedAt: null
+    pending: "Confirm whether any example is suitable as evidence; do not treat submitted examples as GFOA best practice without human review."
+    claims:
+      - { id: uf-4, text: "Fee authority and approval processes vary by jurisdiction and service.", finding: "EVIDENCE_NOT_VERIFIED", locator: "No passage retrieved" }
+  - url: https://www.gfoa.org/materials/imposed-fee-and-fine-use-by-local-governments
+    sourceId: gfoa-user-fee-template
+    owner: GFOA
+    articleTopics: [user-fees]
+    automatedHttp: 403
+    classification: SOURCE_ACCESS_RESTRICTED
+    verificationStatus: VERIFIED
+    locator: "Official page, lines 29-43; accessed 2026-12-04"
+    evidenceText: "This template provides the basics of a user fee policy and should be adjusted to the government’s needs."
+    evidenceSha256: fca89491cc7ee92e258edc5dde0cc6ee385818a9374fed6a7c4b5ccfad0e80d2
+    reviewer: null
+    reviewedAt: null
+    claims:
+      - { id: uf-2, text: "GFOA recommends documenting legal restrictions, fee purpose or strategy, cost recovery where relevant, and review frequency.", finding: "PARTIAL_SUPPORT_PROVISIONAL", locator: "lines 41-43; template scope only, not all article elements" }
+      - { id: uf-4, text: "Fee authority and approval processes vary by jurisdiction and service.", finding: "SUPPORTED_PROVISIONALLY", locator: "line 41: adjust to government needs" }
+  - url: https://www.gfoa.org/fees-fine-policies
+    sourceId: gfoa-fees-fines
+    owner: GFOA
+    articleTopics: [user-fees]
+    automatedHttp: 403
+    classification: SOURCE_ACCESS_RESTRICTED
+    verificationStatus: VERIFIED
+    locator: "Official page, lines 36-38; accessed 2026-12-04"
+    evidenceText: "Fines and imposed fees should not be used as revenue raising or cost-recovery tools."
+    evidenceSha256: e40a2a7e77aaf3b622ea658e176768cad8068d7b54300a8b3d55fc992563d49c
+    reviewer: null
+    reviewedAt: null
+    claims:
+      - { id: uf-3, text: "GFOA recognizes affordability, market comparison, and behavior incentives as possible fee-policy considerations.", finding: "PARTIAL_SUPPORT_PROVISIONAL", locator: "lines 36-38 support equity and incentive cautions, not the full claim" }
+  - url: https://www.gfoa.org/materials/debt-management-policy
+    sourceId: gfoa-debt-management-policy
+    owner: GFOA
+    articleTopics: [debt-affordability, debt-service]
+    automatedHttp: 403
+    classification: SOURCE_ACCESS_RESTRICTED
+    verificationStatus: VERIFIED
+    locator: "Official page, lines 34 and 43-57; accessed 2026-12-04"
+    evidenceText: "The GFOA recommends comprehensive written debt management policies reflecting applicable laws and regulations."
+    evidenceSha256: 80452f0d3f76208bed040514f216cbf2f7cea0f3171ad6480ae72bdd5bec5762
+    reviewer: null
+    reviewedAt: null
+    claims:
+      - { id: da-1, text: "GFOA recommends comprehensive written debt management policies reflecting applicable laws and issuer-specific needs.", finding: "SUPPORTED_PROVISIONALLY", locator: "lines 34, 43-44" }
+      - { id: da-2, text: "Debt policies may address legal, public-policy, financial, and planning limits, including debt-service and other ratios.", finding: "SUPPORTED_PROVISIONALLY", locator: "lines 45-57" }
+      - { id: ds-4, text: "Debt management policy should connect debt decisions to long-term capital and financial planning.", finding: "SUPPORTED_PROVISIONALLY", locator: "line 43" }
+  - url: https://www.gfoa.org/best-practices/debt-best-practices
+    sourceId: gfoa-debt-best-practices
+    owner: GFOA
+    articleTopics: [debt-affordability]
+    automatedHttp: 403
+    classification: SOURCE_ACCESS_RESTRICTED
+    verificationStatus: EVIDENCE_NOT_VERIFIED
+    locator: "Official page title was retrieved, but a claim-bearing passage was not directly retrieved in this review session."
+    evidenceText: "EVIDENCE_NOT_VERIFIED: no claim-bearing passage was directly retrieved from this URL in this review session."
+    evidenceSha256: e6266254d87309fc31530757a632bd94d0050038f283983222176a21fc55673a
+    reviewer: null
+    reviewedAt: null
+    pending: "Retrieve the relevant debt best-practice passage or remove the source from the claim map."
+    claims:
+      - { id: da-2, text: "Debt policies may address legal, public-policy, financial, and planning limits, including debt-service and other ratios.", finding: "EVIDENCE_NOT_VERIFIED", locator: "No passage retrieved" }
+  - url: https://www.msrb.org/Sources-Repayment
+    sourceId: msrb-sources-repayment
+    owner: MSRB
+    articleTopics: [debt-affordability, debt-service]
+    automatedHttp: 403
+    classification: SOURCE_ACCESS_RESTRICTED
+    verificationStatus: VERIFIED
+    locator: "Official page, lines 12-17; accessed 2026-12-04"
+    evidenceText: "Payment of principal and interest on a municipal security may be backed by various types of pledges and forms of security."
+    evidenceSha256: f543f6763a6fb589290129199563d7500e9c8a79649b3245c28e02e52fd7400e
+    reviewer: null
+    reviewedAt: null
+    claims:
+      - { id: da-3, text: "Sources of repayment vary by municipal security structure.", finding: "SUPPORTED_PROVISIONALLY", locator: "lines 15-17" }
+      - { id: ds-2, text: "Municipal sources of repayment vary by security structure.", finding: "SUPPORTED_PROVISIONALLY", locator: "lines 15-17" }
+  - url: https://www.msrb.org/Official-Statements
+    sourceId: msrb-official-statements
+    owner: MSRB
+    articleTopics: [debt-affordability, debt-service]
+    automatedHttp: 403
+    classification: SOURCE_ACCESS_RESTRICTED
+    verificationStatus: VERIFIED
+    locator: "Official page, lines 12-15; accessed 2026-12-04"
+    evidenceText: "An official statement describes the essential terms of municipal securities and typically provides detailed bond terms through maturity."
+    evidenceSha256: c02b1d85c27acbd82f8588444aad9885a72304f9c15c76984eb035bc82f21c4c
+    reviewer: null
+    reviewedAt: null
+    claims:
+      - { id: ds-3, text: "Official statements typically provide payment timing and pledged-source information.", finding: "PARTIAL_SUPPORT_PROVISIONAL", locator: "lines 14-15; payment timing and pledged source need claim-specific confirmation" }
+  - url: https://www.msrb.org/Principal-Repayment
+    sourceId: msrb-principal-repayment
+    owner: MSRB
+    articleTopics: [debt-service]
+    automatedHttp: 403
+    classification: SOURCE_ACCESS_RESTRICTED
+    verificationStatus: VERIFIED
+    locator: "Official page, lines 12-17; accessed 2026-12-04"
+    evidenceText: "Principal is generally repaid when bonds mature, with possible prepayment through redemption processes."
+    evidenceSha256: be9f4f8d7168bc8eb7b8277ca2e729317dfe7de2a5ff267f92765d2a769d729c
+    reviewer: null
+    reviewedAt: null
+    claims:
+      - { id: ds-1, text: "Debt service includes principal and interest, with applicable repayment requirements.", finding: "PARTIAL_SUPPORT_PROVISIONAL", locator: "lines 14-17 support principal repayment, not the full debt-service definition" }
+  - url: https://www.msrb.org/sites/default/files/2022-08/MSRB-Glossary-of-Municipal-Securities-Terms-Third_Edition-August-2013.pdf
+    sourceId: msrb-glossary
+    owner: MSRB
+    articleTopics: [debt-service]
+    automatedHttp: 403
+    classification: SOURCE_ACCESS_RESTRICTED
+    verificationStatus: EVIDENCE_NOT_VERIFIED
+    locator: "PDF title and glossary purpose were previously identified, but the debt-service definition was not directly captured for this package."
+    evidenceText: "EVIDENCE_NOT_VERIFIED: the PDF was not directly retrieved at a claim-bearing definition for debt service in this review session."
+    evidenceSha256: 39d592649e79c978061ef3353360420459b186bda2d8d32245577080fe15295b
+    reviewer: null
+    reviewedAt: null
+    pending: "Retrieve the exact glossary entry and page number, then confirm whether it supports the article wording."
+    claims:
+      - { id: ds-1, text: "MSRB defines debt service to include interest, principal, and applicable sinking-fund requirements.", finding: "EVIDENCE_NOT_VERIFIED", locator: "Definition/page not captured" }
+  - url: https://www.gfoa.org/asset-management
+    sourceId: gfoa-asset-management
+    owner: GFOA
+    articleTopics: [capital-assets, deferred-maintenance]
+    automatedHttp: 403
+    classification: SOURCE_ACCESS_RESTRICTED
+    verificationStatus: EVIDENCE_NOT_VERIFIED
+    locator: "Page title was retrieved, but no claim-bearing passage was directly retrieved in this review session."
+    evidenceText: "EVIDENCE_NOT_VERIFIED: no claim-bearing passage was directly retrieved from this URL in this review session."
+    evidenceSha256: e6266254d87309fc31530757a632bd94d0050038f283983222176a21fc55673a
+    reviewer: null
+    reviewedAt: null
+    pending: "Retrieve a specific asset-management passage or remove this URL from the claim map."
+    claims:
+      - { id: ca-1, text: "GFOA recommends systems for assessing capital assets and planning or budgeting maintenance and replacement.", finding: "EVIDENCE_NOT_VERIFIED", locator: "No passage retrieved" }
+  - url: https://www.gfoa.org/materials/capital-asset-management
+    sourceId: gfoa-capital-asset-management
+    owner: GFOA
+    articleTopics: [capital-assets, deferred-maintenance]
+    automatedHttp: 403
+    classification: SOURCE_ACCESS_RESTRICTED
+    verificationStatus: VERIFIED
+    locator: "Official page, lines 32-45; accessed 2026-12-04"
+    evidenceText: "Local governments should assess capital assets and plan and budget for maintenance and replacement needs."
+    evidenceSha256: 8276501bbdbf652e9acdcae71e6cccfaa0bbfe20da68335dedab2a2d02a3dd12
+    reviewer: null
+    reviewedAt: null
+    claims:
+      - { id: ca-1, text: "GFOA recommends systems for assessing capital assets and planning or budgeting maintenance and replacement.", finding: "SUPPORTED_PROVISIONALLY", locator: "lines 34-45" }
+      - { id: ca-2, text: "Public assets deteriorate and require maintenance and eventual replacement.", finding: "SUPPORTED_PROVISIONALLY", locator: "lines 40-43" }
+      - { id: ca-3, text: "Asset management should connect maintenance and replacement needs to financial and capital planning.", finding: "SUPPORTED_PROVISIONALLY", locator: "lines 41-45" }
+      - { id: ca-4, text: "Condition methods and useful lives vary by asset class and government.", finding: "SUPPORTED_PROVISIONALLY", locator: "lines 45-46, 65-70" }
+      - { id: dm-1, text: "Deferring essential maintenance or replacement can reduce service capacity and increase long-term costs and liabilities as condition declines.", finding: "SUPPORTED_PROVISIONALLY", locator: "lines 41-43" }
+      - { id: dm-2, text: "The impact of deferral depends on asset type and local conditions; no universal multiplier is asserted.", finding: "SUPPORTED_PROVISIONALLY", locator: "lines 45-46, 65-70" }

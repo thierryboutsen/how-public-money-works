@@ -1,0 +1,17 @@
+{
+  "generatedAt": "2026-12-04T21:11:07.713Z",
+  "packagePath": "work/jarvis-p0-v1.1-verified/SOURCE_REVIEW.json",
+  "baselinePath": "work/jarvis-p0-v1.1-verified/BASELINE_REVENUE_CANDIDATE.json",
+  "pair": "revenue-forecasting",
+  "packageSha256": "4fecea49fd173727c71dc007d78b32a04068354b8878944797c60f4f1701c22a",
+  "baselineSha256": "d991a356887f5c9c68cc081917691398cc23d4a475aca26258bb5ca8cd67c77c",
+  "baselineExpectedOccurrences": 46,
+  "packageAssertions": 46,
+  "packageSources": 18,
+  "result": "NOT_CONFIGURED",
+  "sourceGateEligible": false,
+  "publicationAuthorized": false,
+  "problems": [
+    "EXTERNAL_TRUST_CONFIG_MISSING"
+  ]
+}

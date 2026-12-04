@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "approval-packet-confirmed-v1",
+  "recordedAt": "2026-11-10T00:00:00-03:00",
+  "source": "Human statements in ChatGPT: todos os conteudos estão aprovados; sim, capas aprovadas, mas temos que ir soltandos os conteudos de forma planejada para nao sair tudo junto",
+  "authenticatedApproval": false,
+  "publicationApproval": "pending",
+  "publishAllowed": false,
+  "hashPolicy": "The original package hashes were verified before integration. Integrated hashes are recorded separately because only approved cover/frontmatter references were added; any later body or cover-byte divergence requires a new human review.",
+  "records": [
+    { "id": "local-government-revenue-forecasting", "editorial": "APPROVE_EDITORIAL_PAIR", "cover": "APPROVE_COVER", "publication": "PENDING", "packageRecord": "APPROVAL_DECISIONS_TEMPLATE.json", "packageHashesVerifiedBeforeIntegration": true, "featuredImage": "/assets/article-local-government-revenue-forecasting-hero.png" },
+    { "id": "user-fee-policy-explained", "editorial": "APPROVE_EDITORIAL_PAIR", "cover": "APPROVE_COVER", "publication": "PENDING", "packageRecord": "APPROVAL_DECISIONS_TEMPLATE.json", "packageHashesVerifiedBeforeIntegration": true, "featuredImage": "/assets/article-user-fee-policy-explained-hero.png" },
+    { "id": "local-government-debt-affordability", "editorial": "APPROVE_EDITORIAL_PAIR", "cover": "APPROVE_COVER", "publication": "PENDING", "packageRecord": "APPROVAL_DECISIONS_TEMPLATE.json", "packageHashesVerifiedBeforeIntegration": true, "featuredImage": "/assets/article-local-government-debt-affordability-hero.png" },
+    { "id": "debt-service-in-local-budget", "editorial": "APPROVE_EDITORIAL_PAIR", "cover": "APPROVE_COVER", "publication": "PENDING", "packageRecord": "APPROVAL_DECISIONS_TEMPLATE.json", "packageHashesVerifiedBeforeIntegration": true, "featuredImage": "/assets/article-debt-service-in-local-budget-hero.png" },
+    { "id": "capital-asset-management-explained", "editorial": "APPROVE_EDITORIAL_PAIR", "cover": "APPROVE_COVER", "publication": "PENDING", "packageRecord": "APPROVAL_DECISIONS_TEMPLATE.json", "packageHashesVerifiedBeforeIntegration": true, "featuredImage": "/assets/article-capital-asset-management-hero.png" },
+    { "id": "deferred-maintenance-public-infrastructure", "editorial": "APPROVE_EDITORIAL_PAIR", "cover": "APPROVE_COVER", "publication": "PENDING", "packageRecord": "APPROVAL_DECISIONS_TEMPLATE.json", "packageHashesVerifiedBeforeIntegration": true, "featuredImage": "/assets/article-deferred-maintenance-public-infrastructure-hero.png" }
+  ]
+}

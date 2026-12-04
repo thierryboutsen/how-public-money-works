@@ -24,6 +24,9 @@ secondaryKeywords:
 searchIntent: informational
 readingTime: 8 min read
 excerpt: A revenue forecast is an estimate built from data, assumptions, policy choices, and uncertainty. Responsible forecasts change when material information changes.
+featuredImage: /assets/article-local-government-revenue-forecasting-hero.png
+featuredImageStatus: ready
+featuredImageAlt: A civic town hall stands beside a ledger as gold paths from several revenue sources converge into a forecast range.
 status: review
 lifecycleStatus: drafted
 publicLanguage: en
@@ -34,7 +37,7 @@ draftAllowed: true
 publishAllowed: false
 canonicalDecision: approved
 slugDecision: approved
-humanDraftApproval: pending
+humanDraftApproval: approved
 publicationApproval: pending
 translationValidationStatus: validated
 requestedChanges: []

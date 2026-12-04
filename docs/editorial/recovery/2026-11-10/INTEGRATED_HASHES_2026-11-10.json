@@ -1,0 +1,14 @@
+{
+  "recordedAt": "2026-11-10T18:22:23-03:00",
+  "purpose": "Post-integration integrity record",
+  "note": "Cover hashes remain identical to the approved package. Markdown hashes changed only because featuredImage metadata and humanDraftApproval were added after the pre-integration package gate; no article body was rewritten in this step.",
+  "covers": {
+    "local-government-revenue-forecasting": "92ca7a07e2ea6e154b8958a67a17f6a9c8867036dce1d68142d48b6d26096651",
+    "user-fee-policy-explained": "a39c724bfc31c1c6bf0d81c08c2352b9cdfe6f4dddfb3bbc635ef4cd7ebff2d9",
+    "local-government-debt-affordability": "3dcf604c50f5da8ef57ce9c6622decb1efb3d871e2bce262edcfe097a6927a31",
+    "debt-service-in-local-budget": "42b5ec1a217bc1e2f0e9bfe60c65efee455a2809af30fd8d8f83c0080719897a",
+    "capital-asset-management-explained": "8de0e50a0fe0fbfe0766d1d81dce884c49b220588d5e33d55a11be5bf24002d0",
+    "deferred-maintenance-public-infrastructure": "78a9b326577303e5c289d5e6be620d204c36852c5c4b2656eacfa4be2430f34f"
+  },
+  "publicationGate": { "publicationApproval": "pending", "publishAllowed": false }
+}
