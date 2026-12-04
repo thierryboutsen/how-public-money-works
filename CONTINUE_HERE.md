@@ -2,6 +2,8 @@
 
 Checkpoint: 04/12/2026, worktree `recovery/editorial-q4-2026-v1`.
 
+V3 checkpoint commits: `a45a87c`, `c6fb04d`, `bf3d02a`. Draft PR: https://github.com/thierryboutsen/how-public-money-works/pull/29
+
 - HEAD preservado: `9cce9d41d5a5c32a74953212585ac974df30766c`.
 - O worktree já continha alterações editoriais, capas e gates da recuperação; elas foram preservadas.
 - Pacote Jarvis isolado para inspeção em `work/jarvis-p0-v1.1-verified`; ZIP original não foi alterado.
@@ -21,4 +23,4 @@ Próximo passo controlado: o responsável pelo controle de confiança deve forne
 uma vez o trust bundle assinado, com chaves públicas e atestados reais
 vinculados aos hashes calculados pelo sistema. Isso substitui revisões
 repetitivas por artigo, mas não é uma aprovação de publicação. Ainda não houve
-push, merge, deploy ou publicação.
+merge, deploy ou publicação; a branch foi publicada apenas para o PR draft.
