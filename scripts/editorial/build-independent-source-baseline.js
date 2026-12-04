@@ -88,6 +88,17 @@ for (const [pair, pairDocuments] of grouped.entries()) {
 }
 
 result.sourceUrls = [...new Set(result.sourceUrls)].sort();
+result.expected = result.occurrences.map((occurrence) => ({
+  occurrenceId: occurrence.occurrenceId,
+  pair: occurrence.pair,
+  claimId: occurrence.claimId,
+  locale: occurrence.language,
+  articlePath: occurrence.articlePath,
+  checklistLine: occurrence.checklistLine,
+  text: occurrence.text,
+  independentBodySha256: occurrence.bodySha256
+}));
+result.requiredSourceUrlsByPair = Object.fromEntries([...grouped.keys()].map((pair) => [pair, [...new Set(result.documents.filter((document) => document.pair === pair).flatMap((document) => document.sourceUrls))].sort()]));
 result.summary = {
   documents: result.documents.length,
   occurrences: result.occurrences.length,

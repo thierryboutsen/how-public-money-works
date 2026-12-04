@@ -4,9 +4,10 @@ const assert = require('node:assert/strict');
 const test = require('node:test');
 const crypto = require('node:crypto');
 const { evaluate, seal, fingerprint } = require('./source-gate-v3-shadow');
+const { publicKeyFingerprint } = require('./source-gate-v3-registry');
 
-function signed(payload, keyPair, keyId) {
-  return { algorithm: 'ed25519', keyId, publicKeyPem: keyPair.publicKey.export({ type: 'spki', format: 'pem' }), signatureBase64: crypto.sign(null, Buffer.from(require('./source-gate-v3-shadow').canonical(payload), 'utf8'), keyPair.privateKey).toString('base64') };
+function signed(payload, keyPair, keyId, attestationId, issuedAt) {
+  return { algorithm: 'ed25519', keyId, attestationId, issuedAt, signatureBase64: crypto.sign(null, Buffer.from(require('./source-gate-v3-shadow').canonical(payload), 'utf8'), keyPair.privateKey).toString('base64') };
 }
 
 function fixture() {
@@ -14,7 +15,7 @@ function fixture() {
   const bodyAnchors = [{ line: 10, text: 'forecast guidance' }];
   const assertion = { occurrenceId: 'en:10', pair: 'revenue-forecasting', articlePath: 'content/review/en.md', text: 'Forecasts inform decisions.', claimId: 'rf-1', locale: 'en', checklistLine: 10, bodyAnchors, status: 'SUPPORTED', evidenceRefs: ['gfoa-forecast'] };
   const ptAssertion = { ...assertion, occurrenceId: 'pt:10', articlePath: 'content/review/pt.md', locale: 'pt-BR' };
-  const baseline = { schema: 'hpmw.independent-source-baseline.v1', project: 'How Public Money Works', expected: [assertion, ptAssertion].map((item) => ({ occurrenceId: item.occurrenceId, pair: item.pair, locale: item.locale, claimId: item.claimId, articlePath: item.articlePath, checklistLine: item.checklistLine, bodySha256: fingerprint({ text: item.text, bodyAnchors: item.bodyAnchors }) })), requiredSourceUrls: [source.url] };
+  const baseline = { schema: 'hpmw.test-baseline.v1', project: 'How Public Money Works', expected: [assertion, ptAssertion].map((item) => ({ occurrenceId: item.occurrenceId, pair: item.pair, locale: item.locale, claimId: item.claimId, articlePath: item.articlePath, checklistLine: item.checklistLine, bodySha256: fingerprint({ text: item.text, bodyAnchors: item.bodyAnchors }) })), requiredSourceUrls: [source.url] };
   const payload = seal({ schema: 'hpmw.source-agent-review.v1', project: baseline.project, actor: { kind: 'automated_agent', id: 'jarvis', name: 'Jarvis', }, observedAt: '2026-12-04T12:01:00Z', humanEditorialApproval: null, humanSourceReview: null, publicationAuthorization: null, sources: [source], assertions: [assertion, ptAssertion] });
   const policyKeys = crypto.generateKeyPairSync('ed25519');
   const producerKeys = crypto.generateKeyPairSync('ed25519');
@@ -24,9 +25,14 @@ function fixture() {
   const baselineSha256 = fingerprint(baseline);
   const binding = fingerprint({ project: baseline.project, pair: 'revenue-forecasting', packageSha256: payload.packageSha256, baselineSha256, articleDigest, policyVersion: 'hpmw-agent-shadow-v1' });
   const policyPayload = { project: baseline.project, pair: 'revenue-forecasting', packageSha256: payload.packageSha256, baselineSha256, articleDigest, policyVersion: 'hpmw-agent-shadow-v1', approved: true };
-  const policy = { approved: true, kind: 'human_policy_approval', version: 'hpmw-agent-shadow-v1', principal: 'human-control-plane', approvedAt: '2026-12-04T12:02:00Z', signaturePayloadSha256: fingerprint(policyPayload), signature: signed(policyPayload, policyKeys, 'test-policy-key') };
+  const policy = { approved: true, kind: 'human_policy_approval', version: 'hpmw-agent-shadow-v1', principal: 'human-control-plane', approvedAt: '2026-12-04T12:02:00Z', signaturePayloadSha256: fingerprint({ ...policyPayload, approvedAt: '2026-12-04T12:02:00Z', attestationId: 'att-policy-1' }), signature: signed({ ...policyPayload, approvedAt: '2026-12-04T12:02:00Z', attestationId: 'att-policy-1' }, policyKeys, 'test-policy-key', 'att-policy-1', '2026-12-04T12:02:00Z') };
   const reviewPayload = { project: baseline.project, pair: 'revenue-forecasting', packageSha256: payload.packageSha256, baselineSha256, articleDigest, binding, decision: 'CONCUR', policyVersion: 'hpmw-agent-shadow-v1' };
-  const trust = { schema: 'hpmw.source-gate-trust.v1', policy, producer: { principal: 'jarvis', actorId: 'jarvis', signature: signed({ project: baseline.project, pair: 'revenue-forecasting', packageSha256: payload.packageSha256, actorId: 'jarvis', policyVersion: 'hpmw-agent-shadow-v1' }, producerKeys, 'test-producer-key') }, independentReview: { kind: 'independent_human_source_review', principal: 'independent-reviewer', decision: 'CONCUR', reviewedAt: '2026-12-04T12:03:00Z', binding, signature: signed(reviewPayload, reviewKeys, 'test-review-key') } };
+  const registry = { schema: 'hpmw.source-gate-key-registry.v1', identities: [
+    { id: 'jarvis', keyId: 'test-producer-key', role: 'producer', publicKeyPem: producerKeys.publicKey.export({ type: 'spki', format: 'pem' }), publicKeyFingerprint: publicKeyFingerprint(producerKeys.publicKey.export({ type: 'spki', format: 'pem' })), registeredAt: '2026-12-04T11:00:00Z', status: 'active', permissions: ['source-gate-v3:attest'], policies: ['hpmw-agent-shadow-v1'] },
+    { id: 'human-control-plane', keyId: 'test-policy-key', role: 'policy-authority', publicKeyPem: policyKeys.publicKey.export({ type: 'spki', format: 'pem' }), publicKeyFingerprint: publicKeyFingerprint(policyKeys.publicKey.export({ type: 'spki', format: 'pem' })), registeredAt: '2026-12-04T11:00:00Z', status: 'active', permissions: ['source-gate-v3:attest'], policies: ['hpmw-agent-shadow-v1'] },
+    { id: 'independent-reviewer', keyId: 'test-review-key', role: 'independent-verifier', publicKeyPem: reviewKeys.publicKey.export({ type: 'spki', format: 'pem' }), publicKeyFingerprint: publicKeyFingerprint(reviewKeys.publicKey.export({ type: 'spki', format: 'pem' })), registeredAt: '2026-12-04T11:00:00Z', status: 'active', permissions: ['source-gate-v3:attest'], policies: ['hpmw-agent-shadow-v1'] }
+  ] };
+  const trust = { schema: 'hpmw.source-gate-trust.v1', registry, policy, producer: { principal: 'jarvis', actorId: 'jarvis', signature: signed({ project: baseline.project, pair: 'revenue-forecasting', packageSha256: payload.packageSha256, actorId: 'jarvis', policyVersion: 'hpmw-agent-shadow-v1', issuedAt: '2026-12-04T12:01:30Z', attestationId: 'att-producer-1' }, producerKeys, 'test-producer-key', 'att-producer-1', '2026-12-04T12:01:30Z') }, independentReview: { kind: 'independent_human_source_review', principal: 'independent-reviewer', decision: 'CONCUR', reviewedAt: '2026-12-04T12:03:00Z', binding, signature: signed({ ...reviewPayload, reviewedAt: '2026-12-04T12:03:00Z', attestationId: 'att-review-1' }, reviewKeys, 'test-review-key', 'att-review-1', '2026-12-04T12:03:00Z') } };
   return { payload, baseline, trust };
 }
 
