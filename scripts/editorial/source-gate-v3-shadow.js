@@ -15,6 +15,7 @@ function canonical(value) {
 }
 
 function fingerprint(value) { return digest(canonical(value)); }
+function baselineDigest(value) { return fingerprint(without(value, 'generatedAt')); }
 function without(value, field) { return Object.fromEntries(Object.entries(value || {}).filter(([key]) => key !== field)); }
 function text(value) { return typeof value === 'string' && value.trim().length > 0; }
 function hash(value) { return typeof value === 'string' && /^[a-f0-9]{64}$/.test(value); }
@@ -98,13 +99,14 @@ function evaluate(payload, baseline, pair, trusted) {
   }
 
   const targetDigest = fingerprint(target.map((assertion) => ({ occurrenceId: assertion.occurrenceId, claimId: assertion.claimId, locale: assertion.locale, articlePath: assertion.articlePath, checklistLine: assertion.checklistLine, text: assertion.text, bodyAnchors: assertion.bodyAnchors, status: assertion.status, evidenceRefs: assertion.evidenceRefs })).sort((a, b) => a.occurrenceId.localeCompare(b.occurrenceId)));
-  const baselineSha256 = fingerprint(baseline);
+  const baselineSha256 = baselineDigest(baseline);
   const binding = fingerprint({ project: baseline.project, pair, packageSha256: payload.packageSha256, baselineSha256, articleDigest: targetDigest, policyVersion: 'hpmw-agent-shadow-v1' });
   const policy = trusted.policy;
   const review = trusted.independentReview;
   if (trusted.schema !== 'hpmw.source-gate-trust.v1') error('TRUST_CONFIG_SCHEMA_INVALID');
   for (const registryError of validateRegistry(trusted.registry)) error(registryError);
-  const attestationIds = [trusted.producer?.signature?.attestationId, policy?.signature?.attestationId, review?.signature?.attestationId];
+  const custody = trusted.custody;
+  const attestationIds = [trusted.producer?.signature?.attestationId, custody?.signature?.attestationId, policy?.signature?.attestationId, review?.signature?.attestationId];
   if (attestationIds.some((id) => !text(id)) || new Set(attestationIds).size !== attestationIds.length) error('ATTESTATION_ID_DUPLICATE_OR_MISSING');
   if (policy?.approved !== true || policy.kind !== 'human_policy_approval' || policy.version !== 'hpmw-agent-shadow-v1' || !text(policy.principal) || !iso(policy.approvedAt)) error('POLICY_NOT_APPROVED');
   const policyPayload = { project: baseline.project, pair, packageSha256: payload.packageSha256, baselineSha256, articleDigest: targetDigest, policyVersion: policy?.version, approved: policy?.approved, approvedAt: policy?.approvedAt, attestationId: policy?.signature?.attestationId };
@@ -112,12 +114,17 @@ function evaluate(payload, baseline, pair, trusted) {
   const policySignatureError = verifySignature(policy?.signature, policyPayload, 'POLICY', trusted.registry, 'policy-authority', policy?.version);
   if (policySignatureError) error(policySignatureError);
   const producerIdentity = resolveIdentity(trusted.registry, trusted.producer?.signature?.keyId, 'producer', policy?.version);
-  if (producerIdentity.identity && policy?.signature?.keyId && review?.signature?.keyId && new Set([producerIdentity.identity.publicKeyFingerprint, trusted.registry.identities.find((item) => item.keyId === policy.signature.keyId)?.publicKeyFingerprint, trusted.registry.identities.find((item) => item.keyId === review.signature.keyId)?.publicKeyFingerprint]).size !== 3) error('ROLE_KEYS_MUST_BE_DISTINCT');
   if (trusted.producer?.actorId !== payload.actor?.id || trusted.producer?.principal !== producerIdentity.identity?.id || payload.actor?.id !== producerIdentity.identity?.id) error('PRODUCER_IDENTITY_MISMATCH');
   const producerPayload = { project: baseline.project, pair, packageSha256: payload.packageSha256, actorId: payload.actor?.id, policyVersion: policy?.version, issuedAt: trusted.producer?.signature?.issuedAt, attestationId: trusted.producer?.signature?.attestationId };
   const producerSignatureError = verifySignature(trusted.producer?.signature, producerPayload, 'PRODUCER', trusted.registry, 'producer', policy?.version);
   if (producerSignatureError) error(producerSignatureError);
+  const custodianIdentity = resolveIdentity(trusted.registry, custody?.signature?.keyId, 'delegated-custodian', policy?.version);
+  const custodyPayload = { project: baseline.project, pair, packageSha256: payload.packageSha256, declaredProducerId: payload.actor?.id, declaredProducerKind: payload.actor?.kind, deliveryId: custody?.deliveryId, originRef: custody?.originRef, provenanceStatus: custody?.provenanceStatus, originalAuthStatus: custody?.originalAuthStatus, policyVersion: policy?.version, receivedAt: custody?.receivedAt, attestationId: custody?.signature?.attestationId };
+  if (!text(custody?.deliveryId) || !text(custody?.originRef) || custody?.provenanceStatus !== 'RECEIVED_INTEGRITY_CHECKED' || custody?.originalAuthStatus !== 'NOT_CRYPTOGRAPHICALLY_VERIFIED' || custody?.custodianPrincipal !== custodianIdentity.identity?.id || custodianIdentity.identity?.id === producerIdentity.identity?.id) error('CUSTODY_PROVENANCE_OR_IDENTITY_INVALID');
+  const custodySignatureError = verifySignature(custody?.signature, custodyPayload, 'CUSTODY', trusted.registry, 'delegated-custodian', policy?.version);
+  if (custodySignatureError) error(custodySignatureError);
   const reviewIdentity = resolveIdentity(trusted.registry, review?.signature?.keyId, 'independent-verifier', policy?.version);
+  if (producerIdentity.identity && custodianIdentity.identity && policy?.signature?.keyId && review?.signature?.keyId && new Set([producerIdentity.identity.publicKeyFingerprint, custodianIdentity.identity.publicKeyFingerprint, trusted.registry.identities.find((item) => item.keyId === policy.signature.keyId)?.publicKeyFingerprint, trusted.registry.identities.find((item) => item.keyId === review.signature.keyId)?.publicKeyFingerprint]).size !== 4) error('ROLE_KEYS_MUST_BE_DISTINCT');
   if (!['independent_automated_source_review', 'independent_human_source_review'].includes(review?.kind) || !text(review.principal) || review.principal !== reviewIdentity.identity?.id || review.principal === producerIdentity.identity?.id || review.decision !== 'CONCUR' || review.binding !== binding || !iso(review.reviewedAt) || Date.parse(review.reviewedAt) < Date.parse(payload.observedAt) || Date.parse(review.reviewedAt) < Date.parse(policy?.approvedAt)) error('INDEPENDENT_REVIEW_MISSING_OR_DIVERGENT');
   const reviewPayload = { project: baseline.project, pair, packageSha256: payload.packageSha256, baselineSha256, articleDigest: targetDigest, binding, decision: review?.decision, policyVersion: policy?.version, reviewedAt: review?.reviewedAt, attestationId: review?.signature?.attestationId };
   const reviewSignatureError = verifySignature(review?.signature, reviewPayload, 'REVIEW', trusted.registry, 'independent-verifier', policy?.version);
@@ -125,4 +132,4 @@ function evaluate(payload, baseline, pair, trusted) {
   return { result: problems.length ? 'BLOCKED_IN_SHADOW' : 'SOURCE_GATE_ONLY', sourceGateEligible: problems.length === 0, publicationAuthorized: false, binding, articleDigest: targetDigest, baselineSha256, problems };
 }
 
-module.exports = { digest, canonical, fingerprint, seal, evaluate, readJson };
+module.exports = { digest, canonical, fingerprint, baselineDigest, seal, evaluate, readJson };

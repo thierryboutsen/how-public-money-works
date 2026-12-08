@@ -12,7 +12,7 @@ function identity(id, role) {
 }
 
 test('registry accepts three distinct active role keys', () => {
-  const entries = [identity('jarvis', 'producer'), identity('policy', 'policy-authority'), identity('reviewer', 'independent-verifier')];
+  const entries = [identity('jarvis', 'producer'), identity('custodian', 'delegated-custodian'), identity('policy', 'policy-authority'), identity('reviewer', 'independent-verifier')];
   assert.deepEqual(validateRegistry({ schema: 'hpmw.source-gate-key-registry.v1', identities: entries.map((item) => item.entry) }), []);
 });
 

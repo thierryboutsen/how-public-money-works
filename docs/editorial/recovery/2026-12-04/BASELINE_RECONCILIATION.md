@@ -2,6 +2,15 @@
 
 Data da execução: 04/12/2026.
 
+Fingerprint canônico recalculado em 08/12/2026 diretamente dos arquivos reais
+(exclui somente o campo volátil `generatedAt`):
+
+`ba3ad1dd4eb3db9d9e2c8eb4a46871d38f916ea0a67c01e0ffb381ab044b45de`
+
+O mesmo fingerprint foi obtido em duas execuções consecutivas. O valor antigo
+`d991a356887f5c9c68cc081917691398cc23d4a475aca26258bb5ca8cd67c77c` não é
+reutilizado.
+
 O baseline independente foi reconstruído diretamente dos 12 arquivos em
 `content/review`, sem usar o pacote Jarvis como fonte de contagem. O artefato
 gerado é `.editorial/source-baseline-independent.json` e não contém aprovação

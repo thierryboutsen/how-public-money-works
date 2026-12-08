@@ -14,8 +14,8 @@ confiança externo fornecido por controle confiável, o resultado é
 identidade de revisor ou autorização humana.
 
 O controle externo precisa fornecer, fora do pacote do agente e do bundle de
-confiança, atestados Ed25519 do produtor Jarvis, da política autorizada e da
-revisão independente. As chaves são resolvidas somente por um cadastro
+confiança, atestados Ed25519 do produtor Jarvis, de um custodiante delegado, da
+política autorizada e da revisão independente. As chaves são resolvidas somente por um cadastro
 independente com SHA-256 fixado externamente. Os três fingerprints precisam ser
 distintos e ativos. Todos os atestados incluem timestamp, ID único e vínculo ao
 pacote, baseline, artigo, par e versão da política. A implementação rejeita

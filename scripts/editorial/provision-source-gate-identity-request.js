@@ -4,7 +4,7 @@ const fs = require('node:fs');
 const crypto = require('node:crypto');
 
 const [role, id, keyId, outputPath] = process.argv.slice(2);
-const roles = new Set(['producer', 'policy-authority', 'independent-verifier']);
+const roles = new Set(['producer', 'delegated-custodian', 'policy-authority', 'independent-verifier']);
 if (!roles.has(role) || !id || !keyId || !outputPath) {
   throw new Error('Usage: node provision-source-gate-identity-request.js <role> <identity-id> <key-id> <output.json>');
 }

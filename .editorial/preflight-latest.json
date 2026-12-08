@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-04T20:59:09.252Z",
+  "generatedAt": "2026-12-08T20:00:56.693Z",
   "timezone": "America/Sao_Paulo",
   "nextSlot": {
-    "date": "2026-12-08",
-    "weekday": "Tuesday"
+    "date": "2026-12-10",
+    "weekday": "Thursday"
   },
   "nextSlotReady": false,
   "nextSlotPair": [],

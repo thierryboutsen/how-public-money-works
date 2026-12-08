@@ -20,11 +20,17 @@ pública:
 1. `producer`: `actorId` igual ao produtor registrado (`NEO-DOT-001`) e
    atestado Ed25519 sobre projeto, par, `packageSha256`, `actorId`, versão,
    `issuedAt` e `attestationId`.
-2. `policy`: a decisão autorizadora já registrada pelo responsável, com
+2. `custody`: custodiante delegado registrado, `deliveryId`, `originRef`,
+   `RECEIVED_INTEGRITY_CHECKED` e `NOT_CRYPTOGRAPHICALLY_VERIFIED` para a
+   autoria original quando aplicável. O atestado vincula produtor declarado,
+   pacote, projeto, par, política, timestamp e `attestationId`. Ele prova
+   recebimento e integridade sob o custodiante, não autoria do Jarvis nem
+   veracidade factual.
+3. `policy`: a decisão autorizadora já registrada pelo responsável, com
    `approvedAt`, principal identificável e assinatura Ed25519 sobre projeto,
    par, digest do pacote, digest do baseline independente, digest do artigo,
    versão da política e `approved: true`.
-3. `independentReview`: `keyId` de uma identidade com função
+4. `independentReview`: `keyId` de uma identidade com função
    `independent-verifier`, principal diferente de `NEO-DOT-001`, decisão
    `CONCUR`, data posterior ao pacote e assinatura Ed25519 sobre digests,
    binding, timestamp e decisão.
@@ -47,6 +53,7 @@ repositório fornece somente os procedimentos, sem gerar chaves operacionais:
 
 ```powershell
 node scripts/editorial/provision-source-gate-identity-request.js producer NEO-DOT-001 jarvis-key request-jarvis.json
+node scripts/editorial/provision-source-gate-identity-request.js delegated-custodian CUSTODIAN-01 custodian-key request-custodian.json
 node scripts/editorial/provision-source-gate-identity-request.js policy-authority POLICY-AUTH policy-key request-policy.json
 node scripts/editorial/provision-source-gate-identity-request.js independent-verifier FACTUAL-REVIEWER verifier-key request-verifier.json
 ```
