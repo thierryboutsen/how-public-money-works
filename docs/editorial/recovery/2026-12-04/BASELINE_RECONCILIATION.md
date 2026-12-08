@@ -9,7 +9,9 @@ Fingerprint canônico recalculado em 08/12/2026 diretamente dos arquivos reais
 
 O mesmo fingerprint foi obtido em duas execuções consecutivas. O valor antigo
 `d991a356887f5c9c68cc081917691398cc23d4a475aca26258bb5ca8cd67c77c` não é
-reutilizado.
+reutilizado. O valor `81584ec641964069029d2d6dfad4ea9f0f63818d5dfc8fa8981616cef1357dd5`
+informado pelo Jarvis também não foi reproduzido pela função canônica atual;
+permanece como divergência histórica não confirmada.
 
 O baseline independente foi reconstruído diretamente dos 12 arquivos em
 `content/review`, sem usar o pacote Jarvis como fonte de contagem. O artefato
