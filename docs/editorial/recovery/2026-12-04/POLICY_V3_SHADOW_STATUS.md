@@ -14,14 +14,15 @@ confiança externo fornecido por controle confiável, o resultado é
 identidade de revisor ou autorização humana.
 
 O controle externo precisa fornecer, fora do pacote do agente e do bundle de
-confiança, atestados Ed25519 do produtor Jarvis, de um custodiante delegado, da
-política autorizada e da revisão independente. As chaves são resolvidas somente por um cadastro
-independente com SHA-256 fixado externamente. Os três fingerprints precisam ser
+confiança, atestados Ed25519 conforme o modo: produtor + autoridade + verificador
+no modo direto; ou custodiante delegado + autoridade + verificador no modo
+delegado. As chaves são resolvidas somente por um cadastro independente com
+SHA-256 fixado externamente. Os três fingerprints do modo efetivo precisam ser
 distintos e ativos. Todos os atestados incluem timestamp, ID único e vínculo ao
 pacote, baseline, artigo, par e versão da política. A implementação rejeita
 registros sem passagem (`PAGE_EXISTS_ONLY`), deriva de linhas/textos,
 duplicação de fontes ou ocorrências, par não bilíngue, replay por binding
-diferente, chave trocada/revogada e qualquer autoatestado humano. O executor
+diferença de modo/versão, chave trocada/revogada e qualquer autoatestado humano. O executor
 também rejeita baseline vindo do diretório do pacote Jarvis.
 
 Não existe configuração de confiança assinada disponível neste checkpoint.

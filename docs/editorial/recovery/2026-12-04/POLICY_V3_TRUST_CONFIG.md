@@ -15,12 +15,18 @@ qualquer artigo.
 
 A configuração exigida é `hpmw.source-gate-trust.v1` e referencia somente
 chaves previamente cadastradas; ela não pode carregar sua própria chave
-pública:
+pública. Há dois modos explícitos:
 
-1. `producer`: `actorId` igual ao produtor registrado (`NEO-DOT-001`) e
+- `DIRECT_PRODUCER_ATTESTATION`: produtor, autoridade e verificador assinam;
+  compatibilidade segura com a modalidade anterior.
+- `DELEGATED_CUSTODY_ATTESTATION`: Jarvis permanece como produtor declarado,
+  mas não precisa possuir assinatura nativa; custodiante, autoridade e
+  verificador assinam. A ausência do produtor não aciona fallback.
+
+1. Em modo direto, `producer`: `actorId` igual ao produtor registrado (`NEO-DOT-001`) e
    atestado Ed25519 sobre projeto, par, `packageSha256`, `actorId`, versão,
    `issuedAt` e `attestationId`.
-2. `custody`: custodiante delegado registrado, `deliveryId`, `originRef`,
+2. Em modo delegado, `custody`: custodiante delegado registrado, `deliveryId`, `originRef`,
    `RECEIVED_INTEGRITY_CHECKED` e `NOT_CRYPTOGRAPHICALLY_VERIFIED` para a
    autoria original quando aplicável. O atestado vincula produtor declarado,
    pacote, projeto, par, política, timestamp e `attestationId`. Ele prova
@@ -45,18 +51,22 @@ O sistema calcula e verifica automaticamente:
 - `packageSha256` do material Jarvis;
 - `baselineSha256` do baseline de 46 ocorrências;
 - `articleDigest` das oito ocorrências EN/PT-BR de Revenue Forecasting;
-- `binding` incluindo projeto, par, pacote, baseline, artigo e
-  `hpmw-agent-shadow-v1`.
+- `binding` incluindo projeto, par, pacote, baseline, artigo, modo e versão
+  efetiva (`hpmw-agent-shadow-v1` direto ou `hpmw-agent-shadow-v3.1` delegado).
 
 Cada responsável ou serviço deve gerar e reter sua própria chave privada. O
 repositório fornece somente os procedimentos, sem gerar chaves operacionais:
 
 ```powershell
-node scripts/editorial/provision-source-gate-identity-request.js producer NEO-DOT-001 jarvis-key request-jarvis.json
 node scripts/editorial/provision-source-gate-identity-request.js delegated-custodian CUSTODIAN-01 custodian-key request-custodian.json
 node scripts/editorial/provision-source-gate-identity-request.js policy-authority POLICY-AUTH policy-key request-policy.json
 node scripts/editorial/provision-source-gate-identity-request.js independent-verifier FACTUAL-REVIEWER verifier-key request-verifier.json
 ```
+
+No modo delegado, esses são os únicos três papéis operacionais a provisionar.
+Jarvis continua identificado no pacote como `NEO-DOT-001`; não se cria uma
+chave falsa para ele. O pedido `producer` continua disponível apenas para a
+modalidade direta compatível.
 
 Depois de receber somente as chaves públicas, o operador do cadastro gera uma
 proposta sem sobrescrever o cadastro atual:

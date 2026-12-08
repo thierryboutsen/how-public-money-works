@@ -22,7 +22,7 @@ function validateRegistry(registry, expectedRawSha256) {
   const ids = new Set();
   const fingerprints = new Set();
   for (const identity of registry?.identities || []) {
-    if (!identity.id || !identity.keyId || !['producer', 'delegated-custodian', 'policy-authority', 'independent-verifier'].includes(identity.role) || !identity.publicKeyPem || identity.status !== 'active' || !Array.isArray(identity.permissions) || !identity.permissions.includes('source-gate-v3:attest') || !Array.isArray(identity.policies) || !identity.policies.includes('hpmw-agent-shadow-v1') || !identity.registeredAt) { errors.push(`KEY_REGISTRY_ENTRY_INVALID:${identity.id || 'unknown'}`); continue; }
+    if (!identity.id || !identity.keyId || !['producer', 'delegated-custodian', 'policy-authority', 'independent-verifier'].includes(identity.role) || !identity.publicKeyPem || identity.status !== 'active' || !Array.isArray(identity.permissions) || !identity.permissions.includes('source-gate-v3:attest') || !Array.isArray(identity.policies) || !identity.policies.some((policy) => ['hpmw-agent-shadow-v1', 'hpmw-agent-shadow-v3.1'].includes(policy)) || !identity.registeredAt) { errors.push(`KEY_REGISTRY_ENTRY_INVALID:${identity.id || 'unknown'}`); continue; }
     if (ids.has(identity.id) || ids.has(identity.keyId)) errors.push(`KEY_REGISTRY_DUPLICATE_ID:${identity.id}`);
     ids.add(identity.id); ids.add(identity.keyId);
     try {

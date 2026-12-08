@@ -1,8 +1,9 @@
 {
-  "generatedAt": "2026-12-08T20:00:47.904Z",
+  "generatedAt": "2026-12-08T20:32:48.550Z",
   "packagePath": "work/jarvis-p0-v1.1-verified/SOURCE_REVIEW.json",
   "baselinePath": ".editorial/source-baseline-independent.json",
   "pair": "revenue-forecasting",
+  "authenticationMode": null,
   "packageSha256": "4fecea49fd173727c71dc007d78b32a04068354b8878944797c60f4f1701c22a",
   "baselineSha256": "ba3ad1dd4eb3db9d9e2c8eb4a46871d38f916ea0a67c01e0ffb381ab044b45de",
   "baselineExpectedOccurrences": 46,
