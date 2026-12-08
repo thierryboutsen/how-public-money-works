@@ -3,7 +3,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const { ROOT_DIR } = require('../content-utils');
-const { evaluate, readJson, fingerprint } = require('./source-gate-v3-shadow');
+const { evaluate, readJson, baselineDigest } = require('./source-gate-v3-shadow');
 const { loadRegistry } = require('./source-gate-v3-registry');
 
 const packagePath = process.argv[2] || path.join(ROOT_DIR, 'work', 'jarvis-p0-v1.1-verified', 'SOURCE_REVIEW.json');
@@ -22,6 +22,6 @@ const result = trustPath && fs.existsSync(trustPath) && registryResult.registry
   : { result: 'NOT_CONFIGURED', sourceGateEligible: false, publicationAuthorized: false, problems: [...(!trustPath ? ['EXTERNAL_TRUST_CONFIG_MISSING'] : []), ...registryResult.errors] };
 const outputPath = path.join(ROOT_DIR, '.editorial', 'source-gate-v3-shadow.json');
 fs.mkdirSync(path.dirname(outputPath), { recursive: true });
-const execution = { generatedAt: new Date().toISOString(), packagePath, baselinePath, pair, packageSha256: payload.packageSha256 || null, baselineSha256: fingerprint(baseline), baselineExpectedOccurrences: Array.isArray(baseline.expected) ? baseline.expected.length : 0, packageAssertions: Array.isArray(payload.assertions) ? payload.assertions.length : 0, packageSources: Array.isArray(payload.sources) ? payload.sources.length : 0, ...result };
+const execution = { generatedAt: new Date().toISOString(), packagePath, baselinePath, pair, packageSha256: payload.packageSha256 || null, baselineSha256: baselineDigest(baseline), baselineExpectedOccurrences: Array.isArray(baseline.expected) ? baseline.expected.length : 0, packageAssertions: Array.isArray(payload.assertions) ? payload.assertions.length : 0, packageSources: Array.isArray(payload.sources) ? payload.sources.length : 0, ...result };
 fs.writeFileSync(outputPath, `${JSON.stringify(execution, null, 2)}\n`, 'utf8');
 process.stdout.write(`${JSON.stringify({ outputPath: path.relative(ROOT_DIR, outputPath).replaceAll('\\', '/'), ...execution }, null, 2)}\n`);
