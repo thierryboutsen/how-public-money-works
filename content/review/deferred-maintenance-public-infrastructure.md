@@ -24,6 +24,9 @@ secondaryKeywords:
 searchIntent: informational
 readingTime: 8 min read
 excerpt: Delaying maintenance does not create one universal cost penalty, but it can weaken asset condition, service reliability, and future budget flexibility.
+featuredImage: /assets/article-deferred-maintenance-public-infrastructure-hero.png
+featuredImageStatus: ready
+featuredImageAlt: A working public water main has a weathered joint, with planned repair materials set nearby.
 status: review
 lifecycleStatus: drafted
 publicLanguage: en
@@ -34,7 +37,7 @@ draftAllowed: true
 publishAllowed: false
 canonicalDecision: approved
 slugDecision: approved
-humanDraftApproval: pending
+humanDraftApproval: approved
 publicationApproval: pending
 translationValidationStatus: validated
 requestedChanges: []

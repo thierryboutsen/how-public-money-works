@@ -1,0 +1,1244 @@
+{
+  "schema": "hpmw.independent-source-baseline.v1",
+  "generatedAt": "2026-12-08T20:00:21.875Z",
+  "source": "content/review in recovery/editorial-q4-2026-v1",
+  "documents": [
+    {
+      "pair": "local-government-debt-affordability",
+      "slug": "local-government-debt-affordability",
+      "language": "en",
+      "articlePath": "content/review/local-government-debt-affordability.md",
+      "bodySha256": "a9f5988eb48b7106d1bc773d6eeca1b69580062f5f015103ab3fe521e0dbf5ac",
+      "claimCount": 4,
+      "sourceUrls": [
+        "https://www.gfoa.org/materials/debt-management-policy",
+        "https://www.gfoa.org/best-practices/debt-best-practices",
+        "https://www.msrb.org/Sources-Repayment",
+        "https://www.msrb.org/Official-Statements"
+      ]
+    },
+    {
+      "pair": "local-government-debt-affordability",
+      "slug": "capacidade-de-endividamento-governo-local",
+      "language": "pt-BR",
+      "articlePath": "content/review/capacidade-de-endividamento-governo-local.md",
+      "bodySha256": "cf6def4664d8a1ff8d7b8dcb967bc5e49670087c6924acbccc41355fc2fcef5e",
+      "claimCount": 4,
+      "sourceUrls": [
+        "https://www.gfoa.org/materials/debt-management-policy",
+        "https://www.gfoa.org/best-practices/debt-best-practices",
+        "https://www.msrb.org/Sources-Repayment",
+        "https://www.msrb.org/Official-Statements"
+      ]
+    },
+    {
+      "pair": "capital-asset-management",
+      "slug": "capital-asset-management-explained",
+      "language": "en",
+      "articlePath": "content/review/capital-asset-management-explained.md",
+      "bodySha256": "4c9873de928a19a3ad5ab478c484fa1307f4de1a9f73582d5de725a978aa4a79",
+      "claimCount": 4,
+      "sourceUrls": [
+        "https://www.gfoa.org/asset-management",
+        "https://www.gfoa.org/materials/capital-asset-management"
+      ]
+    },
+    {
+      "pair": "capital-asset-management",
+      "slug": "gestao-de-ativos-de-capital-governo-local",
+      "language": "pt-BR",
+      "articlePath": "content/review/gestao-de-ativos-de-capital-governo-local.md",
+      "bodySha256": "30c9ed65c9cc9bc648e1034bff02386b5fce693578114711a08b2ef95f88a632",
+      "claimCount": 4,
+      "sourceUrls": [
+        "https://www.gfoa.org/asset-management",
+        "https://www.gfoa.org/materials/capital-asset-management"
+      ]
+    },
+    {
+      "pair": "debt-service-local-budget",
+      "slug": "debt-service-in-local-budget",
+      "language": "en",
+      "articlePath": "content/review/debt-service-in-local-budget.md",
+      "bodySha256": "32d5daa4137cca6ac50c99b4a09448a167a87965860780c93749262562c5d2a1",
+      "claimCount": 4,
+      "sourceUrls": [
+        "https://www.msrb.org/Sources-Repayment",
+        "https://www.msrb.org/Principal-Repayment",
+        "https://www.msrb.org/Official-Statements",
+        "https://www.gfoa.org/materials/debt-management-policy"
+      ]
+    },
+    {
+      "pair": "debt-service-local-budget",
+      "slug": "servico-da-divida-no-orcamento-local",
+      "language": "pt-BR",
+      "articlePath": "content/review/servico-da-divida-no-orcamento-local.md",
+      "bodySha256": "c75f832cef1758f26f5bde4b8f156656ed98fb41b51c7d47d62b412777aab39f",
+      "claimCount": 4,
+      "sourceUrls": [
+        "https://www.msrb.org/sites/default/files/2022-08/MSRB-Glossary-of-Municipal-Securities-Terms-Third_Edition-August-2013.pdf",
+        "https://www.msrb.org/Sources-Repayment",
+        "https://www.msrb.org/Principal-Repayment",
+        "https://www.msrb.org/Official-Statements",
+        "https://www.gfoa.org/materials/debt-management-policy"
+      ]
+    },
+    {
+      "pair": "deferred-maintenance-public-infrastructure",
+      "slug": "deferred-maintenance-public-infrastructure",
+      "language": "en",
+      "articlePath": "content/review/deferred-maintenance-public-infrastructure.md",
+      "bodySha256": "abfe0e5d530eba4e042484e1b59ef53ed545a9a0c7593737b398054862959a46",
+      "claimCount": 3,
+      "sourceUrls": [
+        "https://www.gfoa.org/asset-management",
+        "https://www.gfoa.org/materials/capital-asset-management"
+      ]
+    },
+    {
+      "pair": "deferred-maintenance-public-infrastructure",
+      "slug": "manutencao-adiada-infraestrutura-publica",
+      "language": "pt-BR",
+      "articlePath": "content/review/manutencao-adiada-infraestrutura-publica.md",
+      "bodySha256": "32e78a3dce77059901fc9ec8783aa1c38205cea5776152ccaa8f3b99a039160c",
+      "claimCount": 3,
+      "sourceUrls": [
+        "https://www.gfoa.org/asset-management",
+        "https://www.gfoa.org/materials/capital-asset-management"
+      ]
+    },
+    {
+      "pair": "local-government-revenue-forecasting",
+      "slug": "local-government-revenue-forecasting",
+      "language": "en",
+      "articlePath": "content/review/local-government-revenue-forecasting.md",
+      "bodySha256": "84575035566803a4ab69ac68fbe166c62f390ab7231883662c6636cc67759092",
+      "claimCount": 4,
+      "sourceUrls": [
+        "https://www.gfoa.org/materials/financial-forecasting-in-the-budget-preparation-process",
+        "https://www.gfoa.org/long-form/the-steps-of-the-budget-process",
+        "https://www.gfoa.org/materials/informed-decision-making-forecasting",
+        "https://www.gfoa.org/forecastbook"
+      ]
+    },
+    {
+      "pair": "local-government-revenue-forecasting",
+      "slug": "previsao-de-receitas-governo-local",
+      "language": "pt-BR",
+      "articlePath": "content/review/previsao-de-receitas-governo-local.md",
+      "bodySha256": "ed4b6345e37ca74667330840a3e0fa7cc7673099395fdc2484f1cc644f149ed5",
+      "claimCount": 4,
+      "sourceUrls": [
+        "https://www.gfoa.org/materials/financial-forecasting-in-the-budget-preparation-process",
+        "https://www.gfoa.org/long-form/the-steps-of-the-budget-process",
+        "https://www.gfoa.org/materials/informed-decision-making-forecasting",
+        "https://www.gfoa.org/forecastbook"
+      ]
+    },
+    {
+      "pair": "user-fee-policy-explained",
+      "slug": "user-fee-policy-explained",
+      "language": "en",
+      "articlePath": "content/review/user-fee-policy-explained.md",
+      "bodySha256": "8538f07c75cf5236d87d2483d02f0e947adbb4d52b92dc178eb51fd3e2d97e44",
+      "claimCount": 4,
+      "sourceUrls": [
+        "https://www.gfoa.org/bp-user-fee-policy",
+        "https://www.gfoa.org/fpc-user-fees",
+        "https://www.gfoa.org/materials/imposed-fee-and-fine-use-by-local-governments",
+        "https://www.gfoa.org/fees-fine-policies"
+      ]
+    },
+    {
+      "pair": "user-fee-policy-explained",
+      "slug": "politica-de-taxas-por-servicos-publicos",
+      "language": "pt-BR",
+      "articlePath": "content/review/politica-de-taxas-por-servicos-publicos.md",
+      "bodySha256": "4e721cb69da85bfc552f4c834c89f641166d7002b34811bec9ef542f261a75d6",
+      "claimCount": 4,
+      "sourceUrls": [
+        "https://www.gfoa.org/bp-user-fee-policy",
+        "https://www.gfoa.org/fpc-user-fees",
+        "https://www.gfoa.org/materials/imposed-fee-and-fine-use-by-local-governments",
+        "https://www.gfoa.org/fees-fine-policies"
+      ]
+    }
+  ],
+  "occurrences": [
+    {
+      "occurrenceId": "local-government-debt-affordability:186",
+      "pair": "local-government-debt-affordability",
+      "claimId": "local-government-debt-affordability:claim-1",
+      "language": "en",
+      "articlePath": "content/review/local-government-debt-affordability.md",
+      "checklistLine": 186,
+      "text": "GFOA recommends comprehensive written debt management policies reflecting applicable laws and issuer-specific needs.",
+      "status": "validated",
+      "bodySha256": "a9f5988eb48b7106d1bc773d6eeca1b69580062f5f015103ab3fe521e0dbf5ac",
+      "pairedConceptText": "GFOA recommends comprehensive written debt management policies reflecting applicable laws and issuer-specific needs."
+    },
+    {
+      "occurrenceId": "local-government-debt-affordability:188",
+      "pair": "local-government-debt-affordability",
+      "claimId": "local-government-debt-affordability:claim-2",
+      "language": "en",
+      "articlePath": "content/review/local-government-debt-affordability.md",
+      "checklistLine": 188,
+      "text": "debt policies may address legal, public-policy, financial, and planning limits, including debt-service and other ratios.",
+      "status": "validated",
+      "bodySha256": "a9f5988eb48b7106d1bc773d6eeca1b69580062f5f015103ab3fe521e0dbf5ac",
+      "pairedConceptText": "debt policies may address legal, public-policy, financial, and planning limits, including debt-service and other ratios."
+    },
+    {
+      "occurrenceId": "local-government-debt-affordability:190",
+      "pair": "local-government-debt-affordability",
+      "claimId": "repayment-structure",
+      "language": "en",
+      "articlePath": "content/review/local-government-debt-affordability.md",
+      "checklistLine": 190,
+      "text": "sources of repayment vary by municipal security structure.",
+      "status": "validated",
+      "bodySha256": "a9f5988eb48b7106d1bc773d6eeca1b69580062f5f015103ab3fe521e0dbf5ac",
+      "pairedConceptText": "sources of repayment vary by municipal security structure."
+    },
+    {
+      "occurrenceId": "local-government-debt-affordability:192",
+      "pair": "local-government-debt-affordability",
+      "claimId": "local-government-debt-affordability:claim-4",
+      "language": "en",
+      "articlePath": "content/review/local-government-debt-affordability.md",
+      "checklistLine": 192,
+      "text": "debt affordability is presented as issuer-specific and no universal safe ratio is asserted.",
+      "status": "jurisdictional-variation-validated-no-national-rule-asserted",
+      "bodySha256": "a9f5988eb48b7106d1bc773d6eeca1b69580062f5f015103ab3fe521e0dbf5ac",
+      "pairedConceptText": "debt affordability is presented as issuer-specific and no universal safe ratio is asserted."
+    },
+    {
+      "occurrenceId": "capacidade-de-endividamento-governo-local:183",
+      "pair": "local-government-debt-affordability",
+      "claimId": "local-government-debt-affordability:claim-1",
+      "language": "pt-BR",
+      "articlePath": "content/review/capacidade-de-endividamento-governo-local.md",
+      "checklistLine": 183,
+      "text": "GFOA recomenda políticas abrangentes e escritas de gestão da dívida, adaptadas às leis e necessidades do emissor.",
+      "status": "validated",
+      "bodySha256": "cf6def4664d8a1ff8d7b8dcb967bc5e49670087c6924acbccc41355fc2fcef5e",
+      "pairedConceptText": "GFOA recommends comprehensive written debt management policies reflecting applicable laws and issuer-specific needs."
+    },
+    {
+      "occurrenceId": "capacidade-de-endividamento-governo-local:185",
+      "pair": "local-government-debt-affordability",
+      "claimId": "local-government-debt-affordability:claim-2",
+      "language": "pt-BR",
+      "articlePath": "content/review/capacidade-de-endividamento-governo-local.md",
+      "checklistLine": 185,
+      "text": "políticas de dívida podem considerar limites legais, financeiros, de planejamento e razões de serviço da dívida.",
+      "status": "validated",
+      "bodySha256": "cf6def4664d8a1ff8d7b8dcb967bc5e49670087c6924acbccc41355fc2fcef5e",
+      "pairedConceptText": "debt policies may address legal, public-policy, financial, and planning limits, including debt-service and other ratios."
+    },
+    {
+      "occurrenceId": "capacidade-de-endividamento-governo-local:187",
+      "pair": "local-government-debt-affordability",
+      "claimId": "repayment-structure",
+      "language": "pt-BR",
+      "articlePath": "content/review/capacidade-de-endividamento-governo-local.md",
+      "checklistLine": 187,
+      "text": "a fonte de pagamento varia conforme a estrutura do título municipal.",
+      "status": "validated",
+      "bodySha256": "cf6def4664d8a1ff8d7b8dcb967bc5e49670087c6924acbccc41355fc2fcef5e",
+      "pairedConceptText": "sources of repayment vary by municipal security structure."
+    },
+    {
+      "occurrenceId": "capacidade-de-endividamento-governo-local:189",
+      "pair": "local-government-debt-affordability",
+      "claimId": "local-government-debt-affordability:claim-4",
+      "language": "pt-BR",
+      "articlePath": "content/review/capacidade-de-endividamento-governo-local.md",
+      "checklistLine": 189,
+      "text": "o texto não apresenta uma razão universal de endividamento seguro.",
+      "status": "jurisdictional-variation-validated-no-national-rule-asserted",
+      "bodySha256": "cf6def4664d8a1ff8d7b8dcb967bc5e49670087c6924acbccc41355fc2fcef5e",
+      "pairedConceptText": "debt affordability is presented as issuer-specific and no universal safe ratio is asserted."
+    },
+    {
+      "occurrenceId": "capital-asset-management-explained:190",
+      "pair": "capital-asset-management",
+      "claimId": "asset-assess-plan",
+      "language": "en",
+      "articlePath": "content/review/capital-asset-management-explained.md",
+      "checklistLine": 190,
+      "text": "GFOA recommends systems for assessing capital assets and planning/budgeting for maintenance and replacement.",
+      "status": "validated",
+      "bodySha256": "4c9873de928a19a3ad5ab478c484fa1307f4de1a9f73582d5de725a978aa4a79",
+      "pairedConceptText": "GFOA recommends systems for assessing capital assets and planning/budgeting for maintenance and replacement."
+    },
+    {
+      "occurrenceId": "capital-asset-management-explained:192",
+      "pair": "capital-asset-management",
+      "claimId": "capital-asset-management:claim-2",
+      "language": "en",
+      "articlePath": "content/review/capital-asset-management-explained.md",
+      "checklistLine": 192,
+      "text": "public assets deteriorate and require maintenance and eventual replacement.",
+      "status": "validated",
+      "bodySha256": "4c9873de928a19a3ad5ab478c484fa1307f4de1a9f73582d5de725a978aa4a79",
+      "pairedConceptText": "public assets deteriorate and require maintenance and eventual replacement."
+    },
+    {
+      "occurrenceId": "capital-asset-management-explained:194",
+      "pair": "capital-asset-management",
+      "claimId": "capital-asset-management:claim-3",
+      "language": "en",
+      "articlePath": "content/review/capital-asset-management-explained.md",
+      "checklistLine": 194,
+      "text": "asset management should connect maintenance/replacement needs to financial and capital planning.",
+      "status": "validated",
+      "bodySha256": "4c9873de928a19a3ad5ab478c484fa1307f4de1a9f73582d5de725a978aa4a79",
+      "pairedConceptText": "asset management should connect maintenance/replacement needs to financial and capital planning."
+    },
+    {
+      "occurrenceId": "capital-asset-management-explained:196",
+      "pair": "capital-asset-management",
+      "claimId": "capital-asset-management:claim-4",
+      "language": "en",
+      "articlePath": "content/review/capital-asset-management-explained.md",
+      "checklistLine": 196,
+      "text": "condition methods and useful lives vary by asset class and government.",
+      "status": "jurisdictional-variation-validated-no-national-rule-asserted",
+      "bodySha256": "4c9873de928a19a3ad5ab478c484fa1307f4de1a9f73582d5de725a978aa4a79",
+      "pairedConceptText": "condition methods and useful lives vary by asset class and government."
+    },
+    {
+      "occurrenceId": "gestao-de-ativos-de-capital-governo-local:188",
+      "pair": "capital-asset-management",
+      "claimId": "asset-assess-plan",
+      "language": "pt-BR",
+      "articlePath": "content/review/gestao-de-ativos-de-capital-governo-local.md",
+      "checklistLine": 188,
+      "text": "GFOA recomenda sistemas para avaliar ativos e planejar/orçar manutenção e reposição.",
+      "status": "validated",
+      "bodySha256": "30c9ed65c9cc9bc648e1034bff02386b5fce693578114711a08b2ef95f88a632",
+      "pairedConceptText": "GFOA recommends systems for assessing capital assets and planning/budgeting for maintenance and replacement."
+    },
+    {
+      "occurrenceId": "gestao-de-ativos-de-capital-governo-local:190",
+      "pair": "capital-asset-management",
+      "claimId": "capital-asset-management:claim-2",
+      "language": "pt-BR",
+      "articlePath": "content/review/gestao-de-ativos-de-capital-governo-local.md",
+      "checklistLine": 190,
+      "text": "ativos públicos deterioram e exigem manutenção e eventual reposição.",
+      "status": "validated",
+      "bodySha256": "30c9ed65c9cc9bc648e1034bff02386b5fce693578114711a08b2ef95f88a632",
+      "pairedConceptText": "public assets deteriorate and require maintenance and eventual replacement."
+    },
+    {
+      "occurrenceId": "gestao-de-ativos-de-capital-governo-local:192",
+      "pair": "capital-asset-management",
+      "claimId": "capital-asset-management:claim-3",
+      "language": "pt-BR",
+      "articlePath": "content/review/gestao-de-ativos-de-capital-governo-local.md",
+      "checklistLine": 192,
+      "text": "gestão de ativos deve se conectar ao planejamento financeiro e de capital.",
+      "status": "validated",
+      "bodySha256": "30c9ed65c9cc9bc648e1034bff02386b5fce693578114711a08b2ef95f88a632",
+      "pairedConceptText": "asset management should connect maintenance/replacement needs to financial and capital planning."
+    },
+    {
+      "occurrenceId": "gestao-de-ativos-de-capital-governo-local:194",
+      "pair": "capital-asset-management",
+      "claimId": "capital-asset-management:claim-4",
+      "language": "pt-BR",
+      "articlePath": "content/review/gestao-de-ativos-de-capital-governo-local.md",
+      "checklistLine": 194,
+      "text": "métodos de condição e vidas úteis variam por ativo e governo.",
+      "status": "jurisdictional-variation-validated-no-national-rule-asserted",
+      "bodySha256": "30c9ed65c9cc9bc648e1034bff02386b5fce693578114711a08b2ef95f88a632",
+      "pairedConceptText": "condition methods and useful lives vary by asset class and government."
+    },
+    {
+      "occurrenceId": "debt-service-in-local-budget:196",
+      "pair": "debt-service-local-budget",
+      "claimId": "debt-service-local-budget:claim-1",
+      "language": "en",
+      "articlePath": "content/review/debt-service-in-local-budget.md",
+      "checklistLine": 196,
+      "text": "MSRB defines debt service to include interest, principal and applicable sinking-fund requirements.",
+      "status": "validated",
+      "bodySha256": "32d5daa4137cca6ac50c99b4a09448a167a87965860780c93749262562c5d2a1",
+      "pairedConceptText": "MSRB defines debt service to include interest, principal and applicable sinking-fund requirements."
+    },
+    {
+      "occurrenceId": "debt-service-in-local-budget:198",
+      "pair": "debt-service-local-budget",
+      "claimId": "repayment-structure",
+      "language": "en",
+      "articlePath": "content/review/debt-service-in-local-budget.md",
+      "checklistLine": 198,
+      "text": "municipal sources of repayment vary by security structure.",
+      "status": "validated",
+      "bodySha256": "32d5daa4137cca6ac50c99b4a09448a167a87965860780c93749262562c5d2a1",
+      "pairedConceptText": "municipal sources of repayment vary by security structure."
+    },
+    {
+      "occurrenceId": "debt-service-in-local-budget:200",
+      "pair": "debt-service-local-budget",
+      "claimId": "debt-service-local-budget:claim-3",
+      "language": "en",
+      "articlePath": "content/review/debt-service-in-local-budget.md",
+      "checklistLine": 200,
+      "text": "official statements typically provide payment timing and pledged-source information.",
+      "status": "validated",
+      "bodySha256": "32d5daa4137cca6ac50c99b4a09448a167a87965860780c93749262562c5d2a1",
+      "pairedConceptText": "official statements typically provide payment timing and pledged-source information."
+    },
+    {
+      "occurrenceId": "debt-service-in-local-budget:202",
+      "pair": "debt-service-local-budget",
+      "claimId": "debt-service-local-budget:claim-4",
+      "language": "en",
+      "articlePath": "content/review/debt-service-in-local-budget.md",
+      "checklistLine": 202,
+      "text": "the article does not assert that all debt service appears in one fund or is paid from one source.",
+      "status": "jurisdictional-variation-validated-no-national-rule-asserted",
+      "bodySha256": "32d5daa4137cca6ac50c99b4a09448a167a87965860780c93749262562c5d2a1",
+      "pairedConceptText": "the article does not assert that all debt service appears in one fund or is paid from one source."
+    },
+    {
+      "occurrenceId": "servico-da-divida-no-orcamento-local:197",
+      "pair": "debt-service-local-budget",
+      "claimId": "debt-service-local-budget:claim-1",
+      "language": "pt-BR",
+      "articlePath": "content/review/servico-da-divida-no-orcamento-local.md",
+      "checklistLine": 197,
+      "text": "a MSRB define debt service incluindo juros, principal e requisitos aplicáveis de fundo de amortização.",
+      "status": "validated",
+      "bodySha256": "c75f832cef1758f26f5bde4b8f156656ed98fb41b51c7d47d62b412777aab39f",
+      "pairedConceptText": "MSRB defines debt service to include interest, principal and applicable sinking-fund requirements."
+    },
+    {
+      "occurrenceId": "servico-da-divida-no-orcamento-local:199",
+      "pair": "debt-service-local-budget",
+      "claimId": "repayment-structure",
+      "language": "pt-BR",
+      "articlePath": "content/review/servico-da-divida-no-orcamento-local.md",
+      "checklistLine": 199,
+      "text": "fontes de pagamento de títulos municipais variam conforme a estrutura.",
+      "status": "validated",
+      "bodySha256": "c75f832cef1758f26f5bde4b8f156656ed98fb41b51c7d47d62b412777aab39f",
+      "pairedConceptText": "municipal sources of repayment vary by security structure."
+    },
+    {
+      "occurrenceId": "servico-da-divida-no-orcamento-local:201",
+      "pair": "debt-service-local-budget",
+      "claimId": "debt-service-local-budget:claim-3",
+      "language": "pt-BR",
+      "articlePath": "content/review/servico-da-divida-no-orcamento-local.md",
+      "checklistLine": 201,
+      "text": "documentos oficiais de emissão normalmente informam o calendário de pagamentos e as fontes prometidas.",
+      "status": "validated",
+      "bodySha256": "c75f832cef1758f26f5bde4b8f156656ed98fb41b51c7d47d62b412777aab39f",
+      "pairedConceptText": "official statements typically provide payment timing and pledged-source information."
+    },
+    {
+      "occurrenceId": "servico-da-divida-no-orcamento-local:203",
+      "pair": "debt-service-local-budget",
+      "claimId": "debt-service-local-budget:claim-4",
+      "language": "pt-BR",
+      "articlePath": "content/review/servico-da-divida-no-orcamento-local.md",
+      "checklistLine": 203,
+      "text": "o artigo não afirma que todo serviço da dívida aparece no mesmo fundo ou é pago pela mesma fonte.",
+      "status": "jurisdictional-variation-validated-no-national-rule-asserted",
+      "bodySha256": "c75f832cef1758f26f5bde4b8f156656ed98fb41b51c7d47d62b412777aab39f",
+      "pairedConceptText": "the article does not assert that all debt service appears in one fund or is paid from one source."
+    },
+    {
+      "occurrenceId": "deferred-maintenance-public-infrastructure:189",
+      "pair": "deferred-maintenance-public-infrastructure",
+      "claimId": "asset-assess-plan",
+      "language": "en",
+      "articlePath": "content/review/deferred-maintenance-public-infrastructure.md",
+      "checklistLine": 189,
+      "text": "GFOA recommends assessing capital assets and planning/budgeting for maintenance and replacement.",
+      "status": "validated",
+      "bodySha256": "abfe0e5d530eba4e042484e1b59ef53ed545a9a0c7593737b398054862959a46",
+      "pairedConceptText": "GFOA recommends assessing capital assets and planning/budgeting for maintenance and replacement."
+    },
+    {
+      "occurrenceId": "deferred-maintenance-public-infrastructure:191",
+      "pair": "deferred-maintenance-public-infrastructure",
+      "claimId": "deferred-maintenance-public-infrastructure:claim-2",
+      "language": "en",
+      "articlePath": "content/review/deferred-maintenance-public-infrastructure.md",
+      "checklistLine": 191,
+      "text": "deferring essential maintenance or replacement can reduce service capacity and increase long-term costs and liabilities as condition declines.",
+      "status": "validated",
+      "bodySha256": "abfe0e5d530eba4e042484e1b59ef53ed545a9a0c7593737b398054862959a46",
+      "pairedConceptText": "deferring essential maintenance or replacement can reduce service capacity and increase long-term costs and liabilities as condition declines."
+    },
+    {
+      "occurrenceId": "deferred-maintenance-public-infrastructure:193",
+      "pair": "deferred-maintenance-public-infrastructure",
+      "claimId": "deferred-maintenance-public-infrastructure:claim-3",
+      "language": "en",
+      "articlePath": "content/review/deferred-maintenance-public-infrastructure.md",
+      "checklistLine": 193,
+      "text": "the impact of deferral depends on asset type and local conditions, and no universal multiplier is asserted.",
+      "status": "jurisdictional-variation-validated-no-national-rule-asserted",
+      "bodySha256": "abfe0e5d530eba4e042484e1b59ef53ed545a9a0c7593737b398054862959a46",
+      "pairedConceptText": "the impact of deferral depends on asset type and local conditions, and no universal multiplier is asserted."
+    },
+    {
+      "occurrenceId": "manutencao-adiada-infraestrutura-publica:189",
+      "pair": "deferred-maintenance-public-infrastructure",
+      "claimId": "asset-assess-plan",
+      "language": "pt-BR",
+      "articlePath": "content/review/manutencao-adiada-infraestrutura-publica.md",
+      "checklistLine": 189,
+      "text": "GFOA recomenda avaliar ativos e planejar/orçar manutenção e reposição.",
+      "status": "validated",
+      "bodySha256": "32e78a3dce77059901fc9ec8783aa1c38205cea5776152ccaa8f3b99a039160c",
+      "pairedConceptText": "GFOA recommends assessing capital assets and planning/budgeting for maintenance and replacement."
+    },
+    {
+      "occurrenceId": "manutencao-adiada-infraestrutura-publica:191",
+      "pair": "deferred-maintenance-public-infrastructure",
+      "claimId": "deferred-maintenance-public-infrastructure:claim-2",
+      "language": "pt-BR",
+      "articlePath": "content/review/manutencao-adiada-infraestrutura-publica.md",
+      "checklistLine": 191,
+      "text": "adiar manutenção ou reposição essencial pode reduzir capacidade de serviço e elevar custos/passivos de longo prazo conforme a condição piora.",
+      "status": "validated",
+      "bodySha256": "32e78a3dce77059901fc9ec8783aa1c38205cea5776152ccaa8f3b99a039160c",
+      "pairedConceptText": "deferring essential maintenance or replacement can reduce service capacity and increase long-term costs and liabilities as condition declines."
+    },
+    {
+      "occurrenceId": "manutencao-adiada-infraestrutura-publica:193",
+      "pair": "deferred-maintenance-public-infrastructure",
+      "claimId": "deferred-maintenance-public-infrastructure:claim-3",
+      "language": "pt-BR",
+      "articlePath": "content/review/manutencao-adiada-infraestrutura-publica.md",
+      "checklistLine": 193,
+      "text": "os efeitos dependem do ativo e das condições locais; não há multiplicador universal no artigo.",
+      "status": "jurisdictional-variation-validated-no-national-rule-asserted",
+      "bodySha256": "32e78a3dce77059901fc9ec8783aa1c38205cea5776152ccaa8f3b99a039160c",
+      "pairedConceptText": "the impact of deferral depends on asset type and local conditions, and no universal multiplier is asserted."
+    },
+    {
+      "occurrenceId": "local-government-revenue-forecasting:236",
+      "pair": "local-government-revenue-forecasting",
+      "claimId": "local-government-revenue-forecasting:claim-1",
+      "language": "en",
+      "articlePath": "content/review/local-government-revenue-forecasting.md",
+      "checklistLine": 236,
+      "text": "GFOA recommends forecasting major revenues and expenditures and integrating forecasts into the budget process.",
+      "status": "validated",
+      "bodySha256": "84575035566803a4ab69ac68fbe166c62f390ab7231883662c6636cc67759092",
+      "pairedConceptText": "GFOA recommends forecasting major revenues and expenditures and integrating forecasts into the budget process."
+    },
+    {
+      "occurrenceId": "local-government-revenue-forecasting:238",
+      "pair": "local-government-revenue-forecasting",
+      "claimId": "local-government-revenue-forecasting:claim-2",
+      "language": "en",
+      "articlePath": "content/review/local-government-revenue-forecasting.md",
+      "checklistLine": 238,
+      "text": "GFOA recommends documenting forecast assumptions and methodology.",
+      "status": "validated",
+      "bodySha256": "84575035566803a4ab69ac68fbe166c62f390ab7231883662c6636cc67759092",
+      "pairedConceptText": "GFOA recommends documenting forecast assumptions and methodology."
+    },
+    {
+      "occurrenceId": "local-government-revenue-forecasting:240",
+      "pair": "local-government-revenue-forecasting",
+      "claimId": "local-government-revenue-forecasting:claim-3",
+      "language": "en",
+      "articlePath": "content/review/local-government-revenue-forecasting.md",
+      "checklistLine": 240,
+      "text": "GFOA recommends regular monitoring and periodic updating of forecasts.",
+      "status": "validated",
+      "bodySha256": "84575035566803a4ab69ac68fbe166c62f390ab7231883662c6636cc67759092",
+      "pairedConceptText": "GFOA recommends regular monitoring and periodic updating of forecasts."
+    },
+    {
+      "occurrenceId": "local-government-revenue-forecasting:242",
+      "pair": "local-government-revenue-forecasting",
+      "claimId": "local-government-revenue-forecasting:claim-4",
+      "language": "en",
+      "articlePath": "content/review/local-government-revenue-forecasting.md",
+      "checklistLine": 242,
+      "text": "forecasting methods and drivers vary by revenue source and government.",
+      "status": "jurisdictional-variation-validated-no-national-rule-asserted",
+      "bodySha256": "84575035566803a4ab69ac68fbe166c62f390ab7231883662c6636cc67759092",
+      "pairedConceptText": "forecasting methods and drivers vary by revenue source and government."
+    },
+    {
+      "occurrenceId": "previsao-de-receitas-governo-local:236",
+      "pair": "local-government-revenue-forecasting",
+      "claimId": "local-government-revenue-forecasting:claim-1",
+      "language": "pt-BR",
+      "articlePath": "content/review/previsao-de-receitas-governo-local.md",
+      "checklistLine": 236,
+      "text": "GFOA recomenda projetar as principais receitas e despesas e integrar as previsões ao orçamento.",
+      "status": "validated",
+      "bodySha256": "ed4b6345e37ca74667330840a3e0fa7cc7673099395fdc2484f1cc644f149ed5",
+      "pairedConceptText": "GFOA recommends forecasting major revenues and expenditures and integrating forecasts into the budget process."
+    },
+    {
+      "occurrenceId": "previsao-de-receitas-governo-local:238",
+      "pair": "local-government-revenue-forecasting",
+      "claimId": "local-government-revenue-forecasting:claim-2",
+      "language": "pt-BR",
+      "articlePath": "content/review/previsao-de-receitas-governo-local.md",
+      "checklistLine": 238,
+      "text": "GFOA recomenda documentar premissas e metodologia.",
+      "status": "validated",
+      "bodySha256": "ed4b6345e37ca74667330840a3e0fa7cc7673099395fdc2484f1cc644f149ed5",
+      "pairedConceptText": "GFOA recommends documenting forecast assumptions and methodology."
+    },
+    {
+      "occurrenceId": "previsao-de-receitas-governo-local:240",
+      "pair": "local-government-revenue-forecasting",
+      "claimId": "local-government-revenue-forecasting:claim-3",
+      "language": "pt-BR",
+      "articlePath": "content/review/previsao-de-receitas-governo-local.md",
+      "checklistLine": 240,
+      "text": "GFOA recomenda monitorar e atualizar periodicamente as previsões.",
+      "status": "validated",
+      "bodySha256": "ed4b6345e37ca74667330840a3e0fa7cc7673099395fdc2484f1cc644f149ed5",
+      "pairedConceptText": "GFOA recommends regular monitoring and periodic updating of forecasts."
+    },
+    {
+      "occurrenceId": "previsao-de-receitas-governo-local:242",
+      "pair": "local-government-revenue-forecasting",
+      "claimId": "local-government-revenue-forecasting:claim-4",
+      "language": "pt-BR",
+      "articlePath": "content/review/previsao-de-receitas-governo-local.md",
+      "checklistLine": 242,
+      "text": "métodos e fatores determinantes variam conforme a fonte de receita e o governo.",
+      "status": "jurisdictional-variation-validated-no-national-rule-asserted",
+      "bodySha256": "ed4b6345e37ca74667330840a3e0fa7cc7673099395fdc2484f1cc644f149ed5",
+      "pairedConceptText": "forecasting methods and drivers vary by revenue source and government."
+    },
+    {
+      "occurrenceId": "user-fee-policy-explained:254",
+      "pair": "user-fee-policy-explained",
+      "claimId": "user-fee-policy-explained:claim-1",
+      "language": "en",
+      "articlePath": "content/review/user-fee-policy-explained.md",
+      "checklistLine": 254,
+      "text": "GFOA defines user fees as charges in exchange for providing a service for purposes of its best practice.",
+      "status": "validated",
+      "bodySha256": "8538f07c75cf5236d87d2483d02f0e947adbb4d52b92dc178eb51fd3e2d97e44",
+      "pairedConceptText": "GFOA defines user fees as charges in exchange for providing a service for purposes of its best practice."
+    },
+    {
+      "occurrenceId": "user-fee-policy-explained:256",
+      "pair": "user-fee-policy-explained",
+      "claimId": "user-fee-policy-explained:claim-2",
+      "language": "en",
+      "articlePath": "content/review/user-fee-policy-explained.md",
+      "checklistLine": 256,
+      "text": "GFOA recommends documenting legal restrictions, fee purpose/strategy, cost-recovery approach where relevant, and review frequency.",
+      "status": "validated",
+      "bodySha256": "8538f07c75cf5236d87d2483d02f0e947adbb4d52b92dc178eb51fd3e2d97e44",
+      "pairedConceptText": "GFOA recommends documenting legal restrictions, fee purpose/strategy, cost-recovery approach where relevant, and review frequency."
+    },
+    {
+      "occurrenceId": "user-fee-policy-explained:258",
+      "pair": "user-fee-policy-explained",
+      "claimId": "user-fee-policy-explained:claim-3",
+      "language": "en",
+      "articlePath": "content/review/user-fee-policy-explained.md",
+      "checklistLine": 258,
+      "text": "GFOA recognizes affordability, market comparison, and behavior incentives as possible fee-policy considerations.",
+      "status": "validated",
+      "bodySha256": "8538f07c75cf5236d87d2483d02f0e947adbb4d52b92dc178eb51fd3e2d97e44",
+      "pairedConceptText": "GFOA recognizes affordability, market comparison, and behavior incentives as possible fee-policy considerations."
+    },
+    {
+      "occurrenceId": "user-fee-policy-explained:260",
+      "pair": "user-fee-policy-explained",
+      "claimId": "user-fee-policy-explained:claim-4",
+      "language": "en",
+      "articlePath": "content/review/user-fee-policy-explained.md",
+      "checklistLine": 260,
+      "text": "fee authority and approval processes vary by jurisdiction and service.",
+      "status": "jurisdictional-variation-validated-no-national-rule-asserted",
+      "bodySha256": "8538f07c75cf5236d87d2483d02f0e947adbb4d52b92dc178eb51fd3e2d97e44",
+      "pairedConceptText": "fee authority and approval processes vary by jurisdiction and service."
+    },
+    {
+      "occurrenceId": "politica-de-taxas-por-servicos-publicos:254",
+      "pair": "user-fee-policy-explained",
+      "claimId": "user-fee-policy-explained:claim-1",
+      "language": "pt-BR",
+      "articlePath": "content/review/politica-de-taxas-por-servicos-publicos.md",
+      "checklistLine": 254,
+      "text": "para fins de sua recomendação, a GFOA define user fees como cobranças em troca da prestação de um serviço.",
+      "status": "validated",
+      "bodySha256": "4e721cb69da85bfc552f4c834c89f641166d7002b34811bec9ef542f261a75d6",
+      "pairedConceptText": "GFOA defines user fees as charges in exchange for providing a service for purposes of its best practice."
+    },
+    {
+      "occurrenceId": "politica-de-taxas-por-servicos-publicos:256",
+      "pair": "user-fee-policy-explained",
+      "claimId": "user-fee-policy-explained:claim-2",
+      "language": "pt-BR",
+      "articlePath": "content/review/politica-de-taxas-por-servicos-publicos.md",
+      "checklistLine": 256,
+      "text": "GFOA recomenda documentar restrições legais, finalidade/estratégia, abordagem de recuperação de custos quando aplicável e frequência de revisão.",
+      "status": "validated",
+      "bodySha256": "4e721cb69da85bfc552f4c834c89f641166d7002b34811bec9ef542f261a75d6",
+      "pairedConceptText": "GFOA recommends documenting legal restrictions, fee purpose/strategy, cost-recovery approach where relevant, and review frequency."
+    },
+    {
+      "occurrenceId": "politica-de-taxas-por-servicos-publicos:258",
+      "pair": "user-fee-policy-explained",
+      "claimId": "user-fee-policy-explained:claim-3",
+      "language": "pt-BR",
+      "articlePath": "content/review/politica-de-taxas-por-servicos-publicos.md",
+      "checklistLine": 258,
+      "text": "GFOA reconhece capacidade de pagamento, comparação de mercado e incentivos de comportamento como possíveis fatores de política.",
+      "status": "validated",
+      "bodySha256": "4e721cb69da85bfc552f4c834c89f641166d7002b34811bec9ef542f261a75d6",
+      "pairedConceptText": "GFOA recognizes affordability, market comparison, and behavior incentives as possible fee-policy considerations."
+    },
+    {
+      "occurrenceId": "politica-de-taxas-por-servicos-publicos:260",
+      "pair": "user-fee-policy-explained",
+      "claimId": "user-fee-policy-explained:claim-4",
+      "language": "pt-BR",
+      "articlePath": "content/review/politica-de-taxas-por-servicos-publicos.md",
+      "checklistLine": 260,
+      "text": "autoridade e processo de aprovação variam conforme jurisdição e serviço.",
+      "status": "jurisdictional-variation-validated-no-national-rule-asserted",
+      "bodySha256": "4e721cb69da85bfc552f4c834c89f641166d7002b34811bec9ef542f261a75d6",
+      "pairedConceptText": "fee authority and approval processes vary by jurisdiction and service."
+    }
+  ],
+  "sourceUrls": [
+    "https://www.gfoa.org/asset-management",
+    "https://www.gfoa.org/best-practices/debt-best-practices",
+    "https://www.gfoa.org/bp-user-fee-policy",
+    "https://www.gfoa.org/fees-fine-policies",
+    "https://www.gfoa.org/forecastbook",
+    "https://www.gfoa.org/fpc-user-fees",
+    "https://www.gfoa.org/long-form/the-steps-of-the-budget-process",
+    "https://www.gfoa.org/materials/capital-asset-management",
+    "https://www.gfoa.org/materials/debt-management-policy",
+    "https://www.gfoa.org/materials/financial-forecasting-in-the-budget-preparation-process",
+    "https://www.gfoa.org/materials/imposed-fee-and-fine-use-by-local-governments",
+    "https://www.gfoa.org/materials/informed-decision-making-forecasting",
+    "https://www.msrb.org/Official-Statements",
+    "https://www.msrb.org/Principal-Repayment",
+    "https://www.msrb.org/Sources-Repayment",
+    "https://www.msrb.org/sites/default/files/2022-08/MSRB-Glossary-of-Municipal-Securities-Terms-Third_Edition-August-2013.pdf"
+  ],
+  "expected": [
+    {
+      "occurrenceId": "local-government-debt-affordability:186",
+      "pair": "local-government-debt-affordability",
+      "claimId": "local-government-debt-affordability:claim-1",
+      "locale": "en",
+      "articlePath": "content/review/local-government-debt-affordability.md",
+      "checklistLine": 186,
+      "text": "GFOA recommends comprehensive written debt management policies reflecting applicable laws and issuer-specific needs.",
+      "independentBodySha256": "a9f5988eb48b7106d1bc773d6eeca1b69580062f5f015103ab3fe521e0dbf5ac"
+    },
+    {
+      "occurrenceId": "local-government-debt-affordability:188",
+      "pair": "local-government-debt-affordability",
+      "claimId": "local-government-debt-affordability:claim-2",
+      "locale": "en",
+      "articlePath": "content/review/local-government-debt-affordability.md",
+      "checklistLine": 188,
+      "text": "debt policies may address legal, public-policy, financial, and planning limits, including debt-service and other ratios.",
+      "independentBodySha256": "a9f5988eb48b7106d1bc773d6eeca1b69580062f5f015103ab3fe521e0dbf5ac"
+    },
+    {
+      "occurrenceId": "local-government-debt-affordability:190",
+      "pair": "local-government-debt-affordability",
+      "claimId": "repayment-structure",
+      "locale": "en",
+      "articlePath": "content/review/local-government-debt-affordability.md",
+      "checklistLine": 190,
+      "text": "sources of repayment vary by municipal security structure.",
+      "independentBodySha256": "a9f5988eb48b7106d1bc773d6eeca1b69580062f5f015103ab3fe521e0dbf5ac"
+    },
+    {
+      "occurrenceId": "local-government-debt-affordability:192",
+      "pair": "local-government-debt-affordability",
+      "claimId": "local-government-debt-affordability:claim-4",
+      "locale": "en",
+      "articlePath": "content/review/local-government-debt-affordability.md",
+      "checklistLine": 192,
+      "text": "debt affordability is presented as issuer-specific and no universal safe ratio is asserted.",
+      "independentBodySha256": "a9f5988eb48b7106d1bc773d6eeca1b69580062f5f015103ab3fe521e0dbf5ac"
+    },
+    {
+      "occurrenceId": "capacidade-de-endividamento-governo-local:183",
+      "pair": "local-government-debt-affordability",
+      "claimId": "local-government-debt-affordability:claim-1",
+      "locale": "pt-BR",
+      "articlePath": "content/review/capacidade-de-endividamento-governo-local.md",
+      "checklistLine": 183,
+      "text": "GFOA recomenda políticas abrangentes e escritas de gestão da dívida, adaptadas às leis e necessidades do emissor.",
+      "independentBodySha256": "cf6def4664d8a1ff8d7b8dcb967bc5e49670087c6924acbccc41355fc2fcef5e"
+    },
+    {
+      "occurrenceId": "capacidade-de-endividamento-governo-local:185",
+      "pair": "local-government-debt-affordability",
+      "claimId": "local-government-debt-affordability:claim-2",
+      "locale": "pt-BR",
+      "articlePath": "content/review/capacidade-de-endividamento-governo-local.md",
+      "checklistLine": 185,
+      "text": "políticas de dívida podem considerar limites legais, financeiros, de planejamento e razões de serviço da dívida.",
+      "independentBodySha256": "cf6def4664d8a1ff8d7b8dcb967bc5e49670087c6924acbccc41355fc2fcef5e"
+    },
+    {
+      "occurrenceId": "capacidade-de-endividamento-governo-local:187",
+      "pair": "local-government-debt-affordability",
+      "claimId": "repayment-structure",
+      "locale": "pt-BR",
+      "articlePath": "content/review/capacidade-de-endividamento-governo-local.md",
+      "checklistLine": 187,
+      "text": "a fonte de pagamento varia conforme a estrutura do título municipal.",
+      "independentBodySha256": "cf6def4664d8a1ff8d7b8dcb967bc5e49670087c6924acbccc41355fc2fcef5e"
+    },
+    {
+      "occurrenceId": "capacidade-de-endividamento-governo-local:189",
+      "pair": "local-government-debt-affordability",
+      "claimId": "local-government-debt-affordability:claim-4",
+      "locale": "pt-BR",
+      "articlePath": "content/review/capacidade-de-endividamento-governo-local.md",
+      "checklistLine": 189,
+      "text": "o texto não apresenta uma razão universal de endividamento seguro.",
+      "independentBodySha256": "cf6def4664d8a1ff8d7b8dcb967bc5e49670087c6924acbccc41355fc2fcef5e"
+    },
+    {
+      "occurrenceId": "capital-asset-management-explained:190",
+      "pair": "capital-asset-management",
+      "claimId": "asset-assess-plan",
+      "locale": "en",
+      "articlePath": "content/review/capital-asset-management-explained.md",
+      "checklistLine": 190,
+      "text": "GFOA recommends systems for assessing capital assets and planning/budgeting for maintenance and replacement.",
+      "independentBodySha256": "4c9873de928a19a3ad5ab478c484fa1307f4de1a9f73582d5de725a978aa4a79"
+    },
+    {
+      "occurrenceId": "capital-asset-management-explained:192",
+      "pair": "capital-asset-management",
+      "claimId": "capital-asset-management:claim-2",
+      "locale": "en",
+      "articlePath": "content/review/capital-asset-management-explained.md",
+      "checklistLine": 192,
+      "text": "public assets deteriorate and require maintenance and eventual replacement.",
+      "independentBodySha256": "4c9873de928a19a3ad5ab478c484fa1307f4de1a9f73582d5de725a978aa4a79"
+    },
+    {
+      "occurrenceId": "capital-asset-management-explained:194",
+      "pair": "capital-asset-management",
+      "claimId": "capital-asset-management:claim-3",
+      "locale": "en",
+      "articlePath": "content/review/capital-asset-management-explained.md",
+      "checklistLine": 194,
+      "text": "asset management should connect maintenance/replacement needs to financial and capital planning.",
+      "independentBodySha256": "4c9873de928a19a3ad5ab478c484fa1307f4de1a9f73582d5de725a978aa4a79"
+    },
+    {
+      "occurrenceId": "capital-asset-management-explained:196",
+      "pair": "capital-asset-management",
+      "claimId": "capital-asset-management:claim-4",
+      "locale": "en",
+      "articlePath": "content/review/capital-asset-management-explained.md",
+      "checklistLine": 196,
+      "text": "condition methods and useful lives vary by asset class and government.",
+      "independentBodySha256": "4c9873de928a19a3ad5ab478c484fa1307f4de1a9f73582d5de725a978aa4a79"
+    },
+    {
+      "occurrenceId": "gestao-de-ativos-de-capital-governo-local:188",
+      "pair": "capital-asset-management",
+      "claimId": "asset-assess-plan",
+      "locale": "pt-BR",
+      "articlePath": "content/review/gestao-de-ativos-de-capital-governo-local.md",
+      "checklistLine": 188,
+      "text": "GFOA recomenda sistemas para avaliar ativos e planejar/orçar manutenção e reposição.",
+      "independentBodySha256": "30c9ed65c9cc9bc648e1034bff02386b5fce693578114711a08b2ef95f88a632"
+    },
+    {
+      "occurrenceId": "gestao-de-ativos-de-capital-governo-local:190",
+      "pair": "capital-asset-management",
+      "claimId": "capital-asset-management:claim-2",
+      "locale": "pt-BR",
+      "articlePath": "content/review/gestao-de-ativos-de-capital-governo-local.md",
+      "checklistLine": 190,
+      "text": "ativos públicos deterioram e exigem manutenção e eventual reposição.",
+      "independentBodySha256": "30c9ed65c9cc9bc648e1034bff02386b5fce693578114711a08b2ef95f88a632"
+    },
+    {
+      "occurrenceId": "gestao-de-ativos-de-capital-governo-local:192",
+      "pair": "capital-asset-management",
+      "claimId": "capital-asset-management:claim-3",
+      "locale": "pt-BR",
+      "articlePath": "content/review/gestao-de-ativos-de-capital-governo-local.md",
+      "checklistLine": 192,
+      "text": "gestão de ativos deve se conectar ao planejamento financeiro e de capital.",
+      "independentBodySha256": "30c9ed65c9cc9bc648e1034bff02386b5fce693578114711a08b2ef95f88a632"
+    },
+    {
+      "occurrenceId": "gestao-de-ativos-de-capital-governo-local:194",
+      "pair": "capital-asset-management",
+      "claimId": "capital-asset-management:claim-4",
+      "locale": "pt-BR",
+      "articlePath": "content/review/gestao-de-ativos-de-capital-governo-local.md",
+      "checklistLine": 194,
+      "text": "métodos de condição e vidas úteis variam por ativo e governo.",
+      "independentBodySha256": "30c9ed65c9cc9bc648e1034bff02386b5fce693578114711a08b2ef95f88a632"
+    },
+    {
+      "occurrenceId": "debt-service-in-local-budget:196",
+      "pair": "debt-service-local-budget",
+      "claimId": "debt-service-local-budget:claim-1",
+      "locale": "en",
+      "articlePath": "content/review/debt-service-in-local-budget.md",
+      "checklistLine": 196,
+      "text": "MSRB defines debt service to include interest, principal and applicable sinking-fund requirements.",
+      "independentBodySha256": "32d5daa4137cca6ac50c99b4a09448a167a87965860780c93749262562c5d2a1"
+    },
+    {
+      "occurrenceId": "debt-service-in-local-budget:198",
+      "pair": "debt-service-local-budget",
+      "claimId": "repayment-structure",
+      "locale": "en",
+      "articlePath": "content/review/debt-service-in-local-budget.md",
+      "checklistLine": 198,
+      "text": "municipal sources of repayment vary by security structure.",
+      "independentBodySha256": "32d5daa4137cca6ac50c99b4a09448a167a87965860780c93749262562c5d2a1"
+    },
+    {
+      "occurrenceId": "debt-service-in-local-budget:200",
+      "pair": "debt-service-local-budget",
+      "claimId": "debt-service-local-budget:claim-3",
+      "locale": "en",
+      "articlePath": "content/review/debt-service-in-local-budget.md",
+      "checklistLine": 200,
+      "text": "official statements typically provide payment timing and pledged-source information.",
+      "independentBodySha256": "32d5daa4137cca6ac50c99b4a09448a167a87965860780c93749262562c5d2a1"
+    },
+    {
+      "occurrenceId": "debt-service-in-local-budget:202",
+      "pair": "debt-service-local-budget",
+      "claimId": "debt-service-local-budget:claim-4",
+      "locale": "en",
+      "articlePath": "content/review/debt-service-in-local-budget.md",
+      "checklistLine": 202,
+      "text": "the article does not assert that all debt service appears in one fund or is paid from one source.",
+      "independentBodySha256": "32d5daa4137cca6ac50c99b4a09448a167a87965860780c93749262562c5d2a1"
+    },
+    {
+      "occurrenceId": "servico-da-divida-no-orcamento-local:197",
+      "pair": "debt-service-local-budget",
+      "claimId": "debt-service-local-budget:claim-1",
+      "locale": "pt-BR",
+      "articlePath": "content/review/servico-da-divida-no-orcamento-local.md",
+      "checklistLine": 197,
+      "text": "a MSRB define debt service incluindo juros, principal e requisitos aplicáveis de fundo de amortização.",
+      "independentBodySha256": "c75f832cef1758f26f5bde4b8f156656ed98fb41b51c7d47d62b412777aab39f"
+    },
+    {
+      "occurrenceId": "servico-da-divida-no-orcamento-local:199",
+      "pair": "debt-service-local-budget",
+      "claimId": "repayment-structure",
+      "locale": "pt-BR",
+      "articlePath": "content/review/servico-da-divida-no-orcamento-local.md",
+      "checklistLine": 199,
+      "text": "fontes de pagamento de títulos municipais variam conforme a estrutura.",
+      "independentBodySha256": "c75f832cef1758f26f5bde4b8f156656ed98fb41b51c7d47d62b412777aab39f"
+    },
+    {
+      "occurrenceId": "servico-da-divida-no-orcamento-local:201",
+      "pair": "debt-service-local-budget",
+      "claimId": "debt-service-local-budget:claim-3",
+      "locale": "pt-BR",
+      "articlePath": "content/review/servico-da-divida-no-orcamento-local.md",
+      "checklistLine": 201,
+      "text": "documentos oficiais de emissão normalmente informam o calendário de pagamentos e as fontes prometidas.",
+      "independentBodySha256": "c75f832cef1758f26f5bde4b8f156656ed98fb41b51c7d47d62b412777aab39f"
+    },
+    {
+      "occurrenceId": "servico-da-divida-no-orcamento-local:203",
+      "pair": "debt-service-local-budget",
+      "claimId": "debt-service-local-budget:claim-4",
+      "locale": "pt-BR",
+      "articlePath": "content/review/servico-da-divida-no-orcamento-local.md",
+      "checklistLine": 203,
+      "text": "o artigo não afirma que todo serviço da dívida aparece no mesmo fundo ou é pago pela mesma fonte.",
+      "independentBodySha256": "c75f832cef1758f26f5bde4b8f156656ed98fb41b51c7d47d62b412777aab39f"
+    },
+    {
+      "occurrenceId": "deferred-maintenance-public-infrastructure:189",
+      "pair": "deferred-maintenance-public-infrastructure",
+      "claimId": "asset-assess-plan",
+      "locale": "en",
+      "articlePath": "content/review/deferred-maintenance-public-infrastructure.md",
+      "checklistLine": 189,
+      "text": "GFOA recommends assessing capital assets and planning/budgeting for maintenance and replacement.",
+      "independentBodySha256": "abfe0e5d530eba4e042484e1b59ef53ed545a9a0c7593737b398054862959a46"
+    },
+    {
+      "occurrenceId": "deferred-maintenance-public-infrastructure:191",
+      "pair": "deferred-maintenance-public-infrastructure",
+      "claimId": "deferred-maintenance-public-infrastructure:claim-2",
+      "locale": "en",
+      "articlePath": "content/review/deferred-maintenance-public-infrastructure.md",
+      "checklistLine": 191,
+      "text": "deferring essential maintenance or replacement can reduce service capacity and increase long-term costs and liabilities as condition declines.",
+      "independentBodySha256": "abfe0e5d530eba4e042484e1b59ef53ed545a9a0c7593737b398054862959a46"
+    },
+    {
+      "occurrenceId": "deferred-maintenance-public-infrastructure:193",
+      "pair": "deferred-maintenance-public-infrastructure",
+      "claimId": "deferred-maintenance-public-infrastructure:claim-3",
+      "locale": "en",
+      "articlePath": "content/review/deferred-maintenance-public-infrastructure.md",
+      "checklistLine": 193,
+      "text": "the impact of deferral depends on asset type and local conditions, and no universal multiplier is asserted.",
+      "independentBodySha256": "abfe0e5d530eba4e042484e1b59ef53ed545a9a0c7593737b398054862959a46"
+    },
+    {
+      "occurrenceId": "manutencao-adiada-infraestrutura-publica:189",
+      "pair": "deferred-maintenance-public-infrastructure",
+      "claimId": "asset-assess-plan",
+      "locale": "pt-BR",
+      "articlePath": "content/review/manutencao-adiada-infraestrutura-publica.md",
+      "checklistLine": 189,
+      "text": "GFOA recomenda avaliar ativos e planejar/orçar manutenção e reposição.",
+      "independentBodySha256": "32e78a3dce77059901fc9ec8783aa1c38205cea5776152ccaa8f3b99a039160c"
+    },
+    {
+      "occurrenceId": "manutencao-adiada-infraestrutura-publica:191",
+      "pair": "deferred-maintenance-public-infrastructure",
+      "claimId": "deferred-maintenance-public-infrastructure:claim-2",
+      "locale": "pt-BR",
+      "articlePath": "content/review/manutencao-adiada-infraestrutura-publica.md",
+      "checklistLine": 191,
+      "text": "adiar manutenção ou reposição essencial pode reduzir capacidade de serviço e elevar custos/passivos de longo prazo conforme a condição piora.",
+      "independentBodySha256": "32e78a3dce77059901fc9ec8783aa1c38205cea5776152ccaa8f3b99a039160c"
+    },
+    {
+      "occurrenceId": "manutencao-adiada-infraestrutura-publica:193",
+      "pair": "deferred-maintenance-public-infrastructure",
+      "claimId": "deferred-maintenance-public-infrastructure:claim-3",
+      "locale": "pt-BR",
+      "articlePath": "content/review/manutencao-adiada-infraestrutura-publica.md",
+      "checklistLine": 193,
+      "text": "os efeitos dependem do ativo e das condições locais; não há multiplicador universal no artigo.",
+      "independentBodySha256": "32e78a3dce77059901fc9ec8783aa1c38205cea5776152ccaa8f3b99a039160c"
+    },
+    {
+      "occurrenceId": "local-government-revenue-forecasting:236",
+      "pair": "local-government-revenue-forecasting",
+      "claimId": "local-government-revenue-forecasting:claim-1",
+      "locale": "en",
+      "articlePath": "content/review/local-government-revenue-forecasting.md",
+      "checklistLine": 236,
+      "text": "GFOA recommends forecasting major revenues and expenditures and integrating forecasts into the budget process.",
+      "independentBodySha256": "84575035566803a4ab69ac68fbe166c62f390ab7231883662c6636cc67759092"
+    },
+    {
+      "occurrenceId": "local-government-revenue-forecasting:238",
+      "pair": "local-government-revenue-forecasting",
+      "claimId": "local-government-revenue-forecasting:claim-2",
+      "locale": "en",
+      "articlePath": "content/review/local-government-revenue-forecasting.md",
+      "checklistLine": 238,
+      "text": "GFOA recommends documenting forecast assumptions and methodology.",
+      "independentBodySha256": "84575035566803a4ab69ac68fbe166c62f390ab7231883662c6636cc67759092"
+    },
+    {
+      "occurrenceId": "local-government-revenue-forecasting:240",
+      "pair": "local-government-revenue-forecasting",
+      "claimId": "local-government-revenue-forecasting:claim-3",
+      "locale": "en",
+      "articlePath": "content/review/local-government-revenue-forecasting.md",
+      "checklistLine": 240,
+      "text": "GFOA recommends regular monitoring and periodic updating of forecasts.",
+      "independentBodySha256": "84575035566803a4ab69ac68fbe166c62f390ab7231883662c6636cc67759092"
+    },
+    {
+      "occurrenceId": "local-government-revenue-forecasting:242",
+      "pair": "local-government-revenue-forecasting",
+      "claimId": "local-government-revenue-forecasting:claim-4",
+      "locale": "en",
+      "articlePath": "content/review/local-government-revenue-forecasting.md",
+      "checklistLine": 242,
+      "text": "forecasting methods and drivers vary by revenue source and government.",
+      "independentBodySha256": "84575035566803a4ab69ac68fbe166c62f390ab7231883662c6636cc67759092"
+    },
+    {
+      "occurrenceId": "previsao-de-receitas-governo-local:236",
+      "pair": "local-government-revenue-forecasting",
+      "claimId": "local-government-revenue-forecasting:claim-1",
+      "locale": "pt-BR",
+      "articlePath": "content/review/previsao-de-receitas-governo-local.md",
+      "checklistLine": 236,
+      "text": "GFOA recomenda projetar as principais receitas e despesas e integrar as previsões ao orçamento.",
+      "independentBodySha256": "ed4b6345e37ca74667330840a3e0fa7cc7673099395fdc2484f1cc644f149ed5"
+    },
+    {
+      "occurrenceId": "previsao-de-receitas-governo-local:238",
+      "pair": "local-government-revenue-forecasting",
+      "claimId": "local-government-revenue-forecasting:claim-2",
+      "locale": "pt-BR",
+      "articlePath": "content/review/previsao-de-receitas-governo-local.md",
+      "checklistLine": 238,
+      "text": "GFOA recomenda documentar premissas e metodologia.",
+      "independentBodySha256": "ed4b6345e37ca74667330840a3e0fa7cc7673099395fdc2484f1cc644f149ed5"
+    },
+    {
+      "occurrenceId": "previsao-de-receitas-governo-local:240",
+      "pair": "local-government-revenue-forecasting",
+      "claimId": "local-government-revenue-forecasting:claim-3",
+      "locale": "pt-BR",
+      "articlePath": "content/review/previsao-de-receitas-governo-local.md",
+      "checklistLine": 240,
+      "text": "GFOA recomenda monitorar e atualizar periodicamente as previsões.",
+      "independentBodySha256": "ed4b6345e37ca74667330840a3e0fa7cc7673099395fdc2484f1cc644f149ed5"
+    },
+    {
+      "occurrenceId": "previsao-de-receitas-governo-local:242",
+      "pair": "local-government-revenue-forecasting",
+      "claimId": "local-government-revenue-forecasting:claim-4",
+      "locale": "pt-BR",
+      "articlePath": "content/review/previsao-de-receitas-governo-local.md",
+      "checklistLine": 242,
+      "text": "métodos e fatores determinantes variam conforme a fonte de receita e o governo.",
+      "independentBodySha256": "ed4b6345e37ca74667330840a3e0fa7cc7673099395fdc2484f1cc644f149ed5"
+    },
+    {
+      "occurrenceId": "user-fee-policy-explained:254",
+      "pair": "user-fee-policy-explained",
+      "claimId": "user-fee-policy-explained:claim-1",
+      "locale": "en",
+      "articlePath": "content/review/user-fee-policy-explained.md",
+      "checklistLine": 254,
+      "text": "GFOA defines user fees as charges in exchange for providing a service for purposes of its best practice.",
+      "independentBodySha256": "8538f07c75cf5236d87d2483d02f0e947adbb4d52b92dc178eb51fd3e2d97e44"
+    },
+    {
+      "occurrenceId": "user-fee-policy-explained:256",
+      "pair": "user-fee-policy-explained",
+      "claimId": "user-fee-policy-explained:claim-2",
+      "locale": "en",
+      "articlePath": "content/review/user-fee-policy-explained.md",
+      "checklistLine": 256,
+      "text": "GFOA recommends documenting legal restrictions, fee purpose/strategy, cost-recovery approach where relevant, and review frequency.",
+      "independentBodySha256": "8538f07c75cf5236d87d2483d02f0e947adbb4d52b92dc178eb51fd3e2d97e44"
+    },
+    {
+      "occurrenceId": "user-fee-policy-explained:258",
+      "pair": "user-fee-policy-explained",
+      "claimId": "user-fee-policy-explained:claim-3",
+      "locale": "en",
+      "articlePath": "content/review/user-fee-policy-explained.md",
+      "checklistLine": 258,
+      "text": "GFOA recognizes affordability, market comparison, and behavior incentives as possible fee-policy considerations.",
+      "independentBodySha256": "8538f07c75cf5236d87d2483d02f0e947adbb4d52b92dc178eb51fd3e2d97e44"
+    },
+    {
+      "occurrenceId": "user-fee-policy-explained:260",
+      "pair": "user-fee-policy-explained",
+      "claimId": "user-fee-policy-explained:claim-4",
+      "locale": "en",
+      "articlePath": "content/review/user-fee-policy-explained.md",
+      "checklistLine": 260,
+      "text": "fee authority and approval processes vary by jurisdiction and service.",
+      "independentBodySha256": "8538f07c75cf5236d87d2483d02f0e947adbb4d52b92dc178eb51fd3e2d97e44"
+    },
+    {
+      "occurrenceId": "politica-de-taxas-por-servicos-publicos:254",
+      "pair": "user-fee-policy-explained",
+      "claimId": "user-fee-policy-explained:claim-1",
+      "locale": "pt-BR",
+      "articlePath": "content/review/politica-de-taxas-por-servicos-publicos.md",
+      "checklistLine": 254,
+      "text": "para fins de sua recomendação, a GFOA define user fees como cobranças em troca da prestação de um serviço.",
+      "independentBodySha256": "4e721cb69da85bfc552f4c834c89f641166d7002b34811bec9ef542f261a75d6"
+    },
+    {
+      "occurrenceId": "politica-de-taxas-por-servicos-publicos:256",
+      "pair": "user-fee-policy-explained",
+      "claimId": "user-fee-policy-explained:claim-2",
+      "locale": "pt-BR",
+      "articlePath": "content/review/politica-de-taxas-por-servicos-publicos.md",
+      "checklistLine": 256,
+      "text": "GFOA recomenda documentar restrições legais, finalidade/estratégia, abordagem de recuperação de custos quando aplicável e frequência de revisão.",
+      "independentBodySha256": "4e721cb69da85bfc552f4c834c89f641166d7002b34811bec9ef542f261a75d6"
+    },
+    {
+      "occurrenceId": "politica-de-taxas-por-servicos-publicos:258",
+      "pair": "user-fee-policy-explained",
+      "claimId": "user-fee-policy-explained:claim-3",
+      "locale": "pt-BR",
+      "articlePath": "content/review/politica-de-taxas-por-servicos-publicos.md",
+      "checklistLine": 258,
+      "text": "GFOA reconhece capacidade de pagamento, comparação de mercado e incentivos de comportamento como possíveis fatores de política.",
+      "independentBodySha256": "4e721cb69da85bfc552f4c834c89f641166d7002b34811bec9ef542f261a75d6"
+    },
+    {
+      "occurrenceId": "politica-de-taxas-por-servicos-publicos:260",
+      "pair": "user-fee-policy-explained",
+      "claimId": "user-fee-policy-explained:claim-4",
+      "locale": "pt-BR",
+      "articlePath": "content/review/politica-de-taxas-por-servicos-publicos.md",
+      "checklistLine": 260,
+      "text": "autoridade e processo de aprovação variam conforme jurisdição e serviço.",
+      "independentBodySha256": "4e721cb69da85bfc552f4c834c89f641166d7002b34811bec9ef542f261a75d6"
+    }
+  ],
+  "requiredSourceUrlsByPair": {
+    "local-government-debt-affordability": [
+      "https://www.gfoa.org/best-practices/debt-best-practices",
+      "https://www.gfoa.org/materials/debt-management-policy",
+      "https://www.msrb.org/Official-Statements",
+      "https://www.msrb.org/Sources-Repayment"
+    ],
+    "capital-asset-management": [
+      "https://www.gfoa.org/asset-management",
+      "https://www.gfoa.org/materials/capital-asset-management"
+    ],
+    "debt-service-local-budget": [
+      "https://www.gfoa.org/materials/debt-management-policy",
+      "https://www.msrb.org/Official-Statements",
+      "https://www.msrb.org/Principal-Repayment",
+      "https://www.msrb.org/Sources-Repayment",
+      "https://www.msrb.org/sites/default/files/2022-08/MSRB-Glossary-of-Municipal-Securities-Terms-Third_Edition-August-2013.pdf"
+    ],
+    "deferred-maintenance-public-infrastructure": [
+      "https://www.gfoa.org/asset-management",
+      "https://www.gfoa.org/materials/capital-asset-management"
+    ],
+    "local-government-revenue-forecasting": [
+      "https://www.gfoa.org/forecastbook",
+      "https://www.gfoa.org/long-form/the-steps-of-the-budget-process",
+      "https://www.gfoa.org/materials/financial-forecasting-in-the-budget-preparation-process",
+      "https://www.gfoa.org/materials/informed-decision-making-forecasting"
+    ],
+    "user-fee-policy-explained": [
+      "https://www.gfoa.org/bp-user-fee-policy",
+      "https://www.gfoa.org/fees-fine-policies",
+      "https://www.gfoa.org/fpc-user-fees",
+      "https://www.gfoa.org/materials/imposed-fee-and-fine-use-by-local-governments"
+    ]
+  },
+  "summary": {
+    "documents": 12,
+    "occurrences": 46,
+    "conceptualClaims": 21,
+    "sourceUrls": 16,
+    "bilingualPairs": 6
+  }
+}

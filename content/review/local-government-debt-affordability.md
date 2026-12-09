@@ -25,6 +25,9 @@ secondaryKeywords:
 searchIntent: informational
 readingTime: 8 min read
 excerpt: Debt affordability is not one universal ratio. It connects legal authority, future repayment, existing obligations, revenues, capital needs, and local policy.
+featuredImage: /assets/article-local-government-debt-affordability-hero.png
+featuredImageStatus: ready
+featuredImageAlt: A civic building rests on layered foundations beside an open horizon representing future public needs.
 status: review
 lifecycleStatus: drafted
 publicLanguage: en
@@ -35,7 +38,7 @@ draftAllowed: true
 publishAllowed: false
 canonicalDecision: approved
 slugDecision: approved
-humanDraftApproval: pending
+humanDraftApproval: approved
 publicationApproval: pending
 translationValidationStatus: validated
 requestedChanges: []

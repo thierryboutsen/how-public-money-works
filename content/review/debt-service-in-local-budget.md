@@ -25,6 +25,9 @@ secondaryKeywords:
 searchIntent: informational
 readingTime: 8 min read
 excerpt: Debt service connects an earlier borrowing decision to future budgets through principal, interest, and the specific sources pledged or budgeted for repayment.
+featuredImage: /assets/article-debt-service-in-local-budget-hero.png
+featuredImageStatus: ready
+featuredImageAlt: A budget book and recurring payment steps lead toward a public water utility.
 status: review
 lifecycleStatus: drafted
 publicLanguage: en
@@ -35,7 +38,7 @@ draftAllowed: true
 publishAllowed: false
 canonicalDecision: approved
 slugDecision: approved
-humanDraftApproval: pending
+humanDraftApproval: approved
 publicationApproval: pending
 translationValidationStatus: validated
 requestedChanges: []
