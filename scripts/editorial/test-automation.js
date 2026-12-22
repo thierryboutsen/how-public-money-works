@@ -63,6 +63,7 @@ assert.ok(runSlotText.includes("ABORTED_NO_PREPARED_SLOT"), 'scheduled execution
 assert.ok(runSlotText.includes("transactionFailed || noPreparedExecution"), 'empty scheduled execution must set a nonzero exit code');
 const preflightText = fs.readFileSync(path.join(__dirname, 'preflight-next-slot.js'), 'utf8');
 assert.ok(preflightText.includes("failed gates:"), 'preflight must report the exact failed gates for a blocked next-slot pair');
+assert.ok(preflightText.includes("require('../content-utils')"), 'preflight must import ROOT_DIR from content-utils so it can write its report in the repository');
 const workflowText = fs.readFileSync(path.join(__dirname, '../../.github/workflows/editorial-automation.yml'), 'utf8');
 assert.ok(workflowText.includes("cron: '17 9 * * 2,4'"), 'scheduled workflow must avoid minute 00 while keeping the Tuesday/Thursday 09:xx window');
 assert.ok(workflowText.includes("timezone: 'America/Sao_Paulo'"), 'scheduled workflow must keep the Sao Paulo timezone');

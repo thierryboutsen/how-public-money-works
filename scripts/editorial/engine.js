@@ -5,6 +5,7 @@ const path = require('path');
 const { spawnSync } = require('child_process');
 const YAML = require('yaml');
 const automationConfig = require('../../editorial.automation.config');
+const { validateSourceEvidence } = require('./source-evidence');
 const siteConfig = require('../../site.config');
 const {
   ROOT_DIR,
@@ -228,7 +229,11 @@ async function externalLinkCheck(pair, options = {}) {
       ...last,
       retry: retries > 0,
       attempts: attempts.length,
-      classification: last.error === 'timeout' ? 'SOURCE_TRANSIENT_TIMEOUT' : (last.status >= 400 ? 'SOURCE_HARD_FAILURE' : 'SOURCE_INVALID'),
+      classification: last.error === 'timeout' || last.error === 'inventory deadline exceeded'
+        ? 'SOURCE_TRANSIENT_TIMEOUT'
+        : ([401, 403].includes(last.status)
+          ? 'SOURCE_ACCESS_RESTRICTED'
+          : (last.status >= 400 ? 'SOURCE_HARD_FAILURE' : 'SOURCE_INVALID')),
       firstAttempt: attempts.length > 1 ? attempts[0] : undefined
     };
   }
@@ -241,11 +246,16 @@ async function externalLinkCheck(pair, options = {}) {
     }
   }
   await Promise.all(Array.from({ length: concurrency }, () => worker()));
-  const errors = results.filter((item) => !item.pass).map((item) => `${item.url}: ${item.status || item.error}`);
+  const restrictedUrls = results.filter((item) => !item.pass && item.classification === 'SOURCE_ACCESS_RESTRICTED').map((item) => item.url);
+  const humanEvidence = restrictedUrls.length
+    ? validateSourceEvidence(restrictedUrls, options.sourceEvidenceOptions)
+    : { pass: true, errors: [], checkedUrls: [] };
+  const unresolvedErrors = results.filter((item) => !item.pass && !restrictedUrls.includes(item.url)).map((item) => `${item.url}: ${item.status || item.error}`);
   return {
-    pass: urls.length > 0 && errors.length === 0,
-    errors: urls.length ? errors : ['no external institutional source links found'],
+    pass: urls.length > 0 && unresolvedErrors.length === 0 && (restrictedUrls.length === 0 || humanEvidence.pass),
+    errors: urls.length ? [...unresolvedErrors, ...(humanEvidence.pass ? [] : humanEvidence.errors.map((error) => `human source evidence: ${error}`))] : ['no external institutional source links found'],
     urls: results,
+    humanEvidence,
     diagnostics: { stage: 'external-source-validation', durationMs: Date.now() - startedAt, timeoutMs, retries, concurrency, deadlineMs }
   };
 }

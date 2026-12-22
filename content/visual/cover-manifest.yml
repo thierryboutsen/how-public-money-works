@@ -17,6 +17,48 @@ goldStandardReferences:
   - /assets/article-structural-budget-balance-hero.jpg
   - /assets/article-one-time-revenue-ongoing-costs-hero.jpg
 covers:
+  - asset: /assets/article-local-government-revenue-forecasting-hero.png
+    status: approved
+    style: premium-civic-editorial-v1
+    tier: recovery
+    approval: human-approved
+    referenceChecked: true
+    approvalRecord: docs/editorial/recovery/2026-11-10/APPROVAL_DECISIONS_CONFIRMED_2026-11-10.json
+  - asset: /assets/article-user-fee-policy-explained-hero.png
+    status: approved
+    style: premium-civic-editorial-v1
+    tier: recovery
+    approval: human-approved
+    referenceChecked: true
+    approvalRecord: docs/editorial/recovery/2026-11-10/APPROVAL_DECISIONS_CONFIRMED_2026-11-10.json
+  - asset: /assets/article-local-government-debt-affordability-hero.png
+    status: approved
+    style: premium-civic-editorial-v1
+    tier: recovery
+    approval: human-approved
+    referenceChecked: true
+    approvalRecord: docs/editorial/recovery/2026-11-10/APPROVAL_DECISIONS_CONFIRMED_2026-11-10.json
+  - asset: /assets/article-debt-service-in-local-budget-hero.png
+    status: approved
+    style: premium-civic-editorial-v1
+    tier: recovery
+    approval: human-approved
+    referenceChecked: true
+    approvalRecord: docs/editorial/recovery/2026-11-10/APPROVAL_DECISIONS_CONFIRMED_2026-11-10.json
+  - asset: /assets/article-capital-asset-management-hero.png
+    status: approved
+    style: premium-civic-editorial-v1
+    tier: recovery
+    approval: human-approved
+    referenceChecked: true
+    approvalRecord: docs/editorial/recovery/2026-11-10/APPROVAL_DECISIONS_CONFIRMED_2026-11-10.json
+  - asset: /assets/article-deferred-maintenance-public-infrastructure-hero.png
+    status: approved
+    style: premium-civic-editorial-v1
+    tier: recovery
+    approval: human-approved
+    referenceChecked: true
+    approvalRecord: docs/editorial/recovery/2026-11-10/APPROVAL_DECISIONS_CONFIRMED_2026-11-10.json
   - asset: /assets/article-annual-financial-report-hero.jpg
     status: approved
     style: premium-civic-editorial-v1

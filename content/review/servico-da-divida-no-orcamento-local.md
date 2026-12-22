@@ -13,18 +13,21 @@ tags:
   - serviço da dívida
   - principal
   - juros
-  - municipal bonds
+  - títulos municipais
   - orçamento local
 topicAngleSignature: debt-service|read-budget-repayment|principal-interest-schedules-funds-and-payment-sources
-primaryKeyword: serviço da dívida orçamento local
+primaryKeyword: serviço da dívida no orçamento local
 secondaryKeywords:
-  - dívida municipal
+  - pagamentos da dívida municipal
   - principal e juros
-  - debt service fund
-  - municipal bonds
+  - fundo de serviço da dívida
+  - títulos municipais
 searchIntent: informational
 readingTime: 8 min de leitura
-excerpt: Serviço da dívida conecta uma decisão anterior de financiamento aos orçamentos futuros por meio de principal, juros e das fontes usadas para pagamento.
+excerpt: O serviço da dívida conecta uma decisão anterior de financiamento aos orçamentos futuros por meio de pagamentos de principal e juros e das fontes destinadas ao pagamento.
+featuredImage: /assets/article-debt-service-in-local-budget-hero.png
+featuredImageStatus: ready
+featuredImageAlt: Um livro orçamentário e etapas de pagamentos recorrentes conduzem a uma infraestrutura pública de água.
 status: review
 lifecycleStatus: drafted
 publicLanguage: pt-BR
@@ -35,7 +38,7 @@ draftAllowed: true
 publishAllowed: false
 canonicalDecision: approved
 slugDecision: approved
-humanDraftApproval: pending
+humanDraftApproval: approved
 publicationApproval: pending
 translationValidationStatus: validated
 requestedChanges: []
@@ -43,16 +46,16 @@ p1Blockers: []
 p2Blockers: []
 securityWarnings: []
 seoTitle: O que é serviço da dívida no orçamento local?
-metaDescription: Entenda serviço da dívida, como principal e juros diferem dos recursos captados e onde o pagamento pode aparecer no orçamento local.
+metaDescription: Entenda o serviço da dívida, como principal e juros diferem dos recursos captados e em que partes do orçamento local os pagamentos podem aparecer.
 ---
 
 # O que é serviço da dívida — e onde ele aparece no orçamento local?
 
-Quando um governo local toma dívida para financiar uma rua, prédio, sistema de utility ou outra finalidade pública, o dinheiro recebido no início é apenas uma parte da história financeira.
+Quando um governo local toma empréstimos para financiar uma rua, prédio, sistema de água ou esgoto ou outra finalidade pública, o dinheiro recebido no início é apenas uma parte da história financeira.
 
 Os orçamentos futuros precisam fazer os pagamentos previstos.
 
-Esses pagamentos são normalmente chamados de **debt service**, ou serviço da dívida.
+Esses pagamentos são normalmente chamados de **serviço da dívida** (*debt service*).
 
 O termo parece técnico, mas a ideia básica é simples: serviço da dívida é o recurso necessário para cumprir as obrigações programadas de pagamento de uma dívida em aberto.
 
@@ -60,13 +63,13 @@ O termo parece técnico, mas a ideia básica é simples: serviço da dívida é 
 
 Três números costumam ser confundidos.
 
-**Bond proceeds** são os recursos de financiamento recebidos quando a dívida é emitida.
+**Recursos da emissão** são o dinheiro recebido quando os títulos de dívida são emitidos.
 
-**Outstanding debt** é o principal que ainda não foi pago em determinado momento.
+**Dívida em aberto** é o principal que ainda não foi pago em determinado momento.
 
-**Debt service** é o valor exigido para pagamento durante um período.
+**Serviço da dívida** é o valor exigido para pagamento durante determinado período.
 
-O glossário da MSRB descreve debt service como o dinheiro necessário para pagar juros sobre bonds em aberto, principal de bonds vencendo ou resgatados e, quando aplicável, contribuições obrigatórias para sinking funds.
+O glossário da MSRB descreve o serviço da dívida como o dinheiro necessário para pagar juros dos títulos em aberto, principal de títulos que vencem ou são resgatados e, quando aplicável, contribuições obrigatórias para um fundo de amortização (*sinking fund*).
 
 Por isso, serviço anual da dívida não é igual ao valor originalmente captado e não necessariamente corresponde ao principal total em aberto.
 
@@ -78,9 +81,9 @@ Um cronograma de serviço da dívida mostra como os pagamentos se distribuem ao 
 
 Principal reduz o valor devido. Juros são pagos conforme os termos do financiamento.
 
-Algumas emissões também podem incluir sinking-fund requirements ou outras características.
+Algumas emissões também podem prever contribuições para fundos de amortização ou outras condições.
 
-O timing varia. Principal pode vencer em parcelas, term bonds podem ter resgates obrigatórios e cláusulas de optional redemption podem alterar o cronograma futuro.
+O calendário varia conforme a emissão. O principal pode vencer em parcelas; títulos com vencimento final concentrado (*term bonds*) podem exigir amortizações obrigatórias; e cláusulas de resgate antecipado podem alterar o cronograma futuro.
 
 Os documentos específicos da emissão controlam esses detalhes.
 
@@ -88,13 +91,13 @@ Para o cidadão, o importante é identificar o padrão anual de pagamento em vez
 
 ## A fonte de pagamento depende da dívida
 
-Nem todo municipal bond é pago pela mesma receita.
+Nem todo título municipal é pago pela mesma fonte de receita.
 
 A orientação da MSRB diferencia várias estruturas.
 
-General obligation debt pode ser apoiada pelo full faith, credit and taxing power do emissor, conforme a lei aplicável e os termos da emissão.
+Títulos de obrigação geral (*general obligation bonds*) costumam ser respaldados pelo crédito e pelo poder de tributação do emissor, conforme a legislação aplicável e os termos da emissão.
 
-Revenue bonds, em geral, são pagos por receitas específicas dadas em garantia, e não por todos os recursos do governo.
+Títulos lastreados em receitas específicas (*revenue bonds*), em geral, são pagos pelas receitas indicadas como garantia, e não por todos os recursos do governo.
 
 Outras estruturas podem trazer garantias ou apoios diferentes.
 
@@ -102,19 +105,19 @@ Por isso, ao encontrar uma linha de serviço da dívida, faça uma segunda pergu
 
 **Qual receita deverá ou está legalmente comprometida para esse pagamento?**
 
-A resposta pode envolver property taxes, receitas de utility, outra fonte dedicada, appropriations ou uma combinação, dependendo da obrigação.
+A resposta pode envolver impostos sobre imóveis, receitas de serviços de água ou esgoto, outra fonte dedicada, dotações orçamentárias ou uma combinação, dependendo da obrigação.
 
 ## O serviço da dívida pode aparecer em lugares diferentes
 
-Não existe uma regra universal obrigando todo governo a mostrar debt service no mesmo fundo ou seção.
+Não existe uma regra universal que obrigue todo governo a mostrar o serviço da dívida no mesmo fundo ou seção.
 
-Alguns governos usam debt service funds para determinadas obrigações. Um enterprise fund pode registrar pagamentos relacionados a um sistema de utility. Outras dívidas podem aparecer em outro fundo ou em cronograma separado.
+Alguns governos usam fundos específicos de serviço da dívida para determinadas obrigações. Um fundo de atividade empresarial (*enterprise fund*) pode registrar pagamentos relacionados a um sistema de água ou esgoto. Outras dívidas podem aparecer em outro fundo ou em um cronograma separado.
 
 A apresentação depende da estrutura de fundos, das práticas orçamentárias, das regras legais e da garantia da dívida.
 
 Por isso, o leitor deve combinar sumários de fundos, tabelas de dívida, notas e seções de financiamento de capital.
 
-Não encontrar uma linha no general fund não significa que o governo não tenha serviço da dívida.
+Não encontrar uma linha no fundo geral (*general fund*) não significa que o governo não tenha serviço da dívida.
 
 ## O cronograma conta uma história de vários anos
 
@@ -132,13 +135,13 @@ A primeira pergunta se o compromisso cabe na capacidade financeira.
 
 O segundo mostra os pagamentos resultantes depois que a obrigação existe.
 
-## Official statements ajudam a rastrear a obrigação
+## Documentos oficiais da emissão ajudam a rastrear a obrigação
 
-Para municipal securities, o official statement normalmente descreve termos importantes, como principal, juros, fontes prometidas para pagamento, regras de resgate, dívida existente e outras informações relevantes.
+Para títulos municipais nos Estados Unidos, o documento oficial da emissão (*official statement*) normalmente descreve termos importantes, como principal, juros, fontes prometidas para pagamento, regras de resgate, dívida existente e outras informações relevantes.
 
-O sistema EMMA da MSRB é um lugar comum para localizar official statements e continuing disclosures.
+O sistema EMMA, mantido pela MSRB, é uma fonte pública para localizar documentos oficiais de emissão e divulgações periódicas.
 
-O cidadão não precisa se tornar um analista de bonds.
+O cidadão não precisa se tornar um analista de títulos.
 
 O objetivo é conectar a linha anual do orçamento à obrigação que a originou.
 
@@ -146,7 +149,7 @@ O objetivo é conectar a linha anual do orçamento à obrigação que a originou
 
 Os pagamentos nem sempre ficam iguais.
 
-Eles podem variar por causa da estrutura original de amortização, vencimentos, novas dívidas, dívidas encerradas, refundings, taxas variáveis ou outras características permitidas.
+Eles podem variar por causa da estrutura original de amortização, vencimentos, novas dívidas, dívidas encerradas, refinanciamentos, taxas variáveis ou outras características permitidas.
 
 Várias emissões diferentes também podem se sobrepor no mesmo ano.
 
@@ -161,10 +164,10 @@ Ao encontrar serviço da dívida no orçamento, pergunte:
 1. Quais emissões estão incluídas?
 2. Quanto é principal e quanto é juros?
 3. Que receita será usada ou está prometida para pagamento?
-4. Que fundo ou fundos registram a despesa?
+4. Que fundo ou fundos registram o pagamento?
 5. Como o serviço da dívida muda nos próximos anos?
 6. Dívidas antigas estão terminando enquanto novas são adicionadas?
-7. Onde está o official statement ou cronograma da dívida?
+7. Onde estão o documento oficial da emissão e o cronograma da dívida?
 8. A política de dívida explica como os pagamentos são orçados?
 
 Essas perguntas transformam uma linha técnica em um compromisso financeiro rastreável.
@@ -183,6 +186,7 @@ A história financeira pode durar décadas.
 
 ## Fontes e leituras complementares
 
+- [MSRB — Glossary of Municipal Securities Terms (PDF)](https://www.msrb.org/sites/default/files/2022-08/MSRB-Glossary-of-Municipal-Securities-Terms-Third_Edition-August-2013.pdf)
 - [MSRB — Sources of Repayment](https://www.msrb.org/Sources-Repayment)
 - [MSRB — Principal Repayment](https://www.msrb.org/Principal-Repayment)
 - [MSRB — Official Statements](https://www.msrb.org/Official-Statements)
@@ -190,11 +194,11 @@ A história financeira pode durar décadas.
 
 <!--
 Factual validation checklist:
-- claim: MSRB define debt service incluindo juros, principal e requisitos aplicáveis de sinking fund.
+- claim: a MSRB define debt service incluindo juros, principal e requisitos aplicáveis de fundo de amortização.
   status: validated
 - claim: fontes de pagamento de títulos municipais variam conforme a estrutura.
   status: validated
-- claim: official statements normalmente informam timing de pagamentos e fontes prometidas.
+- claim: documentos oficiais de emissão normalmente informam o calendário de pagamentos e as fontes prometidas.
   status: validated
 - claim: o artigo não afirma que todo serviço da dívida aparece no mesmo fundo ou é pago pela mesma fonte.
   status: jurisdictional-variation-validated-no-national-rule-asserted

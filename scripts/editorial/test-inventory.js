@@ -31,7 +31,26 @@ async function main() {
   assert.equal(result.diagnostics.timeoutMs, 20);
   assert.equal(result.diagnostics.retries, 0);
   assert(durationMs < 500, `inventory source timeout exceeded deterministic bound: ${durationMs}ms`);
-  console.log('Inventory timeout tests passed: bounded source timeout, no retry escalation, and fail-closed classification.');
+
+  const restricted = await externalLinkCheck(pair, {
+    fetchFn: async () => ({ status: 403 }),
+    timeoutMs: 50,
+    retries: 0,
+    concurrency: 1
+  });
+  assert.equal(restricted.pass, false, 'an access-restricted source must remain fail-closed');
+  assert.equal(restricted.urls[0].classification, 'SOURCE_ACCESS_RESTRICTED', 'HTTP 403 must not be described as a broken URL');
+
+  const missing = await externalLinkCheck(pair, {
+    fetchFn: async () => ({ status: 404 }),
+    timeoutMs: 50,
+    retries: 0,
+    concurrency: 1
+  });
+  assert.equal(missing.pass, false, 'a missing source must fail validation');
+  assert.equal(missing.urls[0].classification, 'SOURCE_HARD_FAILURE', 'HTTP 404 must remain a hard source failure');
+
+  console.log('Inventory source tests passed: bounded timeout, 403 access restriction, 404 hard failure, and fail-closed classification.');
 }
 
 main().catch((error) => {

@@ -1,0 +1,41 @@
+schemaVersion: recovery-schedule-v1
+preparedAt: "2026-12-04T00:00:00-03:00"
+timezone: America/Sao_Paulo
+policy: one bilingual recovery pair per effective slot; regular calendar entries remain historical references
+slots:
+  - effectiveDate: 2026-12-08
+    slot: Tuesday
+    english: local-government-revenue-forecasting
+    portuguese: previsao-de-receitas-governo-local
+    regularCalendarReference: budget-contingency-explained
+    status: proposed
+  - effectiveDate: 2026-12-10
+    slot: Thursday
+    english: user-fee-policy-explained
+    portuguese: politica-de-taxas-por-servicos-publicos
+    regularCalendarReference: interfund-transfer-explained
+    status: proposed
+  - effectiveDate: 2026-12-15
+    slot: Tuesday
+    english: local-government-debt-affordability
+    portuguese: capacidade-de-endividamento-governo-local
+    regularCalendarReference: local-government-revenue-diversification
+    status: proposed
+  - effectiveDate: 2026-12-17
+    slot: Thursday
+    english: debt-service-in-local-budget
+    portuguese: servico-da-divida-no-orcamento-local
+    regularCalendarReference: performance-measures-public-budget
+    status: proposed
+  - effectiveDate: 2026-12-22
+    slot: Tuesday
+    english: capital-asset-management-explained
+    portuguese: gestao-de-ativos-de-capital-governo-local
+    regularCalendarReference: fiscal-year-explained
+    status: proposed
+  - effectiveDate: 2026-12-24
+    slot: Thursday
+    english: deferred-maintenance-public-infrastructure
+    portuguese: manutencao-adiada-infraestrutura-publica
+    regularCalendarReference: tax-abatement-financial-impact
+    status: proposed

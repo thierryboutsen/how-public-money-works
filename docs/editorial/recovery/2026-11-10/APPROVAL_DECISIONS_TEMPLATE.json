@@ -1,0 +1,177 @@
+{
+  "schemaVersion": "approval-packet-v1",
+  "generatedAt": "2026-11-10T00:00:00-03:00",
+  "generatedBy": "Codex",
+  "authenticatedApproval": false,
+  "note": "Pacote de revisão local. Nenhuma decisão é aplicada ao repositório.",
+  "records": [
+    {
+      "id": "local-government-revenue-forecasting",
+      "date": "2026-10-20",
+      "files": {
+        "en": "../../../../content/review/local-government-revenue-forecasting.md",
+        "pt": "../../../../content/review/previsao-de-receitas-governo-local.md",
+        "cover": "../2026-11-05/covers/candidate-images/01-local-government-revenue-forecasting.png"
+      },
+      "hashes": {
+        "en": "ad294fd12acd08aeb424f2ea3fcf21b93e17a9c9b3c3554f842f600df1af7dab",
+        "pt": "5e8d86dfd00e97a12838d59ec7d5e255d179bcca259dd91392f01b5209addaf1",
+        "cover": "92ca7a07e2ea6e154b8958a67a17f6a9c8867036dce1d68142d48b6d26096651"
+      },
+      "decisions": {
+        "cover": {
+          "choice": "PENDING",
+          "comment": ""
+        },
+        "editorial": {
+          "choice": "PENDING",
+          "comment": ""
+        },
+        "publication": {
+          "choice": "PENDING",
+          "comment": ""
+        }
+      }
+    },
+    {
+      "id": "user-fee-policy-explained",
+      "date": "2026-10-22",
+      "files": {
+        "en": "../../../../content/review/user-fee-policy-explained.md",
+        "pt": "../../../../content/review/politica-de-taxas-por-servicos-publicos.md",
+        "cover": "../2026-11-05/covers/candidate-images/02-user-fee-policy-explained.png"
+      },
+      "hashes": {
+        "en": "2fbf2c07cbfc697549993011cb3288658ee740fdee68e2960096ad93326c2000",
+        "pt": "a89f31ec000e53fd56ae29b8bcb2e9932c84693f57b7dc73bde8a13daf5d396e",
+        "cover": "a39c724bfc31c1c6bf0d81c08c2352b9cdfe6f4dddfb3bbc635ef4cd7ebff2d9"
+      },
+      "decisions": {
+        "cover": {
+          "choice": "PENDING",
+          "comment": ""
+        },
+        "editorial": {
+          "choice": "PENDING",
+          "comment": ""
+        },
+        "publication": {
+          "choice": "PENDING",
+          "comment": ""
+        }
+      }
+    },
+    {
+      "id": "local-government-debt-affordability",
+      "date": "2026-10-27",
+      "files": {
+        "en": "../../../../content/review/local-government-debt-affordability.md",
+        "pt": "../../../../content/review/capacidade-de-endividamento-governo-local.md",
+        "cover": "../2026-11-05/covers/candidate-images/03-local-government-debt-affordability.png"
+      },
+      "hashes": {
+        "en": "28e0e78032b6c9ea07ff0498163db825c5dcaefeafc6dcd97b22398760b97633",
+        "pt": "99a7f3394b43029d47ddff0651ecc61a293e935198506d1eab3084e4e155a921",
+        "cover": "3dcf604c50f5da8ef57ce9c6622decb1efb3d871e2bce262edcfe097a6927a31"
+      },
+      "decisions": {
+        "cover": {
+          "choice": "PENDING",
+          "comment": ""
+        },
+        "editorial": {
+          "choice": "PENDING",
+          "comment": ""
+        },
+        "publication": {
+          "choice": "PENDING",
+          "comment": ""
+        }
+      }
+    },
+    {
+      "id": "debt-service-in-local-budget",
+      "date": "2026-10-29",
+      "files": {
+        "en": "../../../../content/review/debt-service-in-local-budget.md",
+        "pt": "../../../../content/review/servico-da-divida-no-orcamento-local.md",
+        "cover": "../2026-11-05/covers/candidate-images/04-debt-service-in-local-budget.png"
+      },
+      "hashes": {
+        "en": "fb1399d9d873169ee6912fe2d80813437efe0e3800b7d7286f9bafc2ab754b43",
+        "pt": "f0841fc204f9265bab86b3c1168e43252eddf09e9f9331f7b94e4c4b2b307600",
+        "cover": "42b5ec1a217bc1e2f0e9bfe60c65efee455a2809af30fd8d8f83c0080719897a"
+      },
+      "decisions": {
+        "cover": {
+          "choice": "PENDING",
+          "comment": ""
+        },
+        "editorial": {
+          "choice": "PENDING",
+          "comment": ""
+        },
+        "publication": {
+          "choice": "PENDING",
+          "comment": ""
+        }
+      }
+    },
+    {
+      "id": "capital-asset-management-explained",
+      "date": "2026-11-03",
+      "files": {
+        "en": "../../../../content/review/capital-asset-management-explained.md",
+        "pt": "../../../../content/review/gestao-de-ativos-de-capital-governo-local.md",
+        "cover": "../2026-11-05/covers/candidate-images/05-capital-asset-management-explained.png"
+      },
+      "hashes": {
+        "en": "644818e9ecaa8c78385f172246ccad8e57d4cd1174bae563b610860e821f7cdd",
+        "pt": "b73deb7bdaa120358db7741c6e4432998e150ab46c715d85b7e62d536584c931",
+        "cover": "8de0e50a0fe0fbfe0766d1d81dce884c49b220588d5e33d55a11be5bf24002d0"
+      },
+      "decisions": {
+        "cover": {
+          "choice": "PENDING",
+          "comment": ""
+        },
+        "editorial": {
+          "choice": "PENDING",
+          "comment": ""
+        },
+        "publication": {
+          "choice": "PENDING",
+          "comment": ""
+        }
+      }
+    },
+    {
+      "id": "deferred-maintenance-public-infrastructure",
+      "date": "2026-11-05",
+      "files": {
+        "en": "../../../../content/review/deferred-maintenance-public-infrastructure.md",
+        "pt": "../../../../content/review/manutencao-adiada-infraestrutura-publica.md",
+        "cover": "../2026-11-05/covers/candidate-images/06-deferred-maintenance-public-infrastructure.png"
+      },
+      "hashes": {
+        "en": "5e9ea98c4675413df35b4d5ebf3013d8d8c3e7b385b3969104c1d891975c53a1",
+        "pt": "234fbcc7a8f72dc1c9561b50d41be6669311c90d71ce29c7feeed495a18dbec4",
+        "cover": "78a9b326577303e5c289d5e6be620d204c36852c5c4b2656eacfa4be2430f34f"
+      },
+      "decisions": {
+        "cover": {
+          "choice": "PENDING",
+          "comment": ""
+        },
+        "editorial": {
+          "choice": "PENDING",
+          "comment": ""
+        },
+        "publication": {
+          "choice": "PENDING",
+          "comment": ""
+        }
+      }
+    }
+  ]
+}
