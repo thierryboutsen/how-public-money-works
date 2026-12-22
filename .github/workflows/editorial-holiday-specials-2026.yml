@@ -94,7 +94,7 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           GITHUB_REPOSITORY: ${{ github.repository }}
         run: |
-          npm run editorial:run-slot -- "$ARTICLE" --execute "--recovery-date=$RECOVERY_DATE"
+          npm run editorial:run-slot -- "$ARTICLE" --execute --scheduled-trigger "--recovery-date=$RECOVERY_DATE"
 
       - name: Upload non-secret publication logs
         if: always() && steps.slot.outputs.should_run == 'true'
@@ -103,3 +103,4 @@ jobs:
           name: editorial-holiday-publication-logs
           path: .editorial/logs/*.json
           if-no-files-found: warn
+          include-hidden-files: true

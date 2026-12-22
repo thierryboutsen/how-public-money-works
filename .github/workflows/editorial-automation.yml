@@ -114,6 +114,7 @@ jobs:
           name: editorial-dry-run-logs
           path: .editorial/logs/*.json
           if-no-files-found: warn
+          include-hidden-files: true
 
   git-native-canary:
     needs: validation
@@ -233,6 +234,9 @@ jobs:
           GITHUB_REPOSITORY: ${{ github.repository }}
         run: |
           args=("--execute")
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ]; then
+            args+=("--scheduled-trigger")
+          fi
           if [ -n "$ARTICLE" ]; then
             args+=("$ARTICLE")
           fi
@@ -248,6 +252,7 @@ jobs:
           name: editorial-dry-run-logs
           path: .editorial/logs/*.json
           if-no-files-found: warn
+          include-hidden-files: true
 
 # The publication job may create normal commits on the default branch after all
 # content gates pass. It never force-pushes and registries are committed only

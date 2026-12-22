@@ -56,3 +56,4 @@ jobs:
           name: editorial-readiness-preflight
           path: .editorial/preflight-latest.json
           if-no-files-found: warn
+          include-hidden-files: true
