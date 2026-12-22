@@ -254,6 +254,12 @@ slots:
     publishedAt: 2026-11-01
     recoveryReason: missed scheduler readiness window
 recoverySlots:
+  - originalScheduledDate: 2026-10-20
+    recoveryScheduledDate: 2026-12-22
+    recoveryTime: 16:17
+    recoveryReason: explicitly approved one-time editorial recovery on 2026-12-22; human-approved only
+    articleSlug: local-government-revenue-forecasting
+    status: manual-recovery-authorized
   - originalScheduledDate: 2026-08-18
     recoveryScheduledDate: 2026-08-22
     recoveryTime: 20:00
