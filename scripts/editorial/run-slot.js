@@ -25,10 +25,41 @@ async function main() {
   const nowArgument = args.find((arg) => arg.startsWith('--now='))?.slice('--now='.length);
   const now = nowArgument ? new Date(nowArgument) : new Date();
   if (Number.isNaN(now.getTime())) throw new Error(`Invalid --now value: ${nowArgument}`);
+  // Scheduled skips are opt-in and cannot be used with simulated clocks.
+  const scheduled = args.includes('--scheduled-trigger');
+  if (scheduled && (!execute || nowArgument || forcedCutoff)) throw new Error('Invalid scheduled trigger arguments');
+  const skip = (reason) => {
+    const cycle = {
+      cycleId: `${new Date().toISOString()}-${crypto.randomBytes(4).toString('hex')}`,
+      timestamp: new Date().toISOString(), dryRun: false, timezone: config.timezone,
+      finalDecision: reason,
+      results: [{ decision: 'WOULD_SKIP', reason, deployResult: 'NOT_RUN', publicVerification: 'NOT_RUN' }]
+    };
+    cycle.logPath = writeLog(cycle);
+    console.log(JSON.stringify(cycle, null, 2));
+  };
+  if (execute && (!config.enabled || config.dryRun || !config.productionCredentialsConfigured || !config.gitIntegrationTriggerVerified)) {
+    throw new Error('Production execution is fail-closed: production configuration is not ready');
+  }
+  if (scheduled) {
+    const local = zonedParts(now);
+    if (recoveryDateArgument ? local.date !== recoveryDateArgument :
+        (!config.preferredDays.includes(local.weekday) || local.time < config.publicationTime)) {
+      return skip('SKIPPED_OUTSIDE_SLOT');
+    }
+  }
   let requestedRecoverySlot = null;
   if (recoveryDateArgument && !identifier) throw new Error('--recovery-date requires an exact article identifier');
   if (identifier) {
-    const requestedPair = choosePair(identifier)[0];
+    let requestedPair;
+    try {
+      requestedPair = choosePair(identifier)[0];
+    } catch (error) {
+      if (scheduled && recoveryDateArgument && error.message === `No review translation pair found for ${identifier}`) {
+        return skip('SKIPPED_MISSING_SPECIAL_PAIR');
+      }
+      throw error;
+    }
     const configuredRecoverySlot = recoverySlotForPair(requestedPair);
     if (recoveryDateArgument) {
       if (!configuredRecoverySlot || configuredRecoverySlot.recoveryScheduledDate !== recoveryDateArgument) {
@@ -51,6 +82,7 @@ async function main() {
       if (!config.preferredDays.includes(local.weekday)) reasons.push(`current local day ${local.weekday} is not a publication slot`);
       if (local.time < config.publicationTime) reasons.push(`current local time ${local.time} is before ${config.publicationTime}`);
     }
+    if (scheduled && requestedRecoverySlot && local.date === requestedRecoverySlot.recoveryScheduledDate && local.time < requestedRecoverySlot.recoveryTime) return skip('SKIPPED_OUTSIDE_SLOT');
     if (reasons.length) throw new Error(`Production execution is fail-closed: ${reasons.join('; ')}`);
   }
 
