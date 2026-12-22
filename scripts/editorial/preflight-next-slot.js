@@ -3,8 +3,8 @@
 const fs = require('fs');
 const path = require('path');
 const config = require('../../editorial.automation.config');
+const { ROOT_DIR } = require('../content-utils');
 const {
-  ROOT_DIR,
   inventory,
   publicationWeekday,
   selectNextPreparedPair,
