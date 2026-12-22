@@ -24,6 +24,9 @@ secondaryKeywords:
 searchIntent: informational
 readingTime: 8 min read
 excerpt: A revenue forecast is an estimate built from data, assumptions, policy choices, and uncertainty. Responsible forecasts change when material information changes.
+featuredImage: /assets/article-local-government-revenue-forecasting-hero.png
+featuredImageStatus: ready
+featuredImageAlt: A civic town hall stands beside a ledger as gold paths from several revenue sources converge into a forecast range.
 status: review
 lifecycleStatus: drafted
 publicLanguage: en
@@ -34,7 +37,7 @@ draftAllowed: true
 publishAllowed: false
 canonicalDecision: approved
 slugDecision: approved
-humanDraftApproval: pending
+humanDraftApproval: approved
 publicationApproval: pending
 translationValidationStatus: validated
 requestedChanges: []
@@ -63,7 +66,7 @@ It is **why** it changed and whether the assumptions behind the revision are tra
 
 ## Forecasting starts with the revenues that matter
 
-GFOA recommends that governments forecast major revenues and expenditures and integrate those forecasts into the budget process.
+Massachusetts' Division of Local Services advises municipalities to forecast major revenue and expenditure categories and use the results to form their budget guidelines.
 
 Different revenue sources behave differently.
 
@@ -91,7 +94,7 @@ The reverse can also happen. A temporary disruption can make historical results 
 
 That is why forecasters combine historical data with information about the conditions that produced those numbers.
 
-GFOA’s forecasting guidance emphasizes both quantitative information and professional judgment.
+The World Bank's municipal finance handbook explains that the appropriate method can involve data analysis or informed expert judgment, depending on the uncertainty of the revenue source.
 
 The point is not to replace data with intuition.
 
@@ -101,7 +104,7 @@ It is to understand the forces behind the data.
 
 A forecast is much easier to evaluate when its assumptions are visible.
 
-GFOA recommends that governments clearly state the assumptions and methodology behind forecasts and make them available to stakeholders.
+Massachusetts' Division of Local Services advises municipalities to include written assumptions alongside their forecasts, helping officials and residents understand how the estimates were developed.
 
 Assumptions might address:
 
@@ -117,7 +120,7 @@ Assumptions might address:
 
 The assumptions should be connected to objective information where possible.
 
-GFOA’s current budget-process guidance also recommends comparing key assumptions with credible third-party forecasts or analyses when practical.
+The World Bank's handbook explains that economic conditions, demand for services and policy changes help determine which forecasting method is appropriate.
 
 Transparency matters because a forecast can appear objective while still depending on important judgment calls.
 
@@ -131,7 +134,7 @@ Other governments may aim for the most objective estimate of the expected outcom
 
 Neither approach eliminates uncertainty.
 
-GFOA notes that a government should be transparent about its forecasting policy because the choice affects budget decisions.
+The Massachusetts guidance illustrates this choice by recommending a moderately conservative approach, with the assumptions explained in writing.
 
 A forecast that is too optimistic can support spending that later becomes difficult to sustain.
 
@@ -153,9 +156,9 @@ A forecast may be revised because:
 - a one-time event was identified;
 - better data became available.
 
-GFOA recommends that forecasts be regularly monitored and periodically updated.
+The World Bank's handbook recommends monitoring actual revenue collections against the forecast.
 
-Its current budget-process guidance goes further: when key assumptions change, governments should be prepared to update the forecast and financial plan and share the new information with decision-makers.
+Massachusetts' guidance also recommends revising the forecast when new information becomes available or circumstances change.
 
 A revision is therefore not automatically evidence that the first estimate was poor.
 
@@ -223,18 +226,16 @@ That is the difference between a forecast that merely produces a number and one 
 
 ## Sources and further reading
 
-- [GFOA — Financial Forecasting in the Budget Preparation Process](https://www.gfoa.org/materials/financial-forecasting-in-the-budget-preparation-process)
-- [GFOA — The Steps of the Budget Process](https://www.gfoa.org/long-form/the-steps-of-the-budget-process)
-- [GFOA — Informed Decision-Making Through Forecasting](https://www.gfoa.org/materials/informed-decision-making-forecasting)
-- [GFOA — Forecasting Resources](https://www.gfoa.org/forecastbook)
+- [Massachusetts Division of Local Services — Revenue and Expenditure Forecasting](https://www.mass.gov/info-details/revenue-and-expenditure-forecasting)
+- [World Bank — Municipal Finances: A Handbook for Local Governments, chapter 4, pp. 197–198](https://documents1.worldbank.org/curated/en/403951468180872451/pdf/Municipal-finances-a-handbook-for-local-governments.pdf#page=229)
 
 <!--
 Factual validation checklist:
-- claim: GFOA recommends forecasting major revenues and expenditures and integrating forecasts into the budget process.
+- claim: Massachusetts DLS advises forecasting municipal revenues and expenditures and incorporating conclusions into budget guidelines.
   status: validated
-- claim: GFOA recommends documenting forecast assumptions and methodology.
+- claim: Massachusetts DLS advises including written assumptions explaining how estimates were developed.
   status: validated
-- claim: GFOA recommends regular monitoring and periodic updating of forecasts.
+- claim: The World Bank handbook recommends comparing actual collections with estimates; Massachusetts DLS advises revising forecasts as new information becomes available or circumstances change.
   status: validated
 - claim: forecasting methods and drivers vary by revenue source and government.
   status: jurisdictional-variation-validated-no-national-rule-asserted
