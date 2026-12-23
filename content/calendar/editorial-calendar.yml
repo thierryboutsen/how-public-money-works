@@ -259,6 +259,13 @@ recoverySlots:
     recoveryTime: 16:17
     recoveryReason: explicitly approved one-time editorial recovery on 2026-12-22; human-approved only
     articleSlug: local-government-revenue-forecasting
+    status: missed
+    publicationDecision: not-executed
+  - originalScheduledDate: 2026-10-20
+    recoveryScheduledDate: 2026-12-23
+    recoveryTime: 09:17
+    recoveryReason: explicitly approved one-time recovery after missed 2026-12-22 slot; human-approved only
+    articleSlug: local-government-revenue-forecasting
     status: manual-recovery-authorized
   - originalScheduledDate: 2026-08-18
     recoveryScheduledDate: 2026-08-22
