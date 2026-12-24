@@ -615,7 +615,7 @@ articles:
     publicationPath: auto-publish-fallback
     lastReviewed: 2026-10-01
   - slug: structurally-balanced-budget-explained
-    title: "What Is a Structurally Balanced Budget—and Why Can a Balanced Budget Still Be Unsustainable?"
+    title: What Is a Structurally Balanced Budget—and Why Can a Balanced Budget Still Be Unsustainable?
     language: en
     status: published
     publishDate: 2026-10-09
@@ -634,7 +634,7 @@ articles:
     publicationCommitSha: 0e0ae77efb998563a113a57bd6b0c65ef7a51f26
     lastReviewed: 2026-10-09
   - slug: orcamento-estruturalmente-equilibrado
-    title: "O que é um orçamento estruturalmente equilibrado — e por que um orçamento equilibrado ainda pode ser insustentável?"
+    title: O que é um orçamento estruturalmente equilibrado — e por que um orçamento equilibrado ainda pode ser insustentável?
     language: pt-BR
     translationOf: structurally-balanced-budget-explained
     status: published
@@ -691,7 +691,7 @@ articles:
     publicationCommitSha: 0e0ae77efb998563a113a57bd6b0c65ef7a51f26
     lastReviewed: 2026-10-09
   - slug: rainy-day-fund-vs-fund-balance
-    title: "What Is a Rainy Day Fund—and How Is It Different from Fund Balance?"
+    title: What Is a Rainy Day Fund—and How Is It Different from Fund Balance?
     language: en
     status: published
     publishDate: 2026-11-01
@@ -718,7 +718,7 @@ articles:
     publicationCommitSha: 7f795c79971fc2907d9a55b5f8f80739e6ea3c33
     lastReviewed: 2026-11-01
   - slug: how-much-reserve-is-enough
-    title: "How Local Governments Decide How Much Reserve Is Enough"
+    title: How Local Governments Decide How Much Reserve Is Enough
     language: en
     status: published
     publishDate: 2026-11-01
@@ -731,7 +731,7 @@ articles:
     publicationCommitSha: 7f795c79971fc2907d9a55b5f8f80739e6ea3c33
     lastReviewed: 2026-11-01
   - slug: quanto-de-reserva-e-suficiente
-    title: "Como governos locais decidem quanto de reserva é suficiente"
+    title: Como governos locais decidem quanto de reserva é suficiente
     language: pt-BR
     translationOf: how-much-reserve-is-enough
     status: published
@@ -744,3 +744,33 @@ articles:
     recoveryScheduledDate: 2026-11-01
     publicationCommitSha: 7f795c79971fc2907d9a55b5f8f80739e6ea3c33
     lastReviewed: 2026-11-01
+  - slug: local-government-revenue-forecasting
+    title: How Local Governments Forecast Revenue—and Why Forecasts Change
+    language: en
+    status: published
+    publishDate: 2026-12-24
+    category: Public Finance Basics
+    tags:
+      - revenue forecasting
+      - budget assumptions
+      - uncertainty
+      - local government revenue
+    duplicateCheckSignature: revenue-forecasting|understand-changing-estimates|drivers-assumptions-uncertainty-and-updates
+    sourceLevel: authoritative-institutional
+    publicationPath: human-approved
+    lastReviewed: 2026-12-24
+  - slug: previsao-de-receitas-governo-local
+    title: Como governos locais projetam receitas — e por que as estimativas mudam
+    language: pt-BR
+    status: published
+    publishDate: 2026-12-24
+    category: Fundamentos de Finanças Públicas
+    tags:
+      - projeção de receitas
+      - premissas orçamentárias
+      - incerteza
+      - receitas municipais
+    duplicateCheckSignature: revenue-forecasting|understand-changing-estimates|drivers-assumptions-uncertainty-and-updates
+    sourceLevel: authoritative-institutional
+    publicationPath: human-approved
+    lastReviewed: 2026-12-24

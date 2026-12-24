@@ -146,6 +146,12 @@ coveredTopics:
     relatedSlug: how-much-reserve-is-enough
     topicAngleSignature: reserve-policy|set-prudent-level|risk-volatility-and-replenishment
     notes: Recovered and publicly verified on 2026-11-01 for the missed 2026-10-15 slot.
+  - topic: Public Finance Basics
+    subtopic: How Local Governments Forecast Revenue—and Why Forecasts Change
+    angle: revenue-forecasting|understand-changing-estimates|drivers-assumptions-uncertainty-and-updates
+    status: covered
+    relatedSlug: local-government-revenue-forecasting
+    notes: Marked covered only after successful deploy and public verification.
 seedTopics:
   - topic: Local taxes
     subtopic: Revenue destination

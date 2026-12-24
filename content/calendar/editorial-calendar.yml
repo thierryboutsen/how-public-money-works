@@ -208,7 +208,7 @@ slots:
   - date: 2026-10-06
     slot: Tuesday
     status: published
-    plannedTopic: "What Is a Structurally Balanced Budget—and Why Can a Balanced Budget Still Be Unsustainable?"
+    plannedTopic: What Is a Structurally Balanced Budget—and Why Can a Balanced Budget Still Be Unsustainable?
     articleSlug: structurally-balanced-budget-explained
     readiness: published
     publicationDecision: published
@@ -232,7 +232,7 @@ slots:
   - date: 2026-10-13
     slot: Tuesday
     status: published
-    plannedTopic: "What Is a Rainy Day Fund—and How Is It Different from Fund Balance?"
+    plannedTopic: What Is a Rainy Day Fund—and How Is It Different from Fund Balance?
     articleSlug: rainy-day-fund-vs-fund-balance
     readiness: published
     publicationDecision: published
@@ -244,7 +244,7 @@ slots:
   - date: 2026-10-15
     slot: Thursday
     status: published
-    plannedTopic: "How Local Governments Decide How Much Reserve Is Enough"
+    plannedTopic: How Local Governments Decide How Much Reserve Is Enough
     articleSlug: how-much-reserve-is-enough
     readiness: published
     publicationDecision: published
@@ -255,13 +255,16 @@ slots:
     recoveryReason: missed scheduler readiness window
   - date: 2026-12-24
     slot: Thursday
-    status: selected
-    plannedTopic: "How Local Governments Forecast Revenue-and Why Forecasts Change"
+    status: published
+    plannedTopic: How Local Governments Forecast Revenue-and Why Forecasts Change
     articleSlug: local-government-revenue-forecasting
     readiness: prepared
     publicationDecision: pending
     targetPublicationDate: 2026-12-24
     recoveryReason: explicitly approved future regular slot after missed 2026-12-23 recovery
+    result: published
+    publicationPath: human-approved
+    publishedAt: 2026-12-24
 recoverySlots:
   - originalScheduledDate: 2026-10-20
     recoveryScheduledDate: 2026-12-22
