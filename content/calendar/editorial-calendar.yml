@@ -253,6 +253,15 @@ slots:
     targetPublicationDate: 2026-10-15
     publishedAt: 2026-11-01
     recoveryReason: missed scheduler readiness window
+  - date: 2026-12-24
+    slot: Thursday
+    status: selected
+    plannedTopic: "How Local Governments Forecast Revenue-and Why Forecasts Change"
+    articleSlug: local-government-revenue-forecasting
+    readiness: prepared
+    publicationDecision: pending
+    targetPublicationDate: 2026-12-24
+    recoveryReason: explicitly approved future regular slot after missed 2026-12-23 recovery
 recoverySlots:
   - originalScheduledDate: 2026-10-20
     recoveryScheduledDate: 2026-12-22
@@ -266,7 +275,8 @@ recoverySlots:
     recoveryTime: 09:17
     recoveryReason: explicitly approved one-time recovery after missed 2026-12-22 slot; human-approved only
     articleSlug: local-government-revenue-forecasting
-    status: manual-recovery-authorized
+    status: missed
+    publicationDecision: not-executed
   - originalScheduledDate: 2026-08-18
     recoveryScheduledDate: 2026-08-22
     recoveryTime: 20:00

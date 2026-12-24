@@ -6,7 +6,7 @@ language: pt-BR
 translationKey: local-government-revenue-forecasting
 translations:
   en: /local-government-revenue-forecasting
-targetPublicationDate: 2026-10-20
+targetPublicationDate: 2026-12-24
 author: Eliana Faria Lima
 category: Fundamentos de Finanças Públicas
 tags:
