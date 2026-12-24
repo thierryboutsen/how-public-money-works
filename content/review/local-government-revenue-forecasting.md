@@ -6,7 +6,7 @@ language: en
 translationKey: local-government-revenue-forecasting
 translations:
   pt-BR: /pt-br/previsao-de-receitas-governo-local
-targetPublicationDate: 2026-10-20
+targetPublicationDate: 2026-12-24
 author: Eliana Faria Lima
 category: Public Finance Basics
 tags:
